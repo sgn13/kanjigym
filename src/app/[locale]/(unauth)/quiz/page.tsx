@@ -100,7 +100,7 @@ const IndexPage = (props: { params: { locale: string } }) => {
                     >
                       {list.active
                         ? (
-                            <Link href={`/kanji/${list.level}`}>
+                            <Link href={`/quiz/kanji/${list.level}`}>
                               <div className="flex items-center gap-4">
                                 <div className="relative inline-block"></div>
 
