@@ -5,12 +5,12 @@ import { useEffect, useMemo, useState } from 'react';
 
 import { Button } from '@/components/ui/button';
 import { Modal, ModalContent } from '@/components/ui/modal';
-import type { kanjiData } from '@/constants/kanji';
+import type { flatKanjiData } from '@/constants/kanji';
 
 // type Question = (typeof props.levelData)[number];
 
 type KanjiLevelData =
-  (typeof kanjiData)[keyof typeof kanjiData];
+  (typeof flatKanjiData)[keyof typeof flatKanjiData];
 
 type Question = KanjiLevelData[number];
 
@@ -107,6 +107,7 @@ const KanjiQuiz = (props: Props) => {
       shuffle(props.levelData).slice(0, props.questionCount),
     );
     setSelectedAnswer(null);
+    setCurrentIndex(0);
   }, [props.levelData, props.questionCount]);
 
   if (questions.length === 0) {

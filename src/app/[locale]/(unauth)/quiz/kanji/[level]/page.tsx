@@ -1,6 +1,6 @@
 import { getTranslations, unstable_setRequestLocale } from 'next-intl/server';
 
-import { kanjiData } from '@/constants/kanji';
+import { flatKanjiData } from '@/constants/kanji';
 import KanjiQuiz from '@/features/kanji/KanjiQuiz';
 import QuestionCountSelector from '@/features/kanji/QuestionCountSelector';
 import { Footer } from '@/templates/Footer';
@@ -33,7 +33,7 @@ const IndexPage = async (props: Props) => {
 
   const { level } = await props.params;
 
-  const levelData = kanjiData[level as keyof typeof kanjiData] || [];
+  const levelData = flatKanjiData[level as keyof typeof flatKanjiData] || [];
 
   const questionCount = Number(props.searchParams.questions) || 5;
 

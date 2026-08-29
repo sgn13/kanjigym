@@ -1,3 +1,7 @@
+import flatN2Json from './flatn2.json';
+import flatN3Json from './flatn3.json';
+import flatN4Json from './flatn4.json';
+import flatN5Json from './flatn5.json';
 import N2Json from './n2.json';
 import N3Json from './n3.json';
 import N4Json from './n4.json';
@@ -9,6 +13,13 @@ export const kanjiData = {
   n3: N3Json,
   n4: N4Json,
   n5: N5Json,
+};
+export const flatKanjiData = {
+  // n1: N1Json,
+  n2: flatN2Json,
+  n3: flatN3Json,
+  n4: flatN4Json,
+  n5: flatN5Json,
 };
 
 export const jlptLevel = [

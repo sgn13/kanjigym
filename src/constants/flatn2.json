@@ -1,0 +1,248 @@
+[
+  {
+    "id": 1,
+    "kanji": "総",
+    "answer": "ソウ",
+    "meaning": "whole; total; general",
+    "onyomi": [
+      "ソウ(sou)"
+    ],
+    "kunyomi": [
+      "すべ・て (sube・te)",
+      "ふさ (fusa)"
+    ],
+    "jlpt": "N2",
+    "category": "Quantity & General",
+    "parent_id": null,
+    "type": "kanji"
+  },
+  {
+    "id": "1_word_1",
+    "parent_id": 1,
+    "parent_kanji": "総",
+    "type": "word",
+    "kanji": "総合",
+    "answer": "そうごう",
+    "meaning": "comprehensive; overall",
+    "jlpt": "N2",
+    "category": "Quantity & General"
+  },
+  {
+    "id": "1_word_2",
+    "parent_id": 1,
+    "parent_kanji": "総",
+    "type": "word",
+    "kanji": "総額",
+    "answer": "そうがく",
+    "meaning": "total amount",
+    "jlpt": "N2",
+    "category": "Quantity & General"
+  },
+  {
+    "id": "1_word_3",
+    "parent_id": 1,
+    "parent_kanji": "総",
+    "type": "word",
+    "kanji": "総数",
+    "answer": "そうすう",
+    "meaning": "total number",
+    "jlpt": "N2",
+    "category": "Quantity & General"
+  },
+  {
+    "id": 2,
+    "kanji": "線",
+    "answer": "セン",
+    "meaning": "line, wire, route",
+    "onyomi": [
+      "セン"
+    ],
+    "kunyomi": [
+      "すじ"
+    ],
+    "jlpt": "N2",
+    "category": "Direction & Position",
+    "parent_id": null,
+    "type": "kanji"
+  },
+  {
+    "id": "2_word_1",
+    "parent_id": 2,
+    "parent_kanji": "線",
+    "type": "word",
+    "kanji": "電線",
+    "answer": "でんせん",
+    "meaning": "power line, electrical wire",
+    "jlpt": "N2",
+    "category": "Direction & Position"
+  },
+  {
+    "id": "2_word_2",
+    "parent_id": 2,
+    "parent_kanji": "線",
+    "type": "word",
+    "kanji": "直線",
+    "answer": "ちょくせん",
+    "meaning": "straight line",
+    "jlpt": "N2",
+    "category": "Direction & Position"
+  },
+  {
+    "id": "2_word_3",
+    "parent_id": 2,
+    "parent_kanji": "線",
+    "type": "word",
+    "kanji": "路線",
+    "answer": "ろせん",
+    "meaning": "route, railway line",
+    "jlpt": "N2",
+    "category": "Direction & Position"
+  },
+  {
+    "id": 3,
+    "kanji": "結",
+    "answer": "ケツ (ke",
+    "meaning": "tie, bind, connect",
+    "onyomi": [
+      "ケツ (ketsu)"
+    ],
+    "kunyomi": [
+      "むす・ぶ (musu・bu)",
+      "ゆ・う (yu・u)",
+      "ゆ・わえる (yu・waeru)"
+    ],
+    "jlpt": "N2",
+    "category": "Connection & Relationship",
+    "parent_id": null,
+    "type": "kanji"
+  },
+  {
+    "id": "3_word_1",
+    "parent_id": 3,
+    "parent_kanji": "結",
+    "type": "word",
+    "kanji": "結婚",
+    "answer": "けっこん",
+    "meaning": "marriage",
+    "jlpt": "N2",
+    "category": "Connection & Relationship"
+  },
+  {
+    "id": "3_word_2",
+    "parent_id": 3,
+    "parent_kanji": "結",
+    "type": "word",
+    "kanji": "結果",
+    "answer": "けっか",
+    "meaning": "result, outcome",
+    "jlpt": "N2",
+    "category": "Connection & Relationship"
+  },
+  {
+    "id": "3_word_3",
+    "parent_id": 3,
+    "parent_kanji": "結",
+    "type": "word",
+    "kanji": "結局",
+    "answer": "けっきょく",
+    "meaning": "after all, eventually",
+    "jlpt": "N2",
+    "category": "Connection & Relationship"
+  },
+  {
+    "id": 4,
+    "kanji": "編",
+    "answer": "ヘン",
+    "meaning": "compile, edit, knit",
+    "onyomi": [
+      "ヘン (hen)"
+    ],
+    "kunyomi": [
+      "あ・む (a・mu)"
+    ],
+    "jlpt": "N2",
+    "category": "Creation & Organization",
+    "parent_id": null,
+    "type": "kanji"
+  },
+  {
+    "id": "4_word_1",
+    "parent_id": 4,
+    "parent_kanji": "編",
+    "type": "word",
+    "kanji": "編集",
+    "answer": "へんしゅう",
+    "meaning": "editing, compilation",
+    "jlpt": "N2",
+    "category": "Creation & Organization"
+  },
+  {
+    "id": "4_word_2",
+    "parent_id": 4,
+    "parent_kanji": "編",
+    "type": "word",
+    "kanji": "編成",
+    "answer": "へんせい",
+    "meaning": "organization, formation",
+    "jlpt": "N2",
+    "category": "Creation & Organization"
+  },
+  {
+    "id": "4_word_3",
+    "parent_id": 4,
+    "parent_kanji": "編",
+    "type": "word",
+    "kanji": "長編",
+    "answer": "ちょうへん",
+    "meaning": "long work, full-length",
+    "jlpt": "N2",
+    "category": "Creation & Organization"
+  },
+  {
+    "id": 5,
+    "kanji": "純",
+    "answer": "ジュン",
+    "meaning": "pure, genuine, innocent",
+    "onyomi": [
+      "ジュン (jun)"
+    ],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Quality & Character",
+    "parent_id": null,
+    "type": "kanji"
+  },
+  {
+    "id": "5_word_1",
+    "parent_id": 5,
+    "parent_kanji": "純",
+    "type": "word",
+    "kanji": "純粋",
+    "answer": "じゅんすい",
+    "meaning": "pure, genuine",
+    "jlpt": "N2",
+    "category": "Quality & Character"
+  },
+  {
+    "id": "5_word_2",
+    "parent_id": 5,
+    "parent_kanji": "純",
+    "type": "word",
+    "kanji": "純情",
+    "answer": "じゅんじょう",
+    "meaning": "innocent, pure-hearted",
+    "jlpt": "N2",
+    "category": "Quality & Character"
+  },
+  {
+    "id": "5_word_3",
+    "parent_id": 5,
+    "parent_kanji": "純",
+    "type": "word",
+    "kanji": "純度",
+    "answer": "じゅんど",
+    "meaning": "purity",
+    "jlpt": "N2",
+    "category": "Quality & Character"
+  }
+]

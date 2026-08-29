@@ -74,13 +74,13 @@ const IndexPage = (props: { params: { locale: string } }) => {
                     id: 3,
                     level: 'n3',
                     rate: 'Intermediate',
-                    active: false,
+                    active: true,
                   },
                   {
                     id: 4,
                     level: 'n2',
                     rate: 'Advanced',
-                    active: false,
+                    active: true,
                   },
                   {
                     id: 5,

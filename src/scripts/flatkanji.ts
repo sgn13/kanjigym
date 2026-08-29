@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 
-import N4Json from '@/constants/n4.json';
+import N4Json from '@/constants/n2.json';
 
 const result = N4Json.flatMap((item) => {
   const { examples, ...rest } = item;
@@ -27,6 +27,6 @@ const result = N4Json.flatMap((item) => {
 });
 
 fs.writeFileSync(
-  'src/constants/flatn4.json',
+  'src/constants/flatn2.json',
   JSON.stringify(result, null, 2),
 );
