@@ -1,36 +1,33 @@
 'use client';
 
-import { EnterIcon } from '@radix-ui/react-icons';
-import type { User } from '@supabase/supabase-js';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useTranslations } from 'next-intl';
-import { useEffect, useState } from 'react';
 
 import { LocaleSwitcher } from '@/components/LocaleSwitcher';
 import { buttonVariants } from '@/components/ui/buttonVariants';
 import { CenteredMenu } from '@/features/landing/CenteredMenu';
 import { Section } from '@/features/landing/Section';
-import { createClient } from '@/libs/supabase/client';
 
+// import { createClient } from '@/libs/supabase/client';
 import { Logo } from './Logo';
 
-const supabase = createClient();
+// const supabase = createClient();
 
 export const Navbar = () => {
   const t = useTranslations('Navbar');
   const pathname = usePathname();
-  const [userData, setUserData] = useState<User | null>(null);
+  // const [userData, setUserData] = useState<User | null>(null);
 
-  useEffect(() => {
-    async function getUser() {
-      const {
-        data: { user },
-      } = await supabase.auth.getUser();
-      setUserData(user);
-    }
-    getUser();
-  }, []);
+  // useEffect(() => {
+  //   async function getUser() {
+  //     const {
+  //       data: { user },
+  //     } = await supabase.auth.getUser();
+  //     setUserData(user);
+  //   }
+  //   getUser();
+  // }, []);
 
   // const [highScore, setHighScore] = useState('0');
 
@@ -38,16 +35,16 @@ export const Navbar = () => {
   //   setHighScore(localStorage.getItem('highscore') || '0');
   // }, []);
 
-  const handleLogout = async () => {
-    const { error } = await supabase.auth.signOut();
+  // const handleLogout = async () => {
+  //   const { error } = await supabase.auth.signOut();
 
-    if (error) {
-      console.error('Logout failed:', error.message);
-      return;
-    }
+  //   if (error) {
+  //     console.error('Logout failed:', error.message);
+  //     return;
+  //   }
 
-    window.location.href = '/login';
-  };
+  //   window.location.href = '/login';
+  // };
 
   return (
     <Section className="px-3 py-6">
@@ -103,7 +100,7 @@ export const Navbar = () => {
             Gym
           </Link>
         </li>
-        {
+        {/* {
           userData
             ? (
                 <li>
@@ -122,13 +119,13 @@ export const Navbar = () => {
                 <li>
                   <Link
                     href="/login"
-                    className={`${pathname === '/quiz' ? `font-bold text-[#ca15d7]` : ''}`}
+                    className={`${['/login', 'register']?.includes(pathname) ? `font-bold text-[#ca15d7]` : ''}`}
                   >
                     Login/Register
                   </Link>
                 </li>
               )
-        }
+        } */}
 
         {/* <li>
           <Link href="/phrases" className={`${pathname=='/phrases'? `text-[#ca15d7] font-bold`:''}`}>Phrases</Link>

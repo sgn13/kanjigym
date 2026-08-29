@@ -4,6 +4,7 @@ import Link from 'next/link';
 import type { FormEvent } from 'react';
 import { useState } from 'react';
 
+import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { createClient } from '@/libs/supabase/client';
 import { Navbar } from '@/templates/Navbar';
@@ -148,14 +149,22 @@ export default function Register() {
                   {success}
                 </div>
               )}
-
+              {/*
               <button
                 type="submit"
-                disabled={loading}
                 className="h-10 w-full rounded-md bg-primary px-4 text-sm font-medium text-primary-foreground transition-opacity hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-50"
               >
+              </button> */}
+
+              <Button
+                type="submit"
+                disabled={loading}
+
+                className="w-full"
+              >
                 {loading ? 'Creating account...' : 'Create account'}
-              </button>
+
+              </Button>
             </form>
 
             <div className="mt-6 text-center text-sm text-muted-foreground">

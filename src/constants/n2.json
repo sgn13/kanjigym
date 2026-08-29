@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "kanji": "総",
+    "answer": "ソウ",
+    "meaning": "whole; total; general",
+    "onyomi": ["ソウ(sou)"],
+    "kunyomi": ["すべ・て (sube・te)", "ふさ (fusa)"],
+    "jlpt": "N2",
+    "category": "Quantity & General",
+    "examples": [
+      {
+        "word": "総合",
+        "answer": "そうごう",
+        "meaning": "comprehensive; overall"
+      },
+      {
+        "word": "総額",
+        "answer": "そうがく",
+        "meaning": "total amount"
+      },
+      {
+        "word": "総数",
+        "answer": "そうすう",
+        "meaning": "total number"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "kanji": "線",
+    "answer": "セン",
+    "meaning": "line, wire, route",
+    "onyomi": ["セン"],
+    "kunyomi": ["すじ"],
+    "jlpt": "N2",
+    "category": "Direction & Position",
+    "examples": [
+      {
+        "word": "電線",
+        "answer": "でんせん",
+        "meaning": "power line, electrical wire"
+      },
+      {
+        "word": "直線",
+        "answer": "ちょくせん",
+        "meaning": "straight line"
+      },
+      {
+        "word": "路線",
+        "answer": "ろせん",
+        "meaning": "route, railway line"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "kanji": "結",
+    "answer": "ケツ (ke",
+    "meaning": "tie, bind, connect",
+    "onyomi": ["ケツ (ketsu)"],
+    "kunyomi": ["むす・ぶ (musu・bu)", "ゆ・う (yu・u)", "ゆ・わえる (yu・waeru)"],
+    "jlpt": "N2",
+    "category": "Connection & Relationship",
+    "examples": [
+      {
+        "word": "結婚",
+        "answer": "けっこん",
+        "meaning": "marriage"
+      },
+      {
+        "word": "結果",
+        "answer": "けっか",
+        "meaning": "result, outcome"
+      },
+      {
+        "word": "結局",
+        "answer": "けっきょく",
+        "meaning": "after all, eventually"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "kanji": "編",
+    "answer": "ヘン",
+    "meaning": "compile, edit, knit",
+    "onyomi": ["ヘン (hen)"],
+    "kunyomi": ["あ・む (a・mu)"],
+    "jlpt": "N2",
+    "category": "Creation & Organization",
+    "examples": [
+      {
+        "word": "編集",
+        "answer": "へんしゅう",
+        "meaning": "editing, compilation"
+      },
+      {
+        "word": "編成",
+        "answer": "へんせい",
+        "meaning": "organization, formation"
+      },
+      {
+        "word": "長編",
+        "answer": "ちょうへん",
+        "meaning": "long work, full-length"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "kanji": "純",
+    "answer": "ジュン",
+    "meaning": "pure, genuine, innocent",
+    "onyomi": ["ジュン (jun)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Quality & Character",
+    "examples": [
+      {
+        "word": "純粋",
+        "answer": "じゅんすい",
+        "meaning": "pure, genuine"
+      },
+      {
+        "word": "純情",
+        "answer": "じゅんじょう",
+        "meaning": "innocent, pure-hearted"
+      },
+      {
+        "word": "純度",
+        "answer": "じゅんど",
+        "meaning": "purity"
+      }
+    ]
+  }
+]

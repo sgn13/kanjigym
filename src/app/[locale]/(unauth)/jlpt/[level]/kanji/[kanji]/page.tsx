@@ -66,7 +66,7 @@ const IndexPage = async (props: { params: { locale: string; level: string;kanji:
               exam with KanjiGym.
             </div> */}
           </div>
-          <div className="cursor-pointer rounded-xl border border-border bg-card p-4">
+          <div className="rounded-xl border border-border bg-card p-4">
             <div className="text-[36px] font-bold text-[#ca15d7]">
               {kanji}
             </div>
@@ -77,16 +77,20 @@ const IndexPage = async (props: { params: { locale: string; level: string;kanji:
               {selectedKanji?.meaning || '-'}
             </div>
 
-            <div>
-              <div>
+            <div className="flex flex-col gap-2">
+              <div className="flex items-center">
+                <div className="bg-blue-200 p-1">
 
-                Onyomi  :
+                  Onyomi  :
+                </div>
                 {' '}
                 {selectedKanji?.onyomi?.join(', ') || '-'}
               </div>
-              <div>
+              <div className="flex items-center">
+                <div className="bg-orange-200 p-1">
 
-                Kunyomi  :
+                  Kunyomi  :
+                </div>
                 {' '}
                 {selectedKanji?.kunyomi?.join(', ') || '-'}
               </div>
@@ -128,11 +132,7 @@ const IndexPage = async (props: { params: { locale: string; level: string;kanji:
               {levelData?.map((list) => {
                 return (
                   <Link key={list.id} href={`/jlpt/${level}/kanji/${list.kanji}`}>
-                    <FeatureCard title="" icon={list.kanji} className={`${kanji === list.kanji ? 'bg-purple-700 text-white' : ''}`}>
-                      <span className="">
-
-                      </span>
-                    </FeatureCard>
+                    <FeatureCard title="" icon={list.kanji} className={`${kanji === list.kanji ? 'bg-purple-700 text-white' : ''}`} />
                   </Link>
                 );
               })}

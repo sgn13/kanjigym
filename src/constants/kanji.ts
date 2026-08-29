@@ -1,10 +1,11 @@
+import N2Json from './n2.json';
 import N3Json from './n3.json';
 import N4Json from './n4.json';
 import N5Json from './n5.json';
 
 export const kanjiData = {
   // n1: N1Json,
-  // n2: N2Json,
+  n2: N2Json,
   n3: N3Json,
   n4: N4Json,
   n5: N5Json,
@@ -33,7 +34,7 @@ export const jlptLevel = [
     id: 4,
     level: 'n2',
     rate: 'Advanced',
-    active: false,
+    active: true,
   },
   {
     id: 5,

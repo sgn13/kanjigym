@@ -1,3 +1,4 @@
+import * as Tabs from '@radix-ui/react-tabs';
 import Link from 'next/link';
 import { getTranslations, unstable_setRequestLocale } from 'next-intl/server';
 
@@ -56,22 +57,98 @@ const IndexPage = async (props: { params: { locale: string; level: string } }) =
             </div>
           </div>
 
-          <div className="pt-4 text-lg text-muted-foreground">
-            <div className="grid grid-cols-4 gap-8 text-left md:grid-cols-6 lg:grid-cols-8">
-              {levelData?.map((list) => {
-                return (
-                  <Link key={list.id} href={`/jlpt/${level}/kanji/${list.kanji}`}>
-                    <FeatureCard title="" icon={list.kanji}>
-                      <span className="">
+          <div className="flex w-full ">
+            <Tabs.Root
+              defaultValue="normal"
+              className="w-full "
+            >
 
-                      </span>
-                    </FeatureCard>
-                  </Link>
-                );
-              })}
+              <Tabs.List className="flex  gap-2 rounded-lg  p-1">
+                <Tabs.Trigger
 
-            </div>
+                  value="normal"
+                  className="rounded-md px-5 py-2 text-sm font-medium capitalize text-gray-600 transition hover:bg-white data-[state=active]:bg-purple-500 data-[state=active]:text-white data-[state=active]:shadow"
+                >
+                  Normal
+                </Tabs.Trigger>
+                <Tabs.Trigger
+
+                  value="detail"
+                  className="rounded-md px-5 py-2 text-sm font-medium capitalize text-gray-600 transition hover:bg-white data-[state=active]:bg-purple-500 data-[state=active]:text-white data-[state=active]:shadow"
+                >
+                  Detail
+                </Tabs.Trigger>
+              </Tabs.List>
+
+              <div className="mt-6 text-center">
+
+                <Tabs.Content value="normal">
+                  <div className="pt-4 text-lg text-muted-foreground">
+                    <div className="grid grid-cols-4 gap-8 text-left md:grid-cols-6 lg:grid-cols-8">
+                      {levelData?.map((list) => {
+                        return (
+                          <Link key={list.id} href={`/jlpt/${level}/kanji/${list.kanji}`}>
+                            <FeatureCard title="" icon={list.kanji} />
+                          </Link>
+                        );
+                      })}
+
+                    </div>
+                  </div>
+                </Tabs.Content>
+                <Tabs.Content value="detail">
+                  <div className="pt-4 text-lg text-muted-foreground">
+                    <div className="grid grid-cols-1 gap-8 text-left md:grid-cols-1 lg:grid-cols-2">
+                      {levelData?.map((list) => {
+                        return (
+                          <Link key={list.id} href={`/jlpt/${level}/kanji/${list.kanji}`}>
+                            <div className="rounded-xl border border-border bg-card p-4 text-[16px]">
+                              <div className="text-[36px] font-bold text-[#ca15d7]">
+                                {list.kanji}
+                              </div>
+
+                              <div className="py-4">
+                                Meaning  :
+                                {' '}
+                                {list?.meaning || '-'}
+                              </div>
+
+                              <div className="flex flex-col gap-2">
+                                <div className="flex items-center">
+                                  <div className="rounded-sm bg-blue-200 p-1">
+
+                                    Onyomi  :
+                                  </div>
+                                  {' '}
+                                  {list?.onyomi?.join(', ') || '-'}
+                                </div>
+                                <div className="flex items-center">
+                                  <div className="rounded-sm bg-orange-200 p-1">
+
+                                    Kunyomi  :
+                                  </div>
+                                  {' '}
+                                  {list?.kunyomi?.join(', ') || '-'}
+                                </div>
+                              </div>
+
+                              {/* <div className="my-3 w-8 border-t border-purple-400" /> */}
+
+                              {/* <div className="mt-4 text-[36px] text-lg">{props.children}</div> */}
+                            </div>
+                          </Link>
+                        );
+                      })}
+
+                    </div>
+                  </div>
+                </Tabs.Content>
+
+              </div>
+
+            </Tabs.Root>
           </div>
+
         </div>
       </div>
       <Footer />

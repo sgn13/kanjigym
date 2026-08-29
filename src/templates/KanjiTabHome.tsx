@@ -43,7 +43,7 @@ export const KanjiTabHome = () => {
 
                 return (
                   <Tabs.Content value={list.level} key={list.id}>
-                    {['n2', 'n1']?.includes(list.level)
+                    {['n1']?.includes(list.level)
                       ? (
                           <p className="text-sm text-gray-600">
                             Coming Soon...
@@ -55,8 +55,7 @@ export const KanjiTabHome = () => {
                               {levelData?.slice(0, 16)?.map((levelList) => {
                                 return (
                                   <Link key={levelList.id} href={`/jlpt/${list.level}/kanji/${levelList.kanji}`}>
-                                    <FeatureCard title="" icon={levelList.kanji}>
-                                    </FeatureCard>
+                                    <FeatureCard title="" icon={levelList.kanji} />
                                   </Link>
                                 );
                               })}

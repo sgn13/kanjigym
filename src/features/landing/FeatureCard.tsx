@@ -15,6 +15,6 @@ export const FeatureCard = (props: {
 
     {/* <div className="my-3 w-8 border-t border-purple-400" /> */}
 
-    {/* <div className="mt-4 text-[36px] text-lg">{props.children}</div> */}
+    {props.children && <div className="mt-4 ">{props.children}</div>}
   </div>
 );
