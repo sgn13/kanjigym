@@ -104,9 +104,11 @@ const IndexPage = async (props: { params: { locale: string; level: string;kanji:
 
                 {selectedKanji?.examples?.map((exampleList, index) => {
                   return (
-                    <div key={index} className="flex gap-4">
+                    <div key={index} className="flex gap-4 text-[18px]">
                       <span>
-                        {exampleList?.word}
+                        <b>
+                          {exampleList?.word}
+                        </b>
                       </span>
                       <span className="text-[#ca15d7]">
                         (

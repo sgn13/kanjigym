@@ -5,7 +5,7 @@ export const FeatureCard = (props: {
   children?: React.ReactNode;
 }) => (
   <div className={`cursor-pointer rounded-xl border border-border bg-card p-4 ${props.className}`}>
-    <div className="text-center font-bold">
+    <div className="text-center text-[24px] font-bold">
       {props.icon}
     </div>
 
