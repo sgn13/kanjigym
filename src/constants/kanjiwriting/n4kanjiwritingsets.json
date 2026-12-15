@@ -1,0 +1,377 @@
+{
+  "1": {
+    "set": 1,
+    "questions": [
+      {
+        "id": 1,
+        "kanji": "運転",
+        "highlight": "うんてん",
+        "meaning": "Driving / Operation",
+        "sentence": "父は毎日、車をうんてんしています。",
+        "options": [
+          { "value": "A", "label": "運伝" },
+          { "value": "B", "label": "運転" },
+          { "value": "C", "label": "雲転" },
+          { "value": "D", "label": "運点" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 2,
+        "kanji": "住所",
+        "highlight": "じゅうしょ",
+        "meaning": "Address",
+        "sentence": "ここに新しいじゅうしょを書いてください。",
+        "options": [
+          { "value": "A", "label": "住者" },
+          { "value": "B", "label": "住書" },
+          { "value": "C", "label": "住所" },
+          { "value": "D", "label": "住所" }
+        ],
+        "answer": "C"
+      },
+      {
+        "id": 3,
+        "kanji": "連絡",
+        "highlight": "れんらく",
+        "meaning": "Contact / Communication",
+        "sentence": "着いたら、すぐにれんらくしてください。",
+        "options": [
+          { "value": "A", "label": "連絡" },
+          { "value": "B", "label": "連落" },
+          { "value": "C", "label": "練絡" },
+          { "value": "D", "label": "連楽" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 4,
+        "kanji": "必要",
+        "highlight": "ひつよう",
+        "meaning": "Necessary",
+        "sentence": "旅行にはパスポートがひつようです。",
+        "options": [
+          { "value": "A", "label": "必用" },
+          { "value": "B", "label": "心要" },
+          { "value": "C", "label": "必葉" },
+          { "value": "D", "label": "必要" }
+        ],
+        "answer": "D"
+      },
+      {
+        "id": 5,
+        "kanji": "注意",
+        "highlight": "ちゅうい",
+        "meaning": "Caution / Attention",
+        "sentence": "車に気をつけて、ちゅういして歩いてください。",
+        "options": [
+          { "value": "A", "label": "中意" },
+          { "value": "B", "label": "注意" },
+          { "value": "C", "label": "注目" },
+          { "value": "D", "label": "柱意" }
+        ],
+        "answer": "B"
+      }
+    ]
+  },
+  "2": {
+    "set": 2,
+    "questions": [
+      {
+        "id": 6,
+        "kanji": "予定",
+        "highlight": "よてい",
+        "meaning": "Plan / Schedule",
+        "sentence": "明日のよていを教えてください。",
+        "options": [
+          { "value": "A", "label": "予定" },
+          { "value": "B", "label": "予走" },
+          { "value": "C", "label": "余定" },
+          { "value": "D", "label": "予程" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 7,
+        "kanji": "約束",
+        "highlight": "やくそく",
+        "meaning": "Promise / Appointment",
+        "sentence": "友達と駅で会うやくそくをしました。",
+        "options": [
+          { "value": "A", "label": "約足" },
+          { "value": "B", "label": "薬束" },
+          { "value": "C", "label": "約束" },
+          { "value": "D", "label": "約速" }
+        ],
+        "answer": "C"
+      },
+      {
+        "id": 8,
+        "kanji": "相談",
+        "highlight": "そうだん",
+        "meaning": "Consultation / Discussion",
+        "sentence": "困ったことがあったら、先生にそうだんしてください。",
+        "options": [
+          { "value": "A", "label": "相談" },
+          { "value": "B", "label": "想談" },
+          { "value": "C", "label": "相段" },
+          { "value": "D", "label": "相断" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 9,
+        "kanji": "受付",
+        "highlight": "うけつけ",
+        "meaning": "Reception / Reception desk",
+        "sentence": "ホテルのうけつけで名前を伝えました。",
+        "options": [
+          { "value": "A", "label": "受付け" },
+          { "value": "B", "label": "受村" },
+          { "value": "C", "label": "授付" },
+          { "value": "D", "label": "受付" }
+        ],
+        "answer": "D"
+      },
+      {
+        "id": 10,
+        "kanji": "用意",
+        "highlight": "ようい",
+        "meaning": "Preparation",
+        "sentence": "旅行の前に、必要な物をよういしました。",
+        "options": [
+          { "value": "A", "label": "用意" },
+          { "value": "B", "label": "用衣" },
+          { "value": "C", "label": "用以" },
+          { "value": "D", "label": "用位" }
+        ],
+        "answer": "A"
+      }
+    ]
+  },
+  "3": {
+    "set": 3,
+    "questions": [
+      {
+        "id": 11,
+        "kanji": "説明",
+        "highlight": "せつめい",
+        "meaning": "Explanation",
+        "sentence": "先生は新しい文法をせつめいしました。",
+        "options": [
+          { "value": "A", "label": "説名" },
+          { "value": "B", "label": "説明" },
+          { "value": "C", "label": "設明" },
+          { "value": "D", "label": "説盟" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 12,
+        "kanji": "研究",
+        "highlight": "けんきゅう",
+        "meaning": "Research / Study",
+        "sentence": "大学で日本の歴史をけんきゅうしています。",
+        "options": [
+          { "value": "A", "label": "研求" },
+          { "value": "B", "label": "険究" },
+          { "value": "C", "label": "研究" },
+          { "value": "D", "label": "研窮" }
+        ],
+        "answer": "C"
+      },
+      {
+        "id": 13,
+        "kanji": "文化",
+        "highlight": "ぶんか",
+        "meaning": "Culture",
+        "sentence": "日本のぶんかについて勉強しています。",
+        "options": [
+          { "value": "A", "label": "文花" },
+          { "value": "B", "label": "分化" },
+          { "value": "C", "label": "文科" },
+          { "value": "D", "label": "文化" }
+        ],
+        "answer": "D"
+      },
+      {
+        "id": 14,
+        "kanji": "経験",
+        "highlight": "けいけん",
+        "meaning": "Experience",
+        "sentence": "海外で働いたけいけんがあります。",
+        "options": [
+          { "value": "A", "label": "経験" },
+          { "value": "B", "label": "経験" },
+          { "value": "C", "label": "軽験" },
+          { "value": "D", "label": "経検" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 15,
+        "kanji": "特別",
+        "highlight": "とくべつ",
+        "meaning": "Special",
+        "sentence": "今日は私にとって、とくべつな日です。",
+        "options": [
+          { "value": "A", "label": "特別" },
+          { "value": "B", "label": "得別" },
+          { "value": "C", "label": "特列" },
+          { "value": "D", "label": "待別" }
+        ],
+        "answer": "A"
+      }
+    ]
+  },
+  "4": {
+    "set": 4,
+    "questions": [
+      {
+        "id": 16,
+        "kanji": "安全",
+        "highlight": "あんぜん",
+        "meaning": "Safety / Safe",
+        "sentence": "この道は広くて、あんぜんです。",
+        "options": [
+          { "value": "A", "label": "安然" },
+          { "value": "B", "label": "案全" },
+          { "value": "C", "label": "安全" },
+          { "value": "D", "label": "安前" }
+        ],
+        "answer": "C"
+      },
+      {
+        "id": 17,
+        "kanji": "危険",
+        "highlight": "きけん",
+        "meaning": "Danger / Dangerous",
+        "sentence": "この場所はきけんなので、入らないでください。",
+        "options": [
+          { "value": "A", "label": "危検" },
+          { "value": "B", "label": "危険" },
+          { "value": "C", "label": "機険" },
+          { "value": "D", "label": "危剣" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 18,
+        "kanji": "失敗",
+        "highlight": "しっぱい",
+        "meaning": "Failure / Mistake",
+        "sentence": "料理にしっぱいしてしまいました。",
+        "options": [
+          { "value": "A", "label": "失敗" },
+          { "value": "B", "label": "失配" },
+          { "value": "C", "label": "失敗い" },
+          { "value": "D", "label": "矢敗" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 19,
+        "kanji": "成功",
+        "highlight": "せいこう",
+        "meaning": "Success",
+        "sentence": "努力したので、仕事がせいこうしました。",
+        "options": [
+          { "value": "A", "label": "成行" },
+          { "value": "B", "label": "成功" },
+          { "value": "C", "label": "正功" },
+          { "value": "D", "label": "成効" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 20,
+        "kanji": "残念",
+        "highlight": "ざんねん",
+        "meaning": "Regrettable / Too bad",
+        "sentence": "試合に負けて、とてもざんねんでした。",
+        "options": [
+          { "value": "A", "label": "残年" },
+          { "value": "B", "label": "残思" },
+          { "value": "C", "label": "残念" },
+          { "value": "D", "label": "浅念" }
+        ],
+        "answer": "C"
+      }
+    ]
+  },
+  "5": {
+    "set": 5,
+    "questions": [
+      {
+        "id": 21,
+        "kanji": "急ぐ",
+        "highlight": "いそぐ",
+        "meaning": "To hurry",
+        "sentence": "電車に遅れないように、いそいでください。",
+        "options": [
+          { "value": "A", "label": "急ぐ" },
+          { "value": "B", "label": "吸ぐ" },
+          { "value": "C", "label": "級ぐ" },
+          { "value": "D", "label": "救ぐ" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 22,
+        "kanji": "遅れる",
+        "highlight": "おくれる",
+        "meaning": "To be late / To be delayed",
+        "sentence": "バスが遅れて、学校におくれました。",
+        "options": [
+          { "value": "A", "label": "送れる" },
+          { "value": "B", "label": "遅れる" },
+          { "value": "C", "label": "達れる" },
+          { "value": "D", "label": "遅れろ" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 23,
+        "kanji": "間に合う",
+        "highlight": "まにあう",
+        "meaning": "To be in time",
+        "sentence": "急げば、次の電車にまにあいます。",
+        "options": [
+          { "value": "A", "label": "問に合う" },
+          { "value": "B", "label": "間に合う" },
+          { "value": "C", "label": "間に会う" },
+          { "value": "D", "label": "間に合" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 24,
+        "kanji": "片付ける",
+        "highlight": "かたづける",
+        "meaning": "To tidy up",
+        "sentence": "食事の後で、部屋をかたづけます。",
+        "options": [
+          { "value": "A", "label": "片付ける" },
+          { "value": "B", "label": "片付る" },
+          { "value": "C", "label": "方付ける" },
+          { "value": "D", "label": "片着ける" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 25,
+        "kanji": "見つける",
+        "highlight": "みつける",
+        "meaning": "To find",
+        "sentence": "駅でなくした財布をみつけました。",
+        "options": [
+          { "value": "A", "label": "見付る" },
+          { "value": "B", "label": "見つける" },
+          { "value": "C", "label": "見付ける" },
+          { "value": "D", "label": "見着ける" }
+        ],
+        "answer": "C"
+      }
+    ]
+  }
+}

@@ -1,0 +1,377 @@
+{
+  "1": {
+    "set": 1,
+    "questions": [
+      {
+        "id": 1,
+        "kanji": "脆弱",
+        "highlight": "脆弱",
+        "meaning": "Fragile / Vulnerable",
+        "sentence": "この会社の経営基盤は非常に脆弱です。",
+        "options": [
+          { "value": "A", "label": "ぜいじゃく" },
+          { "value": "B", "label": "きじゃく" },
+          { "value": "C", "label": "ぜいしょう" },
+          { "value": "D", "label": "さいじゃく" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 2,
+        "kanji": "乖離",
+        "highlight": "乖離",
+        "meaning": "Divergence / Discrepancy",
+        "sentence": "理想と現実の乖離が大きくなっています。",
+        "options": [
+          { "value": "A", "label": "けいり" },
+          { "value": "B", "label": "かいれい" },
+          { "value": "C", "label": "かいり" },
+          { "value": "D", "label": "がいり" }
+        ],
+        "answer": "C"
+      },
+      {
+        "id": 3,
+        "kanji": "踏襲",
+        "highlight": "踏襲",
+        "meaning": "Following a precedent / Adherence",
+        "sentence": "新しい制度は従来の方針を踏襲しています。",
+        "options": [
+          { "value": "A", "label": "とうじゅう" },
+          { "value": "B", "label": "とうしゅう" },
+          { "value": "C", "label": "ふしゅう" },
+          { "value": "D", "label": "とうしょう" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 4,
+        "kanji": "躊躇",
+        "highlight": "躊躇",
+        "meaning": "Hesitation",
+        "sentence": "彼は返事をするのを躊躇しました。",
+        "options": [
+          { "value": "A", "label": "ちょうちょ" },
+          { "value": "B", "label": "しゅうちょ" },
+          { "value": "C", "label": "ちゅうじょ" },
+          { "value": "D", "label": "ちゅうちょ" }
+        ],
+        "answer": "D"
+      },
+      {
+        "id": 5,
+        "kanji": "逸脱",
+        "highlight": "逸脱",
+        "meaning": "Deviation / Departure",
+        "sentence": "彼の行動は社会の規則から逸脱しています。",
+        "options": [
+          { "value": "A", "label": "いったつ" },
+          { "value": "B", "label": "いちだつ" },
+          { "value": "C", "label": "いつだつ" },
+          { "value": "D", "label": "いつたち" }
+        ],
+        "answer": "C"
+      }
+    ]
+  },
+  "2": {
+    "set": 2,
+    "questions": [
+      {
+        "id": 6,
+        "kanji": "赴く",
+        "highlight": "赴き",
+        "meaning": "To go / To proceed",
+        "sentence": "彼は調査のために現地へ赴きました。",
+        "options": [
+          { "value": "A", "label": "はぶく" },
+          { "value": "B", "label": "うかがう" },
+          { "value": "C", "label": "のぞく" },
+          { "value": "D", "label": "おもむく" }
+        ],
+        "answer": "D"
+      },
+      {
+        "id": 7,
+        "kanji": "甚だ",
+        "highlight": "甚だ",
+        "meaning": "Extremely / Very",
+        "sentence": "今回の対応には甚だ不満があります。",
+        "options": [
+          { "value": "A", "label": "はなはだ" },
+          { "value": "B", "label": "いささか" },
+          { "value": "C", "label": "おびただ" },
+          { "value": "D", "label": "なかなか" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 8,
+        "kanji": "潔い",
+        "highlight": "潔い",
+        "meaning": "Decisive / Noble / Graceful",
+        "sentence": "彼は失敗を認める潔い態度を見せました。",
+        "options": [
+          { "value": "A", "label": "こころよい" },
+          { "value": "B", "label": "たくましい" },
+          { "value": "C", "label": "いさぎよい" },
+          { "value": "D", "label": "きよい" }
+        ],
+        "answer": "C"
+      },
+      {
+        "id": 9,
+        "kanji": "侮る",
+        "highlight": "侮って",
+        "meaning": "To look down on / To underestimate",
+        "sentence": "相手の実力を侮ってはいけません。",
+        "options": [
+          { "value": "A", "label": "あざける" },
+          { "value": "B", "label": "あなどる" },
+          { "value": "C", "label": "うらやむ" },
+          { "value": "D", "label": "おそれる" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 10,
+        "kanji": "脅かす",
+        "highlight": "脅かして",
+        "meaning": "To threaten / To endanger",
+        "sentence": "環境破壊は多くの生物の生存を脅かしています。",
+        "options": [
+          { "value": "A", "label": "おびえる" },
+          { "value": "B", "label": "おどろかす" },
+          { "value": "C", "label": "おびやかす" },
+          { "value": "D", "label": "おそれる" }
+        ],
+        "answer": "C"
+      }
+    ]
+  },
+  "3": {
+    "set": 3,
+    "questions": [
+      {
+        "id": 11,
+        "kanji": "携わる",
+        "highlight": "携わって",
+        "meaning": "To be involved in / To engage in",
+        "sentence": "彼女は長年、医療の研究に携わっています。",
+        "options": [
+          { "value": "A", "label": "たずさわる" },
+          { "value": "B", "label": "かかわる" },
+          { "value": "C", "label": "まじわる" },
+          { "value": "D", "label": "そなわる" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 12,
+        "kanji": "損なう",
+        "highlight": "損ないました",
+        "meaning": "To damage / To impair",
+        "sentence": "不用意な発言が会社の信用を損ないました。",
+        "options": [
+          { "value": "A", "label": "うしなう" },
+          { "value": "B", "label": "まかなう" },
+          { "value": "C", "label": "そこなう" },
+          { "value": "D", "label": "おぎなう" }
+        ],
+        "answer": "C"
+      },
+      {
+        "id": 13,
+        "kanji": "滞る",
+        "highlight": "滞って",
+        "meaning": "To stagnate / To be delayed",
+        "sentence": "大雨の影響で商品の配送が滞っています。",
+        "options": [
+          { "value": "A", "label": "とどまる" },
+          { "value": "B", "label": "とどこおる" },
+          { "value": "C", "label": "よどむ" },
+          { "value": "D", "label": "たちどまる" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 14,
+        "kanji": "施す",
+        "highlight": "施しました",
+        "meaning": "To provide / To apply / To administer",
+        "sentence": "被災地の人々に必要な支援を施しました。",
+        "options": [
+          { "value": "A", "label": "ささげる" },
+          { "value": "B", "label": "もたらす" },
+          { "value": "C", "label": "つくす" },
+          { "value": "D", "label": "ほどこす" }
+        ],
+        "answer": "D"
+      },
+      {
+        "id": 15,
+        "kanji": "免れる",
+        "highlight": "免れました",
+        "meaning": "To escape / To be exempt from",
+        "sentence": "彼は幸運にも大きな被害を免れました。",
+        "options": [
+          { "value": "A", "label": "まぬかれる" },
+          { "value": "B", "label": "ゆるされる" },
+          { "value": "C", "label": "まぬがれる" },
+          { "value": "D", "label": "のがされる" }
+        ],
+        "answer": "A"
+      }
+    ]
+  },
+  "4": {
+    "set": 4,
+    "questions": [
+      {
+        "id": 16,
+        "kanji": "兆し",
+        "highlight": "兆し",
+        "meaning": "Sign / Indication / Omen",
+        "sentence": "長い不況の後、回復の兆しが見えてきました。",
+        "options": [
+          { "value": "A", "label": "しるし" },
+          { "value": "B", "label": "きざみ" },
+          { "value": "C", "label": "あらし" },
+          { "value": "D", "label": "きざし" }
+        ],
+        "answer": "D"
+      },
+      {
+        "id": 17,
+        "kanji": "嘆く",
+        "highlight": "嘆いて",
+        "meaning": "To lament / To grieve",
+        "sentence": "彼は社会の不公平さを嘆いていました。",
+        "options": [
+          { "value": "A", "label": "なげく" },
+          { "value": "B", "label": "わめく" },
+          { "value": "C", "label": "つぶやく" },
+          { "value": "D", "label": "ささやく" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 18,
+        "kanji": "破綻",
+        "highlight": "破綻",
+        "meaning": "Collapse / Breakdown / Failure",
+        "sentence": "無理な経営計画は最終的に破綻しました。",
+        "options": [
+          { "value": "A", "label": "はじょう" },
+          { "value": "B", "label": "はだん" },
+          { "value": "C", "label": "はたん" },
+          { "value": "D", "label": "ばたん" }
+        ],
+        "answer": "C"
+      },
+      {
+        "id": 19,
+        "kanji": "享受",
+        "highlight": "享受",
+        "meaning": "Enjoyment / Receiving benefits",
+        "sentence": "私たちは自由の恩恵を享受しています。",
+        "options": [
+          { "value": "A", "label": "こうじゅ" },
+          { "value": "B", "label": "きょうじゅ" },
+          { "value": "C", "label": "きょうしゅ" },
+          { "value": "D", "label": "きょうじょう" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 20,
+        "kanji": "払拭",
+        "highlight": "払拭する",
+        "meaning": "Wiping away / Dispelling",
+        "sentence": "会社は顧客の不安を払拭する必要があります。",
+        "options": [
+          { "value": "A", "label": "はっしょく" },
+          { "value": "B", "label": "ふつしょく" },
+          { "value": "C", "label": "はらしょく" },
+          { "value": "D", "label": "ふっしょく" }
+        ],
+        "answer": "D"
+      }
+    ]
+  },
+  "5": {
+    "set": 5,
+    "questions": [
+      {
+        "id": 21,
+        "kanji": "懸念",
+        "highlight": "懸念",
+        "meaning": "Concern / Apprehension",
+        "sentence": "専門家は環境への悪影響を懸念しています。",
+        "options": [
+          { "value": "A", "label": "けんねん" },
+          { "value": "B", "label": "けねん" },
+          { "value": "C", "label": "かねん" },
+          { "value": "D", "label": "けんぜん" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 22,
+        "kanji": "脈絡",
+        "highlight": "脈絡",
+        "meaning": "Context / Logical connection",
+        "sentence": "彼の説明は脈絡がなく、理解しにくいです。",
+        "options": [
+          { "value": "A", "label": "みゃくろく" },
+          { "value": "B", "label": "ばくらく" },
+          { "value": "C", "label": "みゃくらく" },
+          { "value": "D", "label": "みゃくがら" }
+        ],
+        "answer": "C"
+      },
+      {
+        "id": 23,
+        "kanji": "凝縮",
+        "highlight": "凝縮",
+        "meaning": "Condensation / Concentration",
+        "sentence": "この作品には作者の思いが凝縮されています。",
+        "options": [
+          { "value": "A", "label": "ぎょうしゅく" },
+          { "value": "B", "label": "ぎょうしゅう" },
+          { "value": "C", "label": "こうしゅく" },
+          { "value": "D", "label": "ぎゅうしゅく" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 24,
+        "kanji": "抑制",
+        "highlight": "抑制",
+        "meaning": "Control / Restraint / Suppression",
+        "sentence": "政府は物価の上昇を抑制しようとしています。",
+        "options": [
+          { "value": "A", "label": "おくせい" },
+          { "value": "B", "label": "よくしょう" },
+          { "value": "C", "label": "よっせい" },
+          { "value": "D", "label": "よくせい" }
+        ],
+        "answer": "D"
+      },
+      {
+        "id": 25,
+        "kanji": "余地",
+        "highlight": "余地",
+        "meaning": "Room / Scope / Possibility",
+        "sentence": "この計画にはまだ改善の余地があります。",
+        "options": [
+          { "value": "A", "label": "よじ" },
+          { "value": "B", "label": "あまりち" },
+          { "value": "C", "label": "よち" },
+          { "value": "D", "label": "よじょう" }
+        ],
+        "answer": "C"
+      }
+    ]
+  }
+}

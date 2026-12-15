@@ -1,137 +1,6534 @@
 [
   {
     "id": 1,
-    "kanji": "総",
-    "answer": "ソウ",
-    "meaning": "whole; total; general",
-    "onyomi": ["ソウ(sou)"],
-    "kunyomi": ["すべ・て (sube・te)", "ふさ (fusa)"],
+    "kanji": "並",
+    "answer": "ヘイ",
+    "meaning": "line up;並べる; ordinary",
+    "onyomi": [
+      "ヘイ(hei)"
+    ],
+    "kunyomi": [
+      "なら・ぶ(nara・bu)",
+      "なら・べる(nara・beru)",
+      "なら・びに(nara・bini)"
+    ],
     "jlpt": "N2",
-    "category": "Quantity & General",
+    "category": "Position & Arrangement",
     "examples": [
       {
-        "word": "総合",
-        "answer": "そうごう",
-        "meaning": "comprehensive; overall"
+        "word": "並列",
+        "answer": "へいれつ",
+        "meaning": "parallel; side by side"
       },
       {
-        "word": "総額",
-        "answer": "そうがく",
-        "meaning": "total amount"
+        "word": "並行",
+        "answer": "へいこう",
+        "meaning": "parallel; simultaneous"
       },
       {
-        "word": "総数",
-        "answer": "そうすう",
-        "meaning": "total number"
+        "word": "並大抵",
+        "answer": "なみたいてい",
+        "meaning": "ordinary; usual"
       }
     ]
   },
   {
     "id": 2,
-    "kanji": "線",
-    "answer": "セン",
-    "meaning": "line, wire, route",
-    "onyomi": ["セン"],
-    "kunyomi": ["すじ"],
+    "kanji": "丸",
+    "answer": "ガン",
+    "meaning": "round; circle; whole",
+    "onyomi": [
+      "ガン(gan)"
+    ],
+    "kunyomi": [
+      "まる(maru)",
+      "まる・い(maru・i)",
+      "まる・める(maru・meru)"
+    ],
     "jlpt": "N2",
-    "category": "Direction & Position",
+    "category": "Shape & Form",
     "examples": [
       {
-        "word": "電線",
-        "answer": "でんせん",
-        "meaning": "power line, electrical wire"
+        "word": "丸ごと",
+        "answer": "まるごと",
+        "meaning": "whole; entirely"
       },
       {
-        "word": "直線",
-        "answer": "ちょくせん",
-        "meaning": "straight line"
+        "word": "丸太",
+        "answer": "まるた",
+        "meaning": "log; timber"
       },
       {
-        "word": "路線",
-        "answer": "ろせん",
-        "meaning": "route, railway line"
+        "word": "丸見え",
+        "answer": "まるみえ",
+        "meaning": "completely visible"
       }
     ]
   },
   {
     "id": 3,
-    "kanji": "結",
-    "answer": "ケツ (ke",
-    "meaning": "tie, bind, connect",
-    "onyomi": ["ケツ (ketsu)"],
-    "kunyomi": ["むす・ぶ (musu・bu)", "ゆ・う (yu・u)", "ゆ・わえる (yu・waeru)"],
+    "kanji": "久",
+    "answer": "キュウ",
+    "meaning": "long time; everlasting",
+    "onyomi": [
+      "キュウ(kyuu)",
+      "ク(ku)"
+    ],
+    "kunyomi": [
+      "ひさ・しい(hisa・shii)"
+    ],
     "jlpt": "N2",
-    "category": "Connection & Relationship",
+    "category": "Time & Duration",
     "examples": [
       {
-        "word": "結婚",
-        "answer": "けっこん",
-        "meaning": "marriage"
+        "word": "久々",
+        "answer": "ひさびさ",
+        "meaning": "after a long time"
       },
       {
-        "word": "結果",
-        "answer": "けっか",
-        "meaning": "result, outcome"
+        "word": "久しぶり",
+        "answer": "ひさしぶり",
+        "meaning": "after a long time"
       },
       {
-        "word": "結局",
-        "answer": "けっきょく",
-        "meaning": "after all, eventually"
+        "word": "永久",
+        "answer": "えいきゅう",
+        "meaning": "eternity; permanence"
       }
     ]
   },
   {
     "id": 4,
-    "kanji": "編",
-    "answer": "ヘン",
-    "meaning": "compile, edit, knit",
-    "onyomi": ["ヘン (hen)"],
-    "kunyomi": ["あ・む (a・mu)"],
+    "kanji": "乱",
+    "answer": "ラン",
+    "meaning": "disorder; confusion; disturbance",
+    "onyomi": [
+      "ラン(ran)"
+    ],
+    "kunyomi": [
+      "みだ・れる(mida・reru)",
+      "みだ・す(mida・su)"
+    ],
     "jlpt": "N2",
-    "category": "Creation & Organization",
+    "category": "Disorder & Conflict",
     "examples": [
       {
-        "word": "編集",
-        "answer": "へんしゅう",
-        "meaning": "editing, compilation"
+        "word": "混乱",
+        "answer": "こんらん",
+        "meaning": "confusion; chaos"
       },
       {
-        "word": "編成",
-        "answer": "へんせい",
-        "meaning": "organization, formation"
+        "word": "乱暴",
+        "answer": "らんぼう",
+        "meaning": "violent; rough"
       },
       {
-        "word": "長編",
-        "answer": "ちょうへん",
-        "meaning": "long work, full-length"
+        "word": "乱用",
+        "answer": "らんよう",
+        "meaning": "abuse; misuse"
       }
     ]
   },
   {
     "id": 5,
-    "kanji": "純",
-    "answer": "ジュン",
-    "meaning": "pure, genuine, innocent",
-    "onyomi": ["ジュン (jun)"],
-    "kunyomi": [],
+    "kanji": "乳",
+    "answer": "ニュウ",
+    "meaning": "milk; breast",
+    "onyomi": [
+      "ニュウ(nyuu)"
+    ],
+    "kunyomi": [
+      "ちち(chichi)",
+      "ち(chi)"
+    ],
     "jlpt": "N2",
-    "category": "Quality & Character",
+    "category": "Food & Body",
     "examples": [
       {
-        "word": "純粋",
-        "answer": "じゅんすい",
-        "meaning": "pure, genuine"
+        "word": "乳製品",
+        "answer": "にゅうせいひん",
+        "meaning": "dairy products"
       },
       {
-        "word": "純情",
-        "answer": "じゅんじょう",
-        "meaning": "innocent, pure-hearted"
+        "word": "牛乳",
+        "answer": "ぎゅうにゅう",
+        "meaning": "milk"
       },
       {
-        "word": "純度",
-        "answer": "じゅんど",
-        "meaning": "purity"
+        "word": "乳児",
+        "answer": "にゅうじ",
+        "meaning": "infant; baby"
       }
+    ]
+  },
+  {
+    "id": 6,
+    "kanji": "乾",
+    "answer": "カン",
+    "meaning": "dry; dry up",
+    "onyomi": [
+      "カン(kan)"
+    ],
+    "kunyomi": [
+      "かわ・く(kawa・ku)",
+      "かわ・かす(kawa・kasu)"
+    ],
+    "jlpt": "N2",
+    "category": "Nature & Condition",
+    "examples": [
+      {
+        "word": "乾燥",
+        "answer": "かんそう",
+        "meaning": "dryness; drying"
+      },
+      {
+        "word": "乾電池",
+        "answer": "かんでんち",
+        "meaning": "dry cell battery"
+      },
+      {
+        "word": "乾杯",
+        "answer": "かんぱい",
+        "meaning": "cheers; toast"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "kanji": "了",
+    "answer": "リョウ",
+    "meaning": "finish; complete; understand",
+    "onyomi": [
+      "リョウ(ryou)"
+    ],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Action & Completion",
+    "examples": [
+      {
+        "word": "終了",
+        "answer": "しゅうりょう",
+        "meaning": "end; termination"
+      },
+      {
+        "word": "了解",
+        "answer": "りょうかい",
+        "meaning": "understanding; acknowledgement"
+      },
+      {
+        "word": "完了",
+        "answer": "かんりょう",
+        "meaning": "completion; finish"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "kanji": "介",
+    "answer": "カイ",
+    "meaning": "mediate; assist; introduce",
+    "onyomi": [
+      "カイ(kai)"
+    ],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "People & Relationships",
+    "examples": [
+      {
+        "word": "紹介",
+        "answer": "しょうかい",
+        "meaning": "introduction"
+      },
+      {
+        "word": "介護",
+        "answer": "かいご",
+        "meaning": "nursing care"
+      },
+      {
+        "word": "仲介",
+        "answer": "ちゅうかい",
+        "meaning": "mediation; intermediary"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "kanji": "仏",
+    "answer": "ブツ",
+    "meaning": "Buddha; Buddhism; France",
+    "onyomi": [
+      "ブツ(butsu)",
+      "フツ(futsu)"
+    ],
+    "kunyomi": [
+      "ほとけ(hotoke)"
+    ],
+    "jlpt": "N2",
+    "category": "Religion & Culture",
+    "examples": [
+      {
+        "word": "仏教",
+        "answer": "ぶっきょう",
+        "meaning": "Buddhism"
+      },
+      {
+        "word": "仏像",
+        "answer": "ぶつぞう",
+        "meaning": "Buddhist statue"
+      },
+      {
+        "word": "仏",
+        "answer": "ほとけ",
+        "meaning": "Buddha"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "kanji": "令",
+    "answer": "レイ",
+    "meaning": "order; command; law",
+    "onyomi": [
+      "レイ(rei)"
+    ],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Rules & Authority",
+    "examples": [
+      {
+        "word": "命令",
+        "answer": "めいれい",
+        "meaning": "order; command"
+      },
+      {
+        "word": "法律",
+        "answer": "ほうりつ",
+        "meaning": "law"
+      },
+      {
+        "word": "指令",
+        "answer": "しれい",
+        "meaning": "directive; instruction"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "kanji": "仲",
+    "answer": "チュウ",
+    "meaning": "relationship; relationship between people",
+    "onyomi": [
+      "チュウ(chuu)"
+    ],
+    "kunyomi": [
+      "なか(naka)"
+    ],
+    "jlpt": "N2",
+    "category": "People & Relationships",
+    "examples": [
+      {
+        "word": "仲間",
+        "answer": "なかま",
+        "meaning": "companion; friend; group"
+      },
+      {
+        "word": "仲良し",
+        "answer": "なかよし",
+        "meaning": "close friends"
+      },
+      {
+        "word": "仲直り",
+        "answer": "なかなおり",
+        "meaning": "reconciliation; making up"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "kanji": "伸",
+    "answer": "シン",
+    "meaning": "stretch; extend; grow",
+    "onyomi": [
+      "シン(shin)"
+    ],
+    "kunyomi": [
+      "の・びる(no・biru)",
+      "の・ばす(no・basu)",
+      "の・べる(no・beru)"
+    ],
+    "jlpt": "N2",
+    "category": "Growth & Movement",
+    "examples": [
+      {
+        "word": "伸長",
+        "answer": "しんちょう",
+        "meaning": "extension; growth"
+      },
+      {
+        "word": "伸縮",
+        "answer": "しんしゅく",
+        "meaning": "expansion and contraction"
+      },
+      {
+        "word": "申し込む",
+        "answer": "もうしこむ",
+        "meaning": "to apply; to sign up"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "kanji": "伺",
+    "answer": "シ",
+    "meaning": "visit; ask; inquire humbly",
+    "onyomi": [
+      "シ(shi)"
+    ],
+    "kunyomi": [
+      "うかが・う(uka・gau)"
+    ],
+    "jlpt": "N2",
+    "category": "Communication & Politeness",
+    "examples": [
+      {
+        "word": "伺う",
+        "answer": "うかがう",
+        "meaning": "to visit; to ask (humble)"
+      },
+      {
+        "word": "伺い",
+        "answer": "うかがい",
+        "meaning": "inquiry; asking"
+      },
+      {
+        "word": "伺候",
+        "answer": "しこう",
+        "meaning": "waiting upon; attending (formal)"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "kanji": "低",
+    "answer": "テイ",
+    "meaning": "low; lower",
+    "onyomi": [
+      "テイ(tei)"
+    ],
+    "kunyomi": [
+      "ひく・い(hiku・i)",
+      "ひく・める(hiku・meru)",
+      "ひく・まる(hiku・maru)"
+    ],
+    "jlpt": "N2",
+    "category": "Position & Degree",
+    "examples": [
+      {
+        "word": "低下",
+        "answer": "ていか",
+        "meaning": "decline; decrease"
+      },
+      {
+        "word": "低温",
+        "answer": "ていおん",
+        "meaning": "low temperature"
+      },
+      {
+        "word": "最低",
+        "answer": "さいてい",
+        "meaning": "lowest; minimum"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "kanji": "依",
+    "answer": "イ",
+    "meaning": "depend on; rely on",
+    "onyomi": [
+      "イ(i)",
+      "エ(e)"
+    ],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Relationships & Dependence",
+    "examples": [
+      {
+        "word": "依頼",
+        "answer": "いらい",
+        "meaning": "request; commission"
+      },
+      {
+        "word": "依存",
+        "answer": "いぞん",
+        "meaning": "dependence; dependency"
+      },
+      {
+        "word": "依然",
+        "answer": "いぜん",
+        "meaning": "still; as before"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "kanji": "個",
+    "answer": "コ",
+    "meaning": "individual; individual item; counter",
+    "onyomi": [
+      "コ(ko)"
+    ],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Quantity & Counting",
+    "examples": [
+      {
+        "word": "個人",
+        "answer": "こじん",
+        "meaning": "individual; private person"
+      },
+      {
+        "word": "個性",
+        "answer": "こせい",
+        "meaning": "individuality; personality"
+      },
+      {
+        "word": "個別",
+        "answer": "こべつ",
+        "meaning": "individual; separate"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "kanji": "倍",
+    "answer": "バイ",
+    "meaning": "times; double; multiple",
+    "onyomi": [
+      "バイ(bai)"
+    ],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Quantity & Comparison",
+    "examples": [
+      {
+        "word": "倍増",
+        "answer": "ばいぞう",
+        "meaning": "doubling; increase twofold"
+      },
+      {
+        "word": "倍率",
+        "answer": "ばいりつ",
+        "meaning": "magnification; multiplier"
+      },
+      {
+        "word": "二倍",
+        "answer": "にばい",
+        "meaning": "double; twice"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "kanji": "停",
+    "answer": "テイ",
+    "meaning": "stop; halt; suspend",
+    "onyomi": [
+      "テイ(tei)"
+    ],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Movement & Action",
+    "examples": [
+      {
+        "word": "停止",
+        "answer": "ていし",
+        "meaning": "stop; suspension"
+      },
+      {
+        "word": "停電",
+        "answer": "ていでん",
+        "meaning": "power outage"
+      },
+      {
+        "word": "停車",
+        "answer": "ていしゃ",
+        "meaning": "stopping a vehicle"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "kanji": "傾",
+    "answer": "ケイ",
+    "meaning": "lean; incline; tend toward",
+    "onyomi": [
+      "ケイ(kei)"
+    ],
+    "kunyomi": [
+      "かたむ・く(katamu・ku)",
+      "かたむ・ける(katamu・keru)"
+    ],
+    "jlpt": "N2",
+    "category": "Direction & Movement",
+    "examples": [
+      {
+        "word": "傾向",
+        "answer": "けいこう",
+        "meaning": "tendency; trend"
+      },
+      {
+        "word": "傾斜",
+        "answer": "けいしゃ",
+        "meaning": "inclination; slope"
+      },
+      {
+        "word": "傾く",
+        "answer": "かたむく",
+        "meaning": "to lean; to tilt"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "kanji": "像",
+    "answer": "ゾウ",
+    "meaning": "image; figure; statue",
+    "onyomi": [
+      "ゾウ(zou)"
+    ],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Appearance & Representation",
+    "examples": [
+      {
+        "word": "想像",
+        "answer": "そうぞう",
+        "meaning": "imagination"
+      },
+      {
+        "word": "画像",
+        "answer": "がぞう",
+        "meaning": "image; picture"
+      },
+      {
+        "word": "映像",
+        "answer": "えいぞう",
+        "meaning": "video; visual image"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "kanji": "億",
+    "answer": "オク",
+    "meaning": "hundred million (100,000,000)",
+    "onyomi": [
+      "オク(oku)"
+    ],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Numbers & Quantity",
+    "examples": [
+      {
+        "word": "億万長者",
+        "answer": "おくまんちょうじゃ",
+        "meaning": "multi-millionaire"
+      },
+      {
+        "word": "十億",
+        "answer": "じゅうおく",
+        "meaning": "one billion"
+      },
+      {
+        "word": "数億",
+        "answer": "すうおく",
+        "meaning": "several hundred million"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "kanji": "兆",
+    "answer": "チョウ",
+    "meaning": "trillion; omen; sign",
+    "onyomi": [
+      "チョウ(chou)"
+    ],
+    "kunyomi": [
+      "きざ・す(kiza・su)",
+      "きざ・し(kiza・shi)"
+    ],
+    "jlpt": "N2",
+    "category": "Numbers & Signs",
+    "examples": [
+      {
+        "word": "兆候",
+        "answer": "ちょうこう",
+        "meaning": "sign; indication; symptom"
+      },
+      {
+        "word": "前兆",
+        "answer": "ぜんちょう",
+        "meaning": "omen; forewarning"
+      },
+      {
+        "word": "一兆",
+        "answer": "いっちょう",
+        "meaning": "one trillion"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "kanji": "児",
+    "answer": "ジ",
+    "meaning": "child; young child",
+    "onyomi": [
+      "ジ(ji)",
+      "ニ(ni)"
+    ],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "People & Age",
+    "examples": [
+      {
+        "word": "児童",
+        "answer": "じどう",
+        "meaning": "children; schoolchildren"
+      },
+      {
+        "word": "幼児",
+        "answer": "ようじ",
+        "meaning": "infant; preschool child"
+      },
+      {
+        "word": "育児",
+        "answer": "いくじ",
+        "meaning": "childcare; child-rearing"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "kanji": "党",
+    "answer": "トウ",
+    "meaning": "political party; group; faction",
+    "onyomi": [
+      "トウ(tou)"
+    ],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Politics & Society",
+    "examples": [
+      {
+        "word": "政党",
+        "answer": "せいとう",
+        "meaning": "political party"
+      },
+      {
+        "word": "与党",
+        "answer": "よとう",
+        "meaning": "ruling party"
+      },
+      {
+        "word": "野党",
+        "answer": "やとう",
+        "meaning": "opposition party"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "kanji": "兵",
+    "answer": "ヘイ",
+    "meaning": "soldier; military; army",
+    "onyomi": [
+      "ヘイ(hei)",
+      "ヒョウ(hyou)"
+    ],
+    "kunyomi": [
+      "つわもの(tsuwamono)"
+    ],
+    "jlpt": "N2",
+    "category": "Military & Conflict",
+    "examples": [
+      {
+        "word": "兵士",
+        "answer": "へいし",
+        "meaning": "soldier"
+      },
+      {
+        "word": "兵器",
+        "answer": "へいき",
+        "meaning": "weapon; military equipment"
+      },
+      {
+        "word": "兵隊",
+        "answer": "へいたい",
+        "meaning": "soldier; troops"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "kanji": "冊",
+    "answer": "サツ",
+    "meaning": "book; volume; counter for books",
+    "onyomi": [
+      "サツ(satsu)",
+      "サク(saku)"
+    ],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Books & Counting",
+    "examples": [
+      {
+        "word": "冊数",
+        "answer": "さっすう",
+        "meaning": "number of books or volumes"
+      },
+      {
+        "word": "別冊",
+        "answer": "べっさつ",
+        "meaning": "separate volume; supplement"
+      },
+      {
+        "word": "一冊",
+        "answer": "いっさつ",
+        "meaning": "one book; one volume"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "kanji": "再",
+    "answer": "サイ",
+    "meaning": "again; once more; repeat",
+    "onyomi": [
+      "サイ(sai)",
+      "サ(sа)"
+    ],
+    "kunyomi": [
+      "ふたた・び(futata・bi)"
+    ],
+    "jlpt": "N2",
+    "category": "Time & Repetition",
+    "examples": [
+      {
+        "word": "再開",
+        "answer": "さいかい",
+        "meaning": "resumption; reopening"
+      },
+      {
+        "word": "再確認",
+        "answer": "さいかくにん",
+        "meaning": "reconfirmation; checking again"
+      },
+      {
+        "word": "再利用",
+        "answer": "さいりよう",
+        "meaning": "reuse; recycling"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "kanji": "凍",
+    "answer": "トウ",
+    "meaning": "freeze; become frozen",
+    "onyomi": [
+      "トウ(tou)"
+    ],
+    "kunyomi": [
+      "こお・る(koo・ru)",
+      "こご・える(kogo・eru)"
+    ],
+    "jlpt": "N2",
+    "category": "Weather & Temperature",
+    "examples": [
+      {
+        "word": "冷凍",
+        "answer": "れいとう",
+        "meaning": "freezing; frozen storage"
+      },
+      {
+        "word": "凍結",
+        "answer": "とうけつ",
+        "meaning": "freezing; being frozen"
+      },
+      {
+        "word": "凍死",
+        "answer": "とうし",
+        "meaning": "death from freezing"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "kanji": "刊",
+    "answer": "カン",
+    "meaning": "publish; publication; edition",
+    "onyomi": [
+      "カン(kan)"
+    ],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Media & Publishing",
+    "examples": [
+      {
+        "word": "刊行",
+        "answer": "かんこう",
+        "meaning": "publication; publishing"
+      },
+      {
+        "word": "週刊",
+        "answer": "しゅうかん",
+        "meaning": "weekly publication"
+      },
+      {
+        "word": "月刊",
+        "answer": "げっかん",
+        "meaning": "monthly publication"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "kanji": "刷",
+    "answer": "サツ",
+    "meaning": "print; printing",
+    "onyomi": [
+      "サツ(satsu)"
+    ],
+    "kunyomi": [
+      "す・る(su・ru)"
+    ],
+    "jlpt": "N2",
+    "category": "Media & Production",
+    "examples": [
+      {
+        "word": "印刷",
+        "answer": "いんさつ",
+        "meaning": "printing"
+      },
+      {
+        "word": "増刷",
+        "answer": "ぞうさつ",
+        "meaning": "additional printing; reprint"
+      },
+      {
+        "word": "刷毛",
+        "answer": "はけ",
+        "meaning": "brush"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "kanji": "券",
+    "answer": "ケン",
+    "meaning": "ticket; coupon; certificate",
+    "onyomi": [
+      "ケン(ken)"
+    ],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Travel & Documents",
+    "examples": [
+      {
+        "word": "乗車券",
+        "answer": "じょうしゃけん",
+        "meaning": "train ticket"
+      },
+      {
+        "word": "回数券",
+        "answer": "かいすうけん",
+        "meaning": "book of tickets; multiple-use ticket"
+      },
+      {
+        "word": "定期券",
+        "answer": "ていきけん",
+        "meaning": "commuter pass"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "kanji": "刺",
+    "answer": "シ",
+    "meaning": "stab; pierce; prick",
+    "onyomi": [
+      "シ(shi)"
+    ],
+    "kunyomi": [
+      "さ・す(sa・su)",
+      "さ・さる(sa・saru)"
+    ],
+    "jlpt": "N2",
+    "category": "Action & Movement",
+    "examples": [
+      {
+        "word": "刺激",
+        "answer": "しげき",
+        "meaning": "stimulation; stimulus"
+      },
+      {
+        "word": "名刺",
+        "answer": "めいし",
+        "meaning": "business card"
+      },
+      {
+        "word": "刺身",
+        "answer": "さしみ",
+        "meaning": "sashimi; raw fish"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "kanji": "則",
+    "answer": "ソク",
+    "meaning": "rule; regulation; principle",
+    "onyomi": [
+      "ソク(soku)"
+    ],
+    "kunyomi": [
+      "のっと・る(notto・ru)"
+    ],
+    "jlpt": "N2",
+    "category": "Rules & Regulations",
+    "examples": [
+      {
+        "word": "規則",
+        "answer": "きそく",
+        "meaning": "rule; regulation"
+      },
+      {
+        "word": "原則",
+        "answer": "げんそく",
+        "meaning": "principle; general rule"
+      },
+      {
+        "word": "法則",
+        "answer": "ほうそく",
+        "meaning": "law; principle"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "kanji": "副",
+    "answer": "フク",
+    "meaning": "vice; secondary; deputy",
+    "onyomi": [
+      "フク(fuku)"
+    ],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Position & Roles",
+    "examples": [
+      {
+        "word": "副作用",
+        "answer": "ふくさよう",
+        "meaning": "side effect"
+      },
+      {
+        "word": "副社長",
+        "answer": "ふくしゃちょう",
+        "meaning": "vice president"
+      },
+      {
+        "word": "副業",
+        "answer": "ふくぎょう",
+        "meaning": "side job; secondary occupation"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "kanji": "劇",
+    "answer": "ゲキ",
+    "meaning": "drama; play; intense",
+    "onyomi": [
+      "ゲキ(geki)"
+    ],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Arts & Entertainment",
+    "examples": [
+      {
+        "word": "劇場",
+        "answer": "げきじょう",
+        "meaning": "theater"
+      },
+      {
+        "word": "演劇",
+        "answer": "えんげき",
+        "meaning": "drama; theatrical performance"
+      },
+      {
+        "word": "劇的",
+        "answer": "げきてき",
+        "meaning": "dramatic; remarkable"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "kanji": "効",
+    "answer": "コウ",
+    "meaning": "effect; effectiveness; work",
+    "onyomi": [
+      "コウ(kou)"
+    ],
+    "kunyomi": [
+      "き・く(ki・ku)"
+    ],
+    "jlpt": "N2",
+    "category": "Results & Effectiveness",
+    "examples": [
+      {
+        "word": "効果",
+        "answer": "こうか",
+        "meaning": "effect; result"
+      },
+      {
+        "word": "有効",
+        "answer": "ゆうこう",
+        "meaning": "effective; valid"
+      },
+      {
+        "word": "効率",
+        "answer": "こうりつ",
+        "meaning": "efficiency"
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "kanji": "勇",
+    "answer": "ユウ",
+    "meaning": "courage; bravery",
+    "onyomi": [
+      "ユウ(yuu)"
+    ],
+    "kunyomi": [
+      "いさ・む(isa・mu)"
+    ],
+    "jlpt": "N2",
+    "category": "Personality & Emotion",
+    "examples": [
+      {
+        "word": "勇気",
+        "answer": "ゆうき",
+        "meaning": "courage; bravery"
+      },
+      {
+        "word": "勇敢",
+        "answer": "ゆうかん",
+        "meaning": "brave; courageous"
+      },
+      {
+        "word": "勇者",
+        "answer": "ゆうしゃ",
+        "meaning": "hero; brave person"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "kanji": "募",
+    "answer": "ボ",
+    "meaning": "recruit; gather; invite applications",
+    "onyomi": [
+      "ボ(bo)"
+    ],
+    "kunyomi": [
+      "つの・る(tsuno・ru)"
+    ],
+    "jlpt": "N2",
+    "category": "Work & Recruitment",
+    "examples": [
+      {
+        "word": "募集",
+        "answer": "ぼしゅう",
+        "meaning": "recruitment; invitation"
+      },
+      {
+        "word": "応募",
+        "answer": "おうぼ",
+        "meaning": "application; applying"
+      },
+      {
+        "word": "募金",
+        "answer": "ぼきん",
+        "meaning": "fundraising; donation collection"
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "kanji": "勢",
+    "answer": "セイ",
+    "meaning": "force; power; energy; momentum",
+    "onyomi": [
+      "セイ(sei)",
+      "ゼイ(zei)"
+    ],
+    "kunyomi": [
+      "いきお・い(ikio・i)"
+    ],
+    "jlpt": "N2",
+    "category": "Power & Energy",
+    "examples": [
+      {
+        "word": "勢力",
+        "answer": "せいりょく",
+        "meaning": "influence; power"
+      },
+      {
+        "word": "勢い",
+        "answer": "いきおい",
+        "meaning": "momentum; force"
+      },
+      {
+        "word": "大勢",
+        "answer": "おおぜい",
+        "meaning": "large number of people"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "kanji": "包",
+    "answer": "ホウ",
+    "meaning": "wrap; package; cover",
+    "onyomi": [
+      "ホウ(hou)"
+    ],
+    "kunyomi": [
+      "つつ・む(tsutsu・mu)"
+    ],
+    "jlpt": "N2",
+    "category": "Action & Packaging",
+    "examples": [
+      {
+        "word": "包装",
+        "answer": "ほうそう",
+        "meaning": "packaging; wrapping"
+      },
+      {
+        "word": "包帯",
+        "answer": "ほうたい",
+        "meaning": "bandage"
+      },
+      {
+        "word": "小包",
+        "answer": "こづつみ",
+        "meaning": "parcel; package"
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "kanji": "匹",
+    "answer": "ヒツ",
+    "meaning": "counter for small animals",
+    "onyomi": [
+      "ヒツ(hitsu)"
+    ],
+    "kunyomi": [
+      "ひき(hiki)"
+    ],
+    "jlpt": "N2",
+    "category": "Animals & Counting",
+    "examples": [
+      {
+        "word": "一匹",
+        "answer": "いっぴき",
+        "meaning": "one small animal"
+      },
+      {
+        "word": "三匹",
+        "answer": "さんびき",
+        "meaning": "three small animals"
+      },
+      {
+        "word": "匹敵",
+        "answer": "ひってき",
+        "meaning": "to equal; to rival"
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "kanji": "区",
+    "answer": "ク",
+    "meaning": "district; ward; section",
+    "onyomi": [
+      "ク(ku)",
+      "オウ(ou)"
+    ],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Places & Geography",
+    "examples": [
+      {
+        "word": "区域",
+        "answer": "くいき",
+        "meaning": "area; zone"
+      },
+      {
+        "word": "区別",
+        "answer": "くべつ",
+        "meaning": "distinction; classification"
+      },
+      {
+        "word": "区役所",
+        "answer": "くやくしょ",
+        "meaning": "ward office"
+      }
+    ]
+  },
+
+  {
+    "id": 43,
+    "kanji": "卒",
+    "answer": "ソツ",
+    "meaning": "graduate; finish; soldier",
+    "onyomi": ["ソツ(sotsu)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Education & Completion",
+    "examples": [
+      {
+        "word": "卒業",
+        "answer": "そつぎょう",
+        "meaning": "graduation"
+      },
+      {
+        "word": "卒業生",
+        "answer": "そつぎょうせい",
+        "meaning": "graduate; alumnus"
+      },
+      {
+        "word": "卒論",
+        "answer": "そつろん",
+        "meaning": "graduation thesis"
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "kanji": "協",
+    "answer": "キョウ",
+    "meaning": "cooperate; collaborate; work together",
+    "onyomi": ["キョウ(kyou)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Cooperation & Relationships",
+    "examples": [
+      {
+        "word": "協力",
+        "answer": "きょうりょく",
+        "meaning": "cooperation; assistance"
+      },
+      {
+        "word": "協会",
+        "answer": "きょうかい",
+        "meaning": "association; organization"
+      },
+      {
+        "word": "協議",
+        "answer": "きょうぎ",
+        "meaning": "discussion; consultation"
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "kanji": "占",
+    "answer": "セン",
+    "meaning": "occupy; fortune-telling; take possession",
+    "onyomi": ["セン(sen)"],
+    "kunyomi": ["し・める(shi・meru)", "うらな・う(urana・u)"],
+    "jlpt": "N2",
+    "category": "Position & Prediction",
+    "examples": [
+      {
+        "word": "占領",
+        "answer": "せんりょう",
+        "meaning": "occupation; taking control"
+      },
+      {
+        "word": "占有",
+        "answer": "せんゆう",
+        "meaning": "possession; exclusive occupation"
+      },
+      {
+        "word": "占い",
+        "answer": "うらない",
+        "meaning": "fortune-telling"
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "kanji": "印",
+    "answer": "イン",
+    "meaning": "mark; seal; stamp; sign",
+    "onyomi": ["イン(in)"],
+    "kunyomi": ["しるし(shirushi)", "しる・す(shiru・su)"],
+    "jlpt": "N2",
+    "category": "Signs & Documents",
+    "examples": [
+      {
+        "word": "印刷",
+        "answer": "いんさつ",
+        "meaning": "printing"
+      },
+      {
+        "word": "印象",
+        "answer": "いんしょう",
+        "meaning": "impression"
+      },
+      {
+        "word": "目印",
+        "answer": "めじるし",
+        "meaning": "landmark; identifying mark"
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "kanji": "卵",
+    "answer": "ラン",
+    "meaning": "egg; ovum",
+    "onyomi": ["ラン(ran)"],
+    "kunyomi": ["たまご(tamago)"],
+    "jlpt": "N2",
+    "category": "Food & Nature",
+    "examples": [
+      {
+        "word": "卵黄",
+        "answer": "らんおう",
+        "meaning": "egg yolk"
+      },
+      {
+        "word": "卵白",
+        "answer": "らんぱく",
+        "meaning": "egg white"
+      },
+      {
+        "word": "産卵",
+        "answer": "さんらん",
+        "meaning": "laying eggs; spawning"
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "kanji": "厚",
+    "answer": "コウ",
+    "meaning": "thick; deep; kind; generous",
+    "onyomi": ["コウ(kou)"],
+    "kunyomi": ["あつ・い(atsu・i)"],
+    "jlpt": "N2",
+    "category": "Size & Characteristics",
+    "examples": [
+      {
+        "word": "厚生",
+        "answer": "こうせい",
+        "meaning": "welfare; public health"
+      },
+      {
+        "word": "厚紙",
+        "answer": "あつがみ",
+        "meaning": "thick paper; cardboard"
+      },
+      {
+        "word": "厚着",
+        "answer": "あつぎ",
+        "meaning": "wearing thick clothing"
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "kanji": "双",
+    "answer": "ソウ",
+    "meaning": "pair; both; double",
+    "onyomi": ["ソウ(sou)"],
+    "kunyomi": ["ふた(futa)", "ふた・つ(futa・tsu)"],
+    "jlpt": "N2",
+    "category": "Quantity & Comparison",
+    "examples": [
+      {
+        "word": "双子",
+        "answer": "ふたご",
+        "meaning": "twins"
+      },
+      {
+        "word": "双方",
+        "answer": "そうほう",
+        "meaning": "both sides; both parties"
+      },
+      {
+        "word": "双眼鏡",
+        "answer": "そうがんきょう",
+        "meaning": "binoculars"
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "kanji": "叫",
+    "answer": "キョウ",
+    "meaning": "shout; scream; cry out",
+    "onyomi": ["キョウ(kyou)"],
+    "kunyomi": ["さけ・ぶ(sake・bu)"],
+    "jlpt": "N2",
+    "category": "Communication & Emotion",
+    "examples": [
+      {
+        "word": "叫ぶ",
+        "answer": "さけぶ",
+        "meaning": "to shout; to scream"
+      },
+      {
+        "word": "絶叫",
+        "answer": "ぜっきょう",
+        "meaning": "scream; loud shout"
+      },
+      {
+        "word": "叫び声",
+        "answer": "さけびごえ",
+        "meaning": "shout; scream"
+      }
+    ]
+  },
+  {
+    "id": 51,
+    "kanji": "召",
+    "answer": "ショウ",
+    "meaning": "summon; call; eat or drink (honorific)",
+    "onyomi": ["ショウ(shou)"],
+    "kunyomi": ["め・す(me・su)"],
+    "jlpt": "N2",
+    "category": "Communication & Honorifics",
+    "examples": [
+      {
+        "word": "召集",
+        "answer": "しょうしゅう",
+        "meaning": "convening; calling together"
+      },
+      {
+        "word": "召喚",
+        "answer": "しょうかん",
+        "meaning": "summons; calling forth"
+      },
+      {
+        "word": "召し上がる",
+        "answer": "めしあがる",
+        "meaning": "to eat or drink (honorific)"
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "kanji": "史",
+    "answer": "シ",
+    "meaning": "history; historical record",
+    "onyomi": ["シ(shi)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "History & Society",
+    "examples": [
+      {
+        "word": "歴史",
+        "answer": "れきし",
+        "meaning": "history"
+      },
+      {
+        "word": "史上",
+        "answer": "しじょう",
+        "meaning": "in history; ever"
+      },
+      {
+        "word": "史跡",
+        "answer": "しせき",
+        "meaning": "historical site"
+      }
+    ]
+  },
+  {
+    "id": 53,
+    "kanji": "各",
+    "answer": "カク",
+    "meaning": "each; every; respective",
+    "onyomi": ["カク(kaku)"],
+    "kunyomi": ["おのおの(ono・ono)"],
+    "jlpt": "N2",
+    "category": "Quantity & General",
+    "examples": [
+      {
+        "word": "各国",
+        "answer": "かっこく",
+        "meaning": "each country; various countries"
+      },
+      {
+        "word": "各自",
+        "answer": "かくじ",
+        "meaning": "each person; individually"
+      },
+      {
+        "word": "各地",
+        "answer": "かくち",
+        "meaning": "various places; every region"
+      }
+    ]
+  },
+  {
+    "id": 54,
+    "kanji": "含",
+    "answer": "ガン",
+    "meaning": "contain; include; hold in the mouth",
+    "onyomi": ["ガン(gan)"],
+    "kunyomi": ["ふく・む(fuku・mu)", "ふく・める(fuku・meru)"],
+    "jlpt": "N2",
+    "category": "Content & Inclusion",
+    "examples": [
+      {
+        "word": "含有",
+        "answer": "がんゆう",
+        "meaning": "containment; inclusion"
+      },
+      {
+        "word": "含蓄",
+        "answer": "がんちく",
+        "meaning": "implication; hidden meaning"
+      },
+      {
+        "word": "含む",
+        "answer": "ふくむ",
+        "meaning": "to contain; to include"
+      }
+    ]
+  },
+  {
+    "id": 55,
+    "kanji": "周",
+    "answer": "シュウ",
+    "meaning": "around; circumference; surrounding",
+    "onyomi": ["シュウ(shuu)"],
+    "kunyomi": ["まわ・り(mawa・ri)"],
+    "jlpt": "N2",
+    "category": "Position & Distance",
+    "examples": [
+      {
+        "word": "周囲",
+        "answer": "しゅうい",
+        "meaning": "surroundings; circumference"
+      },
+      {
+        "word": "周辺",
+        "answer": "しゅうへん",
+        "meaning": "surrounding area; vicinity"
+      },
+      {
+        "word": "一周",
+        "answer": "いっしゅう",
+        "meaning": "one round; one lap"
+      }
+    ]
+  },
+  {
+    "id": 56,
+    "kanji": "咲",
+    "answer": "ショウ",
+    "meaning": "bloom; blossom",
+    "onyomi": ["ショウ(shou)"],
+    "kunyomi": ["さ・く(sa・ku)"],
+    "jlpt": "N2",
+    "category": "Nature & Plants",
+    "examples": [
+      {
+        "word": "咲く",
+        "answer": "さく",
+        "meaning": "to bloom; to blossom"
+      },
+      {
+        "word": "咲き始める",
+        "answer": "さきはじめる",
+        "meaning": "to begin blooming"
+      },
+      {
+        "word": "遅咲き",
+        "answer": "おそざき",
+        "meaning": "late blooming; late bloomer"
+      }
+    ]
+  },
+  {
+    "id": 57,
+    "kanji": "喫",
+    "answer": "キツ",
+    "meaning": "consume; smoke; drink",
+    "onyomi": ["キツ(kitsu)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Food & Daily Life",
+    "examples": [
+      {
+        "word": "喫茶",
+        "answer": "きっさ",
+        "meaning": "tea drinking; coffee shop"
+      },
+      {
+        "word": "喫煙",
+        "answer": "きつえん",
+        "meaning": "smoking"
+      },
+      {
+        "word": "喫茶店",
+        "answer": "きっさてん",
+        "meaning": "coffee shop; café"
+      }
+    ]
+  },
+  {
+    "id": 58,
+    "kanji": "営",
+    "answer": "エイ",
+    "meaning": "manage; operate; conduct business",
+    "onyomi": ["エイ(ei)"],
+    "kunyomi": ["いとな・む(itona・mu)"],
+    "jlpt": "N2",
+    "category": "Business & Management",
+    "examples": [
+      {
+        "word": "営業",
+        "answer": "えいぎょう",
+        "meaning": "business; sales; operation"
+      },
+      {
+        "word": "経営",
+        "answer": "けいえい",
+        "meaning": "management; administration"
+      },
+      {
+        "word": "運営",
+        "answer": "うんえい",
+        "meaning": "operation; management"
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "kanji": "団",
+    "answer": "ダン",
+    "meaning": "group; organization; association",
+    "onyomi": ["ダン(dan)", "トン(ton)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Groups & Organizations",
+    "examples": [
+      {
+        "word": "団体",
+        "answer": "だんたい",
+        "meaning": "group; organization"
+      },
+      {
+        "word": "集団",
+        "answer": "しゅうだん",
+        "meaning": "group; crowd"
+      },
+      {
+        "word": "団結",
+        "answer": "だんけつ",
+        "meaning": "unity; solidarity"
+      }
+    ]
+  },
+  {
+    "id": 60,
+    "kanji": "囲",
+    "answer": "イ",
+    "meaning": "surround; enclose; encircle",
+    "onyomi": ["イ(i)"],
+    "kunyomi": ["かこ・む(kako・mu)", "かこ・う(kako・u)"],
+    "jlpt": "N2",
+    "category": "Position & Boundaries",
+    "examples": [
+      {
+        "word": "周囲",
+        "answer": "しゅうい",
+        "meaning": "surroundings; circumference"
+      },
+      {
+        "word": "範囲",
+        "answer": "はんい",
+        "meaning": "range; scope"
+      },
+      {
+        "word": "囲む",
+        "answer": "かこむ",
+        "meaning": "to surround; to enclose"
+      }
+    ]
+  },
+  {
+    "id": 61,
+    "kanji": "固",
+    "answer": "コ",
+    "meaning": "hard; solid; firm; fixed",
+    "onyomi": ["コ(ko)"],
+    "kunyomi": ["かた・い(kata・i)", "かた・まる(kata・maru)", "かた・める(kata・meru)"],
+    "jlpt": "N2",
+    "category": "Condition & Characteristics",
+    "examples": [
+      {
+        "word": "固定",
+        "answer": "こてい",
+        "meaning": "fixing; fixed"
+      },
+      {
+        "word": "固体",
+        "answer": "こたい",
+        "meaning": "solid; solid matter"
+      },
+      {
+        "word": "固有",
+        "answer": "こゆう",
+        "meaning": "unique; inherent; peculiar"
+      }
+    ]
+  },
+  {
+    "id": 62,
+    "kanji": "圧",
+    "answer": "アツ",
+    "meaning": "pressure; force; oppression",
+    "onyomi": ["アツ(atsu)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Force & Pressure",
+    "examples": [
+      {
+        "word": "圧力",
+        "answer": "あつりょく",
+        "meaning": "pressure; force"
+      },
+      {
+        "word": "血圧",
+        "answer": "けつあつ",
+        "meaning": "blood pressure"
+      },
+      {
+        "word": "圧倒",
+        "answer": "あっとう",
+        "meaning": "overwhelm; overpower"
+      }
+    ]
+  },
+  {
+    "id": 63,
+    "kanji": "坂",
+    "answer": "ハン",
+    "meaning": "slope; hill",
+    "onyomi": ["ハン(han)"],
+    "kunyomi": ["さか(saka)"],
+    "jlpt": "N2",
+    "category": "Places & Geography",
+    "examples": [
+      {
+        "word": "坂道",
+        "answer": "さかみち",
+        "meaning": "slope; hill road"
+      },
+      {
+        "word": "上り坂",
+        "answer": "のぼりざか",
+        "meaning": "uphill slope"
+      },
+      {
+        "word": "下り坂",
+        "answer": "くだりざか",
+        "meaning": "downhill slope; decline"
+      }
+    ]
+  },
+  {
+    "id": 64,
+    "kanji": "均",
+    "answer": "キン",
+    "meaning": "equal; average; uniform",
+    "onyomi": ["キン(kin)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Quantity & Equality",
+    "examples": [
+      {
+        "word": "平均",
+        "answer": "へいきん",
+        "meaning": "average; mean"
+      },
+      {
+        "word": "均等",
+        "answer": "きんとう",
+        "meaning": "equal; even; uniform"
+      },
+      {
+        "word": "均一",
+        "answer": "きんいつ",
+        "meaning": "uniform; equal"
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "kanji": "型",
+    "answer": "ケイ",
+    "meaning": "type; model; pattern; mold",
+    "onyomi": ["ケイ(kei)"],
+    "kunyomi": ["かた(kata)"],
+    "jlpt": "N2",
+    "category": "Types & Classification",
+    "examples": [
+      {
+        "word": "典型",
+        "answer": "てんけい",
+        "meaning": "typical example; model"
+      },
+      {
+        "word": "大型",
+        "answer": "おおがた",
+        "meaning": "large-sized; large type"
+      },
+      {
+        "word": "新型",
+        "answer": "しんがた",
+        "meaning": "new model; new type"
+      }
+    ]
+  },
+  {
+    "id": 66,
+    "kanji": "埋",
+    "answer": "マイ",
+    "meaning": "bury; fill; cover",
+    "onyomi": ["マイ(mai)"],
+    "kunyomi": ["う・める(u・meru)", "う・まる(u・maru)", "う・もれる(u・moreru)"],
+    "jlpt": "N2",
+    "category": "Action & Position",
+    "examples": [
+      {
+        "word": "埋蔵",
+        "answer": "まいぞう",
+        "meaning": "burial; underground deposit"
+      },
+      {
+        "word": "埋立地",
+        "answer": "うめたてち",
+        "meaning": "reclaimed land"
+      },
+      {
+        "word": "埋める",
+        "answer": "うめる",
+        "meaning": "to bury; to fill"
+      }
+    ]
+  },
+  {
+    "id": 67,
+    "kanji": "城",
+    "answer": "ジョウ",
+    "meaning": "castle; fortress",
+    "onyomi": ["ジョウ(jou)"],
+    "kunyomi": ["しろ(shiro)", "しろ・い(shiro・i)"],
+    "jlpt": "N2",
+    "category": "Buildings & History",
+    "examples": [
+      {
+        "word": "城下町",
+        "answer": "じょうかまち",
+        "meaning": "castle town"
+      },
+      {
+        "word": "城主",
+        "answer": "じょうしゅ",
+        "meaning": "castle lord"
+      },
+      {
+        "word": "城跡",
+        "answer": "しろあと",
+        "meaning": "castle ruins"
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "kanji": "域",
+    "answer": "イキ",
+    "meaning": "region; area; territory; boundary",
+    "onyomi": ["イキ(iki)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Places & Geography",
+    "examples": [
+      {
+        "word": "地域",
+        "answer": "ちいき",
+        "meaning": "region; area"
+      },
+      {
+        "word": "区域",
+        "answer": "くいき",
+        "meaning": "district; zone"
+      },
+      {
+        "word": "領域",
+        "answer": "りょういき",
+        "meaning": "territory; domain; field"
+      }
+    ]
+  },
+
+  {
+    "id": 69,
+    "kanji": "塔",
+    "answer": "トウ",
+    "meaning": "tower; pagoda",
+    "onyomi": ["トウ(tou)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Buildings & Structures",
+    "examples": [
+      {
+        "word": "塔",
+        "answer": "とう",
+        "meaning": "tower; pagoda"
+      },
+      {
+        "word": "鉄塔",
+        "answer": "てっとう",
+        "meaning": "steel tower"
+      },
+      {
+        "word": "五重塔",
+        "answer": "ごじゅうのとう",
+        "meaning": "five-story pagoda"
+      }
+    ]
+  },
+  {
+    "id": 70,
+    "kanji": "塗",
+    "answer": "ト",
+    "meaning": "paint; coat; apply",
+    "onyomi": ["ト(to)"],
+    "kunyomi": ["ぬ・る(nu・ru)"],
+    "jlpt": "N2",
+    "category": "Action & Materials",
+    "examples": [
+      {
+        "word": "塗装",
+        "answer": "とそう",
+        "meaning": "painting; coating"
+      },
+      {
+        "word": "塗料",
+        "answer": "とりょう",
+        "meaning": "paint; coating material"
+      },
+      {
+        "word": "塗る",
+        "answer": "ぬる",
+        "meaning": "to paint; to apply"
+      }
+    ]
+  },
+  {
+    "id": 71,
+    "kanji": "塩",
+    "answer": "エン",
+    "meaning": "salt",
+    "onyomi": ["エン(en)"],
+    "kunyomi": ["しお(shio)"],
+    "jlpt": "N2",
+    "category": "Food & Ingredients",
+    "examples": [
+      {
+        "word": "塩分",
+        "answer": "えんぶん",
+        "meaning": "salt content"
+      },
+      {
+        "word": "塩水",
+        "answer": "しおみず",
+        "meaning": "salt water"
+      },
+      {
+        "word": "食塩",
+        "answer": "しょくえん",
+        "meaning": "table salt"
+      }
+    ]
+  },
+  {
+    "id": 72,
+    "kanji": "境",
+    "answer": "キョウ",
+    "meaning": "boundary; border; circumstances",
+    "onyomi": ["キョウ(kyou)", "ケイ(kei)"],
+    "kunyomi": ["さかい(sakai)"],
+    "jlpt": "N2",
+    "category": "Places & Boundaries",
+    "examples": [
+      {
+        "word": "環境",
+        "answer": "かんきょう",
+        "meaning": "environment"
+      },
+      {
+        "word": "国境",
+        "answer": "こっきょう",
+        "meaning": "national border"
+      },
+      {
+        "word": "境界",
+        "answer": "きょうかい",
+        "meaning": "boundary; border"
+      }
+    ]
+  },
+  {
+    "id": 73,
+    "kanji": "央",
+    "answer": "オウ",
+    "meaning": "center; middle",
+    "onyomi": ["オウ(ou)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Position & Location",
+    "examples": [
+      {
+        "word": "中央",
+        "answer": "ちゅうおう",
+        "meaning": "center; middle"
+      },
+      {
+        "word": "中央線",
+        "answer": "ちゅうおうせん",
+        "meaning": "Chuo Line"
+      },
+      {
+        "word": "中央部",
+        "answer": "ちゅうおうぶ",
+        "meaning": "central part"
+      }
+    ]
+  },
+  {
+    "id": 74,
+    "kanji": "奥",
+    "answer": "オウ",
+    "meaning": "inner part; interior; deep",
+    "onyomi": ["オウ(ou)"],
+    "kunyomi": ["おく(oku)"],
+    "jlpt": "N2",
+    "category": "Position & Distance",
+    "examples": [
+      {
+        "word": "奥行き",
+        "answer": "おくゆき",
+        "meaning": "depth"
+      },
+      {
+        "word": "奥様",
+        "answer": "おくさま",
+        "meaning": "wife; someone's wife (polite)"
+      },
+      {
+        "word": "奥深い",
+        "answer": "おくぶかい",
+        "meaning": "profound; deep"
+      }
+    ]
+  },
+  {
+    "id": 75,
+    "kanji": "姓",
+    "answer": "セイ",
+    "meaning": "surname; family name",
+    "onyomi": ["セイ(sei)", "ショウ(shou)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "People & Identity",
+    "examples": [
+      {
+        "word": "姓",
+        "answer": "せい",
+        "meaning": "surname; family name"
+      },
+      {
+        "word": "姓名",
+        "answer": "せいめい",
+        "meaning": "full name"
+      },
+      {
+        "word": "旧姓",
+        "answer": "きゅうせい",
+        "meaning": "maiden name; former surname"
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "kanji": "委",
+    "answer": "イ",
+    "meaning": "entrust; committee; delegate",
+    "onyomi": ["イ(i)"],
+    "kunyomi": ["ゆだ・ねる(yuda・neru)"],
+    "jlpt": "N2",
+    "category": "Work & Responsibility",
+    "examples": [
+      {
+        "word": "委員",
+        "answer": "いいん",
+        "meaning": "committee member"
+      },
+      {
+        "word": "委員会",
+        "answer": "いいんかい",
+        "meaning": "committee"
+      },
+      {
+        "word": "委任",
+        "answer": "いにん",
+        "meaning": "delegation; entrusting"
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "kanji": "季",
+    "answer": "キ",
+    "meaning": "season; period",
+    "onyomi": ["キ(ki)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Time & Seasons",
+    "examples": [
+      {
+        "word": "季節",
+        "answer": "きせつ",
+        "meaning": "season"
+      },
+      {
+        "word": "四季",
+        "answer": "しき",
+        "meaning": "four seasons"
+      },
+      {
+        "word": "季刊",
+        "answer": "きかん",
+        "meaning": "quarterly publication"
+      }
+    ]
+  },
+  {
+    "id": 78,
+    "kanji": "孫",
+    "answer": "ソン",
+    "meaning": "grandchild; descendant",
+    "onyomi": ["ソン(son)"],
+    "kunyomi": ["まご(mago)"],
+    "jlpt": "N2",
+    "category": "Family & Relationships",
+    "examples": [
+      {
+        "word": "孫",
+        "answer": "まご",
+        "meaning": "grandchild"
+      },
+      {
+        "word": "子孫",
+        "answer": "しそん",
+        "meaning": "descendants; offspring"
+      },
+      {
+        "word": "孫娘",
+        "answer": "まごむすめ",
+        "meaning": "granddaughter"
+      }
+    ]
+  },
+  {
+    "id": 79,
+    "kanji": "宇",
+    "answer": "ウ",
+    "meaning": "universe; space; roof",
+    "onyomi": ["ウ(u)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Space & Universe",
+    "examples": [
+      {
+        "word": "宇宙",
+        "answer": "うちゅう",
+        "meaning": "universe; space"
+      },
+      {
+        "word": "宇宙船",
+        "answer": "うちゅうせん",
+        "meaning": "spaceship"
+      },
+      {
+        "word": "宇宙人",
+        "answer": "うちゅうじん",
+        "meaning": "alien; extraterrestrial"
+      }
+    ]
+  },
+  {
+    "id": 80,
+    "kanji": "宝",
+    "answer": "ホウ",
+    "meaning": "treasure; precious object",
+    "onyomi": ["ホウ(hou)"],
+    "kunyomi": ["たから(takara)"],
+    "jlpt": "N2",
+    "category": "Value & Possessions",
+    "examples": [
+      {
+        "word": "宝物",
+        "answer": "たからもの",
+        "meaning": "treasure; precious thing"
+      },
+      {
+        "word": "宝石",
+        "answer": "ほうせき",
+        "meaning": "jewel; gemstone"
+      },
+      {
+        "word": "宝庫",
+        "answer": "ほうこ",
+        "meaning": "treasure house; rich source"
+      }
+    ]
+  },
+  {
+    "id": 81,
+    "kanji": "寺",
+    "answer": "ジ",
+    "meaning": "temple; Buddhist temple",
+    "onyomi": ["ジ(ji)"],
+    "kunyomi": ["てら(tera)"],
+    "jlpt": "N2",
+    "category": "Religion & Buildings",
+    "examples": [
+      {
+        "word": "寺院",
+        "answer": "じいん",
+        "meaning": "temple"
+      },
+      {
+        "word": "寺",
+        "answer": "てら",
+        "meaning": "Buddhist temple"
+      },
+      {
+        "word": "寺社",
+        "answer": "じしゃ",
+        "meaning": "temples and shrines"
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "kanji": "封",
+    "answer": "フウ",
+    "meaning": "seal; enclose;封",
+    "onyomi": ["フウ(fuu)", "ホウ(hou)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Documents & Packaging",
+    "examples": [
+      {
+        "word": "封筒",
+        "answer": "ふうとう",
+        "meaning": "envelope"
+      },
+      {
+        "word": "封印",
+        "answer": "ふういん",
+        "meaning": "seal; sealing"
+      },
+      {
+        "word": "開封",
+        "answer": "かいふう",
+        "meaning": "opening a sealed package"
+      }
+    ]
+  },
+  {
+    "id": 83,
+    "kanji": "専",
+    "answer": "セン",
+    "meaning": "specialize; exclusive; dedicated",
+    "onyomi": ["セン(sen)"],
+    "kunyomi": ["もっぱ・ら(moppa・ra)"],
+    "jlpt": "N2",
+    "category": "Work & Specialization",
+    "examples": [
+      {
+        "word": "専門",
+        "answer": "せんもん",
+        "meaning": "specialty; specialization"
+      },
+      {
+        "word": "専用",
+        "answer": "せんよう",
+        "meaning": "exclusive use; dedicated"
+      },
+      {
+        "word": "専攻",
+        "answer": "せんこう",
+        "meaning": "major; specialization"
+      }
+    ]
+  },
+  {
+    "id": 84,
+    "kanji": "将",
+    "answer": "ショウ",
+    "meaning": "commander; future; lead",
+    "onyomi": ["ショウ(shou)"],
+    "kunyomi": ["まさ・に(masa・ni)"],
+    "jlpt": "N2",
+    "category": "Leadership & Future",
+    "examples": [
+      {
+        "word": "将来",
+        "answer": "しょうらい",
+        "meaning": "future"
+      },
+      {
+        "word": "将軍",
+        "answer": "しょうぐん",
+        "meaning": "general; shogun"
+      },
+      {
+        "word": "将棋",
+        "answer": "しょうぎ",
+        "meaning": "Japanese chess"
+      }
+    ]
+  },
+  {
+    "id": 85,
+    "kanji": "尊",
+    "answer": "ソン",
+    "meaning": "respect; honor; precious",
+    "onyomi": ["ソン(son)"],
+    "kunyomi": ["たっと・い(tatto・i)", "とうと・い(touto・i)", "たっと・ぶ(tatto・bu)", "とうと・ぶ(touto・bu)"],
+    "jlpt": "N2",
+    "category": "Respect & Values",
+    "examples": [
+      {
+        "word": "尊敬",
+        "answer": "そんけい",
+        "meaning": "respect; admiration"
+      },
+      {
+        "word": "尊重",
+        "answer": "そんちょう",
+        "meaning": "respect; esteem"
+      },
+      {
+        "word": "尊厳",
+        "answer": "そんげん",
+        "meaning": "dignity; honor"
+      }
+    ]
+  },
+  {
+    "id": 86,
+    "kanji": "導",
+    "answer": "ドウ",
+    "meaning": "guide; lead; direct",
+    "onyomi": ["ドウ(dou)"],
+    "kunyomi": ["みちび・く(michibi・ku)"],
+    "jlpt": "N2",
+    "category": "Guidance & Leadership",
+    "examples": [
+      {
+        "word": "指導",
+        "answer": "しどう",
+        "meaning": "guidance; instruction"
+      },
+      {
+        "word": "導入",
+        "answer": "どうにゅう",
+        "meaning": "introduction; implementation"
+      },
+      {
+        "word": "誘導",
+        "answer": "ゆうどう",
+        "meaning": "guidance; leading; navigation"
+      }
+    ]
+  },
+  {
+    "id": 87,
+    "kanji": "届",
+    "answer": "カイ",
+    "meaning": "deliver; reach; report",
+    "onyomi": [],
+    "kunyomi": ["とど・く(todo・ku)", "とど・ける(todo・keru)"],
+    "jlpt": "N2",
+    "category": "Communication & Delivery",
+    "examples": [
+      {
+        "word": "届ける",
+        "answer": "とどける",
+        "meaning": "to deliver; to send"
+      },
+      {
+        "word": "届く",
+        "answer": "とどく",
+        "meaning": "to reach; to arrive"
+      },
+      {
+        "word": "届け出",
+        "answer": "とどけで",
+        "meaning": "notification; official report"
+      }
+    ]
+  },
+  {
+    "id": 88,
+    "kanji": "層",
+    "answer": "ソウ",
+    "meaning": "layer; stratum; class",
+    "onyomi": ["ソウ(sou)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Structure & Society",
+    "examples": [
+      {
+        "word": "階層",
+        "answer": "かいそう",
+        "meaning": "class; hierarchy; layer"
+      },
+      {
+        "word": "地層",
+        "answer": "ちそう",
+        "meaning": "geological stratum"
+      },
+      {
+        "word": "高層",
+        "answer": "こうそう",
+        "meaning": "high-rise; high layer"
+      }
+    ]
+  },
+  {
+    "id": 89,
+    "kanji": "岩",
+    "answer": "ガン",
+    "meaning": "rock; boulder",
+    "onyomi": ["ガン(gan)"],
+    "kunyomi": ["いわ(iwa)"],
+    "jlpt": "N2",
+    "category": "Nature & Geography",
+    "examples": [
+      {
+        "word": "岩石",
+        "answer": "がんせき",
+        "meaning": "rock; stone"
+      },
+      {
+        "word": "岩場",
+        "answer": "いわば",
+        "meaning": "rocky area"
+      },
+      {
+        "word": "火山岩",
+        "answer": "かざんがん",
+        "meaning": "volcanic rock"
+      }
+    ]
+  },
+  {
+    "id": 90,
+    "kanji": "岸",
+    "answer": "ガン",
+    "meaning": "shore; coast; riverbank",
+    "onyomi": ["ガン(gan)"],
+    "kunyomi": ["きし(kishi)"],
+    "jlpt": "N2",
+    "category": "Nature & Geography",
+    "examples": [
+      {
+        "word": "海岸",
+        "answer": "かいがん",
+        "meaning": "coast; seashore"
+      },
+      {
+        "word": "岸辺",
+        "answer": "きしべ",
+        "meaning": "riverside; shore"
+      },
+      {
+        "word": "対岸",
+        "answer": "たいがん",
+        "meaning": "opposite shore"
+      }
+    ]
+  },
+  {
+    "id": 91,
+    "kanji": "島",
+    "answer": "トウ",
+    "meaning": "island",
+    "onyomi": ["トウ(tou)"],
+    "kunyomi": ["しま(shima)"],
+    "jlpt": "N2",
+    "category": "Nature & Geography",
+    "examples": [
+      {
+        "word": "島国",
+        "answer": "しまぐに",
+        "meaning": "island country"
+      },
+      {
+        "word": "半島",
+        "answer": "はんとう",
+        "meaning": "peninsula"
+      },
+      {
+        "word": "離島",
+        "answer": "りとう",
+        "meaning": "remote island"
+      }
+    ]
+  },
+  {
+    "id": 92,
+    "kanji": "州",
+    "answer": "シュウ",
+    "meaning": "state; province; region",
+    "onyomi": ["シュウ(shuu)"],
+    "kunyomi": ["す(su)"],
+    "jlpt": "N2",
+    "category": "Places & Geography",
+    "examples": [
+      {
+        "word": "州",
+        "answer": "しゅう",
+        "meaning": "state; province"
+      },
+      {
+        "word": "九州",
+        "answer": "きゅうしゅう",
+        "meaning": "Kyushu"
+      },
+      {
+        "word": "本州",
+        "answer": "ほんしゅう",
+        "meaning": "Honshu"
+      }
+    ]
+  },
+  {
+    "id": 93,
+    "kanji": "巨",
+    "answer": "キョ",
+    "meaning": "huge; enormous; giant",
+    "onyomi": ["キョ(kyo)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Size & Scale",
+    "examples": [
+      {
+        "word": "巨大",
+        "answer": "きょだい",
+        "meaning": "huge; enormous"
+      },
+      {
+        "word": "巨人",
+        "answer": "きょじん",
+        "meaning": "giant"
+      },
+      {
+        "word": "巨額",
+        "answer": "きょがく",
+        "meaning": "huge amount of money"
+      }
+    ]
+  },
+  {
+    "id": 94,
+    "kanji": "巻",
+    "answer": "カン",
+    "meaning": "volume; roll; wind; wrap",
+    "onyomi": ["カン(kan)"],
+    "kunyomi": ["ま・く(ma・ku)", "まき(maki)"],
+    "jlpt": "N2",
+    "category": "Books & Actions",
+    "examples": [
+      {
+        "word": "巻物",
+        "answer": "まきもの",
+        "meaning": "scroll"
+      },
+      {
+        "word": "一巻",
+        "answer": "いっかん",
+        "meaning": "one volume"
+      },
+      {
+        "word": "巻き込む",
+        "answer": "まきこむ",
+        "meaning": "to involve; to巻 in"
+      }
+    ]
+  },
+  {
+    "id": 95,
+    "kanji": "布",
+    "answer": "フ",
+    "meaning": "cloth; fabric; spread",
+    "onyomi": ["フ(fu)"],
+    "kunyomi": ["ぬの(nuno)"],
+    "jlpt": "N2",
+    "category": "Materials & Textiles",
+    "examples": [
+      {
+        "word": "布地",
+        "answer": "ぬのじ",
+        "meaning": "cloth; fabric"
+      },
+      {
+        "word": "毛布",
+        "answer": "もうふ",
+        "meaning": "blanket"
+      },
+      {
+        "word": "配布",
+        "answer": "はいふ",
+        "meaning": "distribution; handing out"
+      }
+    ]
+  },
+  {
+    "id": 96,
+    "kanji": "希",
+    "answer": "キ",
+    "meaning": "hope; rare; wish",
+    "onyomi": ["キ(ki)", "ケ(ke)"],
+    "kunyomi": ["まれ(mare)"],
+    "jlpt": "N2",
+    "category": "Hope & Possibility",
+    "examples": [
+      {
+        "word": "希望",
+        "answer": "きぼう",
+        "meaning": "hope; wish"
+      },
+      {
+        "word": "希少",
+        "answer": "きしょう",
+        "meaning": "rare; scarce"
+      },
+      {
+        "word": "希薄",
+        "answer": "きはく",
+        "meaning": "thin; diluted; scarce"
+      }
+    ]
+  },
+  {
+    "id": 97,
+    "kanji": "帯",
+    "answer": "タイ",
+    "meaning": "band; belt; zone; to wear",
+    "onyomi": ["タイ(tai)"],
+    "kunyomi": ["お・びる (o・biru)", "おび (obi)"],
+    "jlpt": "N2",
+    "category": "Clothing & Objects",
+    "examples": [
+      { "word": "携帯", "answer": "けいたい", "meaning": "mobile phone; portable" },
+      { "word": "地帯", "answer": "ちたい", "meaning": "zone; belt" },
+      { "word": "帯状", "answer": "おびじょう", "meaning": "band-shaped" }
+    ]
+  },
+  {
+    "id": 98,
+    "kanji": "帽",
+    "answer": "ボウ",
+    "meaning": "hat; cap",
+    "onyomi": ["ボウ(bou)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Clothing & Objects",
+    "examples": [
+      { "word": "帽子", "answer": "ぼうし", "meaning": "hat; cap" },
+      { "word": "脱帽", "answer": "だつぼう", "meaning": "taking off one's hat; admiration" },
+      { "word": "帽章", "answer": "ぼうしょう", "meaning": "cap badge" }
+    ]
+  },
+  {
+    "id": 99,
+    "kanji": "幅",
+    "answer": "フク",
+    "meaning": "width; breadth",
+    "onyomi": ["フク(fuku)"],
+    "kunyomi": ["はば (haba)"],
+    "jlpt": "N2",
+    "category": "Size & Measurement",
+    "examples": [
+      { "word": "幅広い", "answer": "はばひろい", "meaning": "wide; broad; extensive" },
+      { "word": "横幅", "answer": "よこはば", "meaning": "width" },
+      { "word": "大幅", "answer": "おおはば", "meaning": "large-scale; substantial" }
+    ]
+  },
+  {
+    "id": 100,
+    "kanji": "干",
+    "answer": "カン",
+    "meaning": "to dry; to interfere",
+    "onyomi": ["カン(kan)"],
+    "kunyomi": ["ほ・す (ho・su)", "ひ・る (hi・ru)"],
+    "jlpt": "N2",
+    "category": "Daily Life & Actions",
+    "examples": [
+      { "word": "干渉", "answer": "かんしょう", "meaning": "interference" },
+      { "word": "干物", "answer": "ひもの", "meaning": "dried fish" },
+      { "word": "干す", "answer": "ほす", "meaning": "to dry; to hang out to dry" }
+    ]
+  },
+  {
+    "id": 101,
+    "kanji": "幼",
+    "answer": "ヨウ",
+    "meaning": "young; childhood; immature",
+    "onyomi": ["ヨウ(you)"],
+    "kunyomi": ["おさな・い (osana・i)"],
+    "jlpt": "N2",
+    "category": "Age & Development",
+    "examples": [
+      { "word": "幼児", "answer": "ようじ", "meaning": "young child; toddler" },
+      { "word": "幼稚園", "answer": "ようちえん", "meaning": "kindergarten" },
+      { "word": "幼少", "answer": "ようしょう", "meaning": "early childhood" }
+    ]
+  },
+  {
+    "id": 102,
+    "kanji": "庁",
+    "answer": "チョウ",
+    "meaning": "government office; agency",
+    "onyomi": ["チョウ(chou)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Government & Organizations",
+    "examples": [
+      { "word": "官庁", "answer": "かんちょう", "meaning": "government office" },
+      { "word": "県庁", "answer": "けんちょう", "meaning": "prefectural office" },
+      { "word": "庁舎", "answer": "ちょうしゃ", "meaning": "government building" }
+    ]
+  },
+  {
+    "id": 103,
+    "kanji": "床",
+    "answer": "ショウ",
+    "meaning": "floor; bed",
+    "onyomi": ["ショウ(shou)"],
+    "kunyomi": ["ゆか (yuka)", "とこ (toko)"],
+    "jlpt": "N2",
+    "category": "Home & Buildings",
+    "examples": [
+      { "word": "床", "answer": "ゆか", "meaning": "floor" },
+      { "word": "床屋", "answer": "とこや", "meaning": "barber shop" },
+      { "word": "病床", "answer": "びょうしょう", "meaning": "sickbed" }
+    ]
+  },
+  {
+    "id": 104,
+    "kanji": "底",
+    "answer": "テイ",
+    "meaning": "bottom; base",
+    "onyomi": ["テイ(tei)"],
+    "kunyomi": ["そこ (soko)"],
+    "jlpt": "N2",
+    "category": "Position & Location",
+    "examples": [
+      { "word": "底", "answer": "そこ", "meaning": "bottom" },
+      { "word": "海底", "answer": "かいてい", "meaning": "seabed; ocean floor" },
+      { "word": "底辺", "answer": "ていへん", "meaning": "bottom; base" }
+    ]
+  },
+  {
+    "id": 105,
+    "kanji": "府",
+    "answer": "フ",
+    "meaning": "urban prefecture; government office",
+    "onyomi": ["フ(fu)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Government & Geography",
+    "examples": [
+      { "word": "政府", "answer": "せいふ", "meaning": "government" },
+      { "word": "大阪府", "answer": "おおさかふ", "meaning": "Osaka Prefecture" },
+      { "word": "府庁", "answer": "ふちょう", "meaning": "prefectural government office" }
+    ]
+  },
+  {
+    "id": 106,
+    "kanji": "庫",
+    "answer": "コ",
+    "meaning": "warehouse; storage",
+    "onyomi": ["コ(ko)", "ク(ku)"],
+    "kunyomi": ["くら (kura)"],
+    "jlpt": "N2",
+    "category": "Buildings & Storage",
+    "examples": [
+      { "word": "倉庫", "answer": "そうこ", "meaning": "warehouse" },
+      { "word": "車庫", "answer": "しゃこ", "meaning": "garage" },
+      { "word": "金庫", "answer": "きんこ", "meaning": "safe; strongbox" }
+    ]
+  },
+  {
+    "id": 107,
+    "kanji": "延",
+    "answer": "エン",
+    "meaning": "to extend; to postpone; to prolong",
+    "onyomi": ["エン(en)"],
+    "kunyomi": ["の・びる (no・biru)", "の・べる (no・beru)", "の・ばす (no・basu)"],
+    "jlpt": "N2",
+    "category": "Time & Actions",
+    "examples": [
+      { "word": "延期", "answer": "えんき", "meaning": "postponement" },
+      { "word": "延長", "answer": "えんちょう", "meaning": "extension; prolongation" },
+      { "word": "延ばす", "answer": "のばす", "meaning": "to extend; to lengthen" }
+    ]
+  },
+  {
+    "id": 108,
+    "kanji": "弱",
+    "answer": "ジャク",
+    "meaning": "weak; fragile",
+    "onyomi": ["ジャク(jaku)"],
+    "kunyomi": ["よわ・い (yowa・i)", "よわ・る (yowa・ru)", "よわ・める (yowa・meru)", "よわ・まる (yowa・maru)"],
+    "jlpt": "N2",
+    "category": "Strength & Condition",
+    "examples": [
+      { "word": "弱点", "answer": "じゃくてん", "meaning": "weak point; weakness" },
+      { "word": "弱気", "answer": "よわき", "meaning": "timid; lacking confidence" },
+      { "word": "弱まる", "answer": "よわまる", "meaning": "to weaken; to diminish" }
+    ]
+  },
+  {
+    "id": 109,
+    "kanji": "律",
+    "answer": "リツ",
+    "meaning": "law; regulation; rhythm",
+    "onyomi": ["リツ(ritsu)", "リチ(りち)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Rules & Society",
+    "examples": [
+      { "word": "法律", "answer": "ほうりつ", "meaning": "law" },
+      { "word": "規律", "answer": "きりつ", "meaning": "discipline; order" },
+      { "word": "自律", "answer": "じりつ", "meaning": "self-discipline; autonomy" }
+    ]
+  },
+  {
+    "id": 110,
+    "kanji": "復",
+    "answer": "フク",
+    "meaning": "to return; to restore; again",
+    "onyomi": ["フク(fuku)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Actions & Changes",
+    "examples": [
+      { "word": "復習", "answer": "ふくしゅう", "meaning": "review; revision" },
+      { "word": "回復", "answer": "かいふく", "meaning": "recovery" },
+      { "word": "復活", "answer": "ふっかつ", "meaning": "revival; resurrection" }
+    ]
+  },
+  {
+    "id": 111,
+    "kanji": "快",
+    "answer": "カイ",
+    "meaning": "pleasant; comfortable; refreshing",
+    "onyomi": ["カイ(kai)"],
+    "kunyomi": ["こころよ・い (kokoroyo・i)"],
+    "jlpt": "N2",
+    "category": "Feelings & Conditions",
+    "examples": [
+      { "word": "快適", "answer": "かいてき", "meaning": "comfortable" },
+      { "word": "快晴", "answer": "かいせい", "meaning": "clear and sunny weather" },
+      { "word": "不快", "answer": "ふかい", "meaning": "unpleasant; uncomfortable" }
+    ]
+  },
+  {
+    "id": 112,
+    "kanji": "恋",
+    "answer": "レン",
+    "meaning": "love; romance; to fall in love",
+    "onyomi": ["レン(ren)"],
+    "kunyomi": ["こい (koi)", "こい・しい (koi・shii)"],
+    "jlpt": "N2",
+    "category": "Feelings & Relationships",
+    "examples": [
+      { "word": "恋愛", "answer": "れんあい", "meaning": "romantic love" },
+      { "word": "恋人", "answer": "こいびと", "meaning": "lover; romantic partner" },
+      { "word": "失恋", "answer": "しつれん", "meaning": "broken heart; heartbreak" }
+    ]
+  },
+  {
+    "id": 113,
+    "kanji": "患",
+    "answer": "カン",
+    "meaning": "illness; to suffer from",
+    "onyomi": ["カン(kan)"],
+    "kunyomi": ["わずら・う (wazura・u)"],
+    "jlpt": "N2",
+    "category": "Health & Conditions",
+    "examples": [
+      { "word": "患者", "answer": "かんじゃ", "meaning": "patient" },
+      { "word": "病患", "answer": "びょうかん", "meaning": "illness; disease" },
+      { "word": "患う", "answer": "わずらう", "meaning": "to suffer from an illness" }
+    ]
+  },
+  {
+    "id": 114,
+    "kanji": "悩",
+    "answer": "ノウ",
+    "meaning": "to worry; to be troubled",
+    "onyomi": ["ノウ(nou)"],
+    "kunyomi": ["なや・む (naya・mu)", "なや・ます (naya・masu)"],
+    "jlpt": "N2",
+    "category": "Feelings & Mental States",
+    "examples": [
+      { "word": "悩み", "answer": "なやみ", "meaning": "worry; trouble" },
+      { "word": "苦悩", "answer": "くのう", "meaning": "anguish; distress" },
+      { "word": "悩む", "answer": "なやむ", "meaning": "to worry; to be troubled" }
+    ]
+  },
+  {
+    "id": 115,
+    "kanji": "憎",
+    "answer": "ゾウ",
+    "meaning": "to hate; to detest",
+    "onyomi": ["ゾウ(zou)"],
+    "kunyomi": ["にく・む (niku・mu)", "にく・い (niku・i)", "にく・らしい (niku・rashii)", "にく・しみ (niku・shimi)"],
+    "jlpt": "N2",
+    "category": "Feelings & Emotions",
+    "examples": [
+      { "word": "憎む", "answer": "にくむ", "meaning": "to hate; to detest" },
+      { "word": "憎しみ", "answer": "にくしみ", "meaning": "hatred" },
+      { "word": "憎らしい", "answer": "にくらしい", "meaning": "hateful; annoying" }
+    ]
+  },
+  {
+    "id": 116,
+    "kanji": "戸",
+    "answer": "コ",
+    "meaning": "door; household",
+    "onyomi": ["コ(ko)"],
+    "kunyomi": ["と (to)"],
+    "jlpt": "N2",
+    "category": "Home & Buildings",
+    "examples": [
+      { "word": "戸棚", "answer": "とだな", "meaning": "cupboard" },
+      { "word": "戸口", "answer": "とぐち", "meaning": "doorway; entrance" },
+      { "word": "戸籍", "answer": "こせき", "meaning": "family register" }
+    ]
+  },
+  {
+    "id": 117,
+    "kanji": "承",
+    "answer": "ショウ",
+    "meaning": "to accept; to agree; to receive",
+    "onyomi": ["ショウ(shou)"],
+    "kunyomi": ["うけたまわ・る (uketamawa・ru)"],
+    "jlpt": "N2",
+    "category": "Communication & Actions",
+    "examples": [
+      { "word": "承知", "answer": "しょうち", "meaning": "understanding; consent" },
+      { "word": "承認", "answer": "しょうにん", "meaning": "approval; recognition" },
+      { "word": "了承", "answer": "りょうしょう", "meaning": "acknowledgment; acceptance" }
+    ]
+  },
+  {
+    "id": 118,
+    "kanji": "技",
+    "answer": "ギ",
+    "meaning": "skill; technique",
+    "onyomi": ["ギ(gi)"],
+    "kunyomi": ["わざ (waza)"],
+    "jlpt": "N2",
+    "category": "Skills & Techniques",
+    "examples": [
+      { "word": "技術", "answer": "ぎじゅつ", "meaning": "technology; technique" },
+      { "word": "技能", "answer": "ぎのう", "meaning": "skill; ability" },
+      { "word": "競技", "answer": "きょうぎ", "meaning": "competition; sporting event" }
+    ]
+  },
+  {
+    "id": 119,
+    "kanji": "担",
+    "answer": "タン",
+    "meaning": "to carry; to bear; to take charge",
+    "onyomi": ["タン(tan)"],
+    "kunyomi": ["かつ・ぐ (katsu・gu)", "にな・う (nina・u)"],
+    "jlpt": "N2",
+    "category": "Work & Responsibility",
+    "examples": [
+      { "word": "担当", "answer": "たんとう", "meaning": "being in charge of" },
+      { "word": "負担", "answer": "ふたん", "meaning": "burden; responsibility" },
+      { "word": "担う", "answer": "になう", "meaning": "to bear; to take responsibility" }
+    ]
+  },
+  {
+    "id": 120,
+    "kanji": "拝",
+    "answer": "ハイ",
+    "meaning": "to worship; to respectfully see or visit",
+    "onyomi": ["ハイ(hai)"],
+    "kunyomi": ["おが・む (oga・mu)"],
+    "jlpt": "N2",
+    "category": "Respect & Actions",
+    "examples": [
+      { "word": "拝見", "answer": "はいけん", "meaning": "to look at; to see (humble)" },
+      { "word": "参拝", "answer": "さんぱい", "meaning": "worship; visiting a shrine or temple" },
+      { "word": "拝む", "answer": "おがむ", "meaning": "to worship; to pray" }
+    ]
+  },
+  {
+    "id": 121,
+    "kanji": "拾",
+    "answer": "シュウ",
+    "meaning": "to pick up; to gather",
+    "onyomi": ["シュウ(shuu)", "ジュウ(juu)"],
+    "kunyomi": ["ひろ・う (hiro・u)"],
+    "jlpt": "N2",
+    "category": "Daily Life & Actions",
+    "examples": [
+      { "word": "拾う", "answer": "ひろう", "meaning": "to pick up" },
+      { "word": "拾得", "answer": "しゅうとく", "meaning": "finding and picking up" },
+      { "word": "拾い物", "answer": "ひろいもの", "meaning": "found item" }
+    ]
+  },
+  {
+    "id": 122,
+    "kanji": "挟",
+    "answer": "キョウ",
+    "meaning": "to sandwich; to夹; to hold between",
+    "onyomi": ["キョウ(kyou)"],
+    "kunyomi": ["はさ・む (hasa・mu)", "はさ・まる (hasa・maru)"],
+    "jlpt": "N2",
+    "category": "Daily Life & Actions",
+    "examples": [
+      { "word": "挟む", "answer": "はさむ", "meaning": "to put between; to sandwich" },
+      { "word": "挟まる", "answer": "はさまる", "meaning": "to get caught between" },
+      { "word": "挟み撃ち", "answer": "はさみうち", "meaning": "pincer attack; attack from both sides" }
+    ]
+  },
+  {
+    "id": 123,
+    "kanji": "捜",
+    "answer": "ソウ",
+    "meaning": "to search; to look for",
+    "onyomi": ["ソウ(sou)"],
+    "kunyomi": ["さが・す (saga・su)"],
+    "jlpt": "N2",
+    "category": "Investigation & Actions",
+    "examples": [
+      { "word": "捜査", "answer": "そうさ", "meaning": "investigation; search" },
+      { "word": "捜索", "answer": "そうさく", "meaning": "search; hunt" },
+      { "word": "捜す", "answer": "さがす", "meaning": "to search for" }
+    ]
+  },
+  {
+    "id": 124,
+    "kanji": "捨",
+    "answer": "シャ",
+    "meaning": "to throw away; to abandon",
+    "onyomi": ["シャ(sha)"],
+    "kunyomi": ["す・てる (su・teru)"],
+    "jlpt": "N2",
+    "category": "Daily Life & Actions",
+    "examples": [
+      { "word": "捨てる", "answer": "すてる", "meaning": "to throw away" },
+      { "word": "使い捨て", "answer": "つかいすて", "meaning": "disposable; single-use" },
+      { "word": "見捨てる", "answer": "みすてる", "meaning": "to abandon; to desert" }
+    ]
+  },
+  {
+    "id": 125,
+    "kanji": "掃",
+    "answer": "ソウ",
+    "meaning": "to sweep; to clean",
+    "onyomi": ["ソウ(sou)"],
+    "kunyomi": ["は・く (ha・ku)"],
+    "jlpt": "N2",
+    "category": "Daily Life & Actions",
+    "examples": [
+      { "word": "掃除", "answer": "そうじ", "meaning": "cleaning" },
+      { "word": "清掃", "answer": "せいそう", "meaning": "cleaning; sanitation" },
+      { "word": "掃く", "answer": "はく", "meaning": "to sweep" }
+    ]
+  },
+  {
+    "id": 126,
+    "kanji": "掘",
+    "answer": "クツ",
+    "meaning": "to dig; to excavate",
+    "onyomi": ["クツ(kutsu)"],
+    "kunyomi": ["ほ・る (ho・ru)"],
+    "jlpt": "N2",
+    "category": "Work & Actions",
+    "examples": [
+      { "word": "掘る", "answer": "ほる", "meaning": "to dig" },
+      { "word": "発掘", "answer": "はっくつ", "meaning": "excavation; discovery" },
+      { "word": "掘削", "answer": "くっさく", "meaning": "digging; excavation" }
+    ]
+  },
+  {
+    "id": 127,
+    "kanji": "採",
+    "answer": "サイ",
+    "meaning": "to collect; to adopt; to hire",
+    "onyomi": ["サイ(sai)"],
+    "kunyomi": ["と・る (to・ru)"],
+    "jlpt": "N2",
+    "category": "Work & Actions",
+    "examples": [
+      { "word": "採用", "answer": "さいよう", "meaning": "employment; adoption" },
+      { "word": "採点", "answer": "さいてん", "meaning": "grading; marking" },
+      { "word": "採る", "answer": "とる", "meaning": "to collect; to select" }
+    ]
+  },
+  {
+    "id": 128,
+    "kanji": "接",
+    "answer": "セツ",
+    "meaning": "to connect; to come into contact",
+    "onyomi": ["セツ(setsu)"],
+    "kunyomi": ["つ・ぐ (tsu・gu)"],
+    "jlpt": "N2",
+    "category": "Communication & Relationships",
+    "examples": [
+      { "word": "接続", "answer": "せつぞく", "meaning": "connection; linking" },
+      { "word": "直接", "answer": "ちょくせつ", "meaning": "directly; direct" },
+      { "word": "接する", "answer": "せっする", "meaning": "to come into contact; to deal with" }
+    ]
+  },
+  {
+    "id": 129,
+    "kanji": "換",
+    "answer": "カン",
+    "meaning": "to exchange; to replace",
+    "onyomi": ["カン(kan)"],
+    "kunyomi": ["か・える (ka・eru)", "か・わる (ka・waru)"],
+    "jlpt": "N2",
+    "category": "Actions & Changes",
+    "examples": [
+      { "word": "交換", "answer": "こうかん", "meaning": "exchange" },
+      { "word": "換気", "answer": "かんき", "meaning": "ventilation" },
+      { "word": "乗り換える", "answer": "のりかえる", "meaning": "to transfer; to change trains" }
+    ]
+  },
+  {
+    "id": 130,
+    "kanji": "損",
+    "answer": "ソン",
+    "meaning": "loss; damage; disadvantage",
+    "onyomi": ["ソン(son)"],
+    "kunyomi": ["そこ・なう (soko・nau)", "そこ・ねる (soko・neru)"],
+    "jlpt": "N2",
+    "category": "Money & Conditions",
+    "examples": [
+      { "word": "損害", "answer": "そんがい", "meaning": "damage; loss" },
+      { "word": "損失", "answer": "そんしつ", "meaning": "loss" },
+      { "word": "損する", "answer": "そんする", "meaning": "to lose; to suffer a loss" }
+    ]
+  },
+  {
+    "id": 131,
+    "kanji": "改",
+    "answer": "カイ",
+    "meaning": "to revise; to reform; to change",
+    "onyomi": ["カイ(kai)"],
+    "kunyomi": ["あらた・める (arata・meru)", "あらた・まる (arata・maru)"],
+    "jlpt": "N2",
+    "category": "Actions & Changes",
+    "examples": [
+      { "word": "改善", "answer": "かいぜん", "meaning": "improvement" },
+      { "word": "改正", "answer": "かいせい", "meaning": "revision; amendment" },
+      { "word": "改める", "answer": "あらためる", "meaning": "to revise; to change" }
+    ]
+  },
+  {
+    "id": 132,
+    "kanji": "敬",
+    "answer": "ケイ",
+    "meaning": "respect; honor; reverence",
+    "onyomi": ["ケイ(kei)"],
+    "kunyomi": ["うやま・う (uyama・u)"],
+    "jlpt": "N2",
+    "category": "Relationships & Respect",
+    "examples": [
+      { "word": "敬語", "answer": "けいご", "meaning": "honorific language" },
+      { "word": "尊敬", "answer": "そんけい", "meaning": "respect; admiration" },
+      { "word": "敬う", "answer": "うやまう", "meaning": "to respect; to honor" }
+    ]
+  },
+  {
+    "id": 133,
+    "kanji": "旧",
+    "answer": "キュウ",
+    "meaning": "old; former; previous",
+    "onyomi": ["キュウ(kyuu)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Time & History",
+    "examples": [
+      { "word": "旧友", "answer": "きゅうゆう", "meaning": "old friend" },
+      { "word": "旧式", "answer": "きゅうしき", "meaning": "old-fashioned; outdated style" },
+      { "word": "旧姓", "answer": "きゅうせい", "meaning": "maiden name; former surname" }
+    ]
+  },
+  {
+    "id": 134,
+    "kanji": "昇",
+    "answer": "ショウ",
+    "meaning": "to rise; to ascend",
+    "onyomi": ["ショウ(shou)"],
+    "kunyomi": ["のぼ・る (nobo・ru)"],
+    "jlpt": "N2",
+    "category": "Movement & Change",
+    "examples": [
+      { "word": "上昇", "answer": "じょうしょう", "meaning": "rise; increase" },
+      { "word": "昇進", "answer": "しょうしん", "meaning": "promotion" },
+      { "word": "昇る", "answer": "のぼる", "meaning": "to rise; to ascend" }
+    ]
+  },
+  {
+    "id": 135,
+    "kanji": "星",
+    "answer": "セイ",
+    "meaning": "star",
+    "onyomi": ["セイ(sei)", "ショウ(shou)"],
+    "kunyomi": ["ほし (hoshi)"],
+    "jlpt": "N2",
+    "category": "Nature & Space",
+    "examples": [
+      { "word": "星空", "answer": "ほしぞら", "meaning": "starry sky" },
+      { "word": "惑星", "answer": "わくせい", "meaning": "planet" },
+      { "word": "流星", "answer": "りゅうせい", "meaning": "shooting star; meteor" }
+    ]
+  },
+  {
+    "id": 136,
+    "kanji": "普",
+    "answer": "フ",
+    "meaning": "general; ordinary; widespread",
+    "onyomi": ["フ(fu)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "General & Common",
+    "examples": [
+      { "word": "普通", "answer": "ふつう", "meaning": "ordinary; normal" },
+      { "word": "普段", "answer": "ふだん", "meaning": "usually; ordinarily" },
+      { "word": "普及", "answer": "ふきゅう", "meaning": "spread; popularization" }
+    ]
+  },
+  {
+    "id": 137,
+    "kanji": "暴",
+    "answer": "ボウ",
+    "meaning": "violence; to become violent; to expose",
+    "onyomi": ["ボウ(bou)", "バク(baku)"],
+    "kunyomi": ["あば・れる (aba・reru)", "あば・く (aba・ku)"],
+    "jlpt": "N2",
+    "category": "Actions & Behavior",
+    "examples": [
+      { "word": "暴力", "answer": "ぼうりょく", "meaning": "violence" },
+      { "word": "暴れる", "answer": "あばれる", "meaning": "to act violently; to rampage" },
+      { "word": "暴露", "answer": "ばくろ", "meaning": "exposure; revelation" }
+    ]
+  },
+  {
+    "id": 138,
+    "kanji": "曇",
+    "answer": "ドン",
+    "meaning": "cloudy; to become cloudy",
+    "onyomi": ["ドン(don)"],
+    "kunyomi": ["くも・る (kumo・ru)"],
+    "jlpt": "N2",
+    "category": "Weather & Nature",
+    "examples": [
+      { "word": "曇り", "answer": "くもり", "meaning": "cloudy weather" },
+      { "word": "曇天", "answer": "どんてん", "meaning": "cloudy sky" },
+      { "word": "曇る", "answer": "くもる", "meaning": "to become cloudy; to fog up" }
+    ]
+  },
+  {
+    "id": 139,
+    "kanji": "替",
+    "answer": "タイ",
+    "meaning": "to replace; to substitute; to exchange",
+    "onyomi": ["タイ(tai)"],
+    "kunyomi": ["か・える (ka・eru)", "か・わる (ka・waru)"],
+    "jlpt": "N2",
+    "category": "Actions & Changes",
+    "examples": [
+      { "word": "交替", "answer": "こうたい", "meaning": "change; shift; rotation" },
+      { "word": "着替え", "answer": "きがえ", "meaning": "change of clothes" },
+      { "word": "替える", "answer": "かえる", "meaning": "to replace; to exchange" }
+    ]
+  },
+  {
+    "id": 140,
+    "kanji": "札",
+    "answer": "サツ",
+    "meaning": "tag; label; bill; card",
+    "onyomi": ["サツ(satsu)"],
+    "kunyomi": ["ふだ (fuda)"],
+    "jlpt": "N2",
+    "category": "Money & Objects",
+    "examples": [
+      { "word": "名札", "answer": "なふだ", "meaning": "name tag" },
+      { "word": "札束", "answer": "さつたば", "meaning": "bundle of banknotes" },
+      { "word": "改札", "answer": "かいさつ", "meaning": "ticket gate" }
+    ]
+  },
+  {
+    "id": 141,
+    "kanji": "机",
+    "answer": "キ",
+    "meaning": "desk; table",
+    "onyomi": ["キ(ki)"],
+    "kunyomi": ["つくえ (tsukue)"],
+    "jlpt": "N2",
+    "category": "Furniture & Objects",
+    "examples": [
+      { "word": "机", "answer": "つくえ", "meaning": "desk" },
+      { "word": "机上", "answer": "きじょう", "meaning": "on the desk; theoretical" },
+      { "word": "机下", "answer": "きか", "meaning": "below the desk; (formal letter term)" }
+    ]
+  },
+  {
+    "id": 142,
+    "kanji": "材",
+    "answer": "ザイ",
+    "meaning": "material; timber; talent",
+    "onyomi": ["ザイ(zai)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Materials & Resources",
+    "examples": [
+      { "word": "材料", "answer": "ざいりょう", "meaning": "material; ingredient" },
+      { "word": "木材", "answer": "もくざい", "meaning": "lumber; timber" },
+      { "word": "人材", "answer": "じんざい", "meaning": "human resources; talented person" }
+    ]
+  },
+  {
+    "id": 143,
+    "kanji": "村",
+    "answer": "ソン",
+    "meaning": "village",
+    "onyomi": ["ソン(son)"],
+    "kunyomi": ["むら (mura)"],
+    "jlpt": "N2",
+    "category": "Places & Geography",
+    "examples": [
+      { "word": "村", "answer": "むら", "meaning": "village" },
+      { "word": "農村", "answer": "のうそん", "meaning": "farming village; rural community" },
+      { "word": "村長", "answer": "そんちょう", "meaning": "village mayor" }
+    ]
+  },
+  {
+    "id": 144,
+    "kanji": "板",
+    "answer": "ハン",
+    "meaning": "board; plank; plate",
+    "onyomi": ["ハン(han)", "バン(ban)"],
+    "kunyomi": ["いた (ita)"],
+    "jlpt": "N2",
+    "category": "Materials & Objects",
+    "examples": [
+      { "word": "板", "answer": "いた", "meaning": "board; plank" },
+      { "word": "看板", "answer": "かんばん", "meaning": "signboard; shop sign" },
+      { "word": "鉄板", "answer": "てっぱん", "meaning": "iron plate; hot plate" }
+    ]
+  },
+  {
+    "id": 145,
+    "kanji": "林",
+    "answer": "リン",
+    "meaning": "woods; grove",
+    "onyomi": ["リン(rin)"],
+    "kunyomi": ["はやし (hayashi)"],
+    "jlpt": "N2",
+    "category": "Nature & Geography",
+    "examples": [
+      { "word": "林", "answer": "はやし", "meaning": "woods; grove" },
+      { "word": "森林", "answer": "しんりん", "meaning": "forest" },
+      { "word": "林業", "answer": "りんぎょう", "meaning": "forestry" }
+    ]
+  },
+  {
+    "id": 146,
+    "kanji": "枚",
+    "answer": "マイ",
+    "meaning": "counter for thin, flat objects",
+    "onyomi": ["マイ(mai)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Counting & Quantity",
+    "examples": [
+      { "word": "一枚", "answer": "いちまい", "meaning": "one flat object; one sheet" },
+      { "word": "枚数", "answer": "まいすう", "meaning": "number of sheets; number of pieces" },
+      { "word": "何枚", "answer": "なんまい", "meaning": "how many sheets; how many pieces" }
+    ]
+  },
+  {
+    "id": 147,
+    "kanji": "枝",
+    "answer": "シ",
+    "meaning": "branch; twig",
+    "onyomi": ["シ(shi)"],
+    "kunyomi": ["えだ (eda)"],
+    "jlpt": "N2",
+    "category": "Nature & Plants",
+    "examples": [
+      { "word": "枝", "answer": "えだ", "meaning": "branch; twig" },
+      { "word": "枝分かれ", "answer": "えだわかれ", "meaning": "branching; division" },
+      { "word": "枝葉", "answer": "しよう", "meaning": "branches and leaves; details" }
+    ]
+  },
+  {
+    "id": 148,
+    "kanji": "枯",
+    "answer": "コ",
+    "meaning": "to wither; to dry up; to die (of a plant)",
+    "onyomi": ["コ(ko)"],
+    "kunyomi": ["か・れる (ka・reru)", "か・らす (ka・rasu)"],
+    "jlpt": "N2",
+    "category": "Nature & Plants",
+    "examples": [
+      { "word": "枯れる", "answer": "かれる", "meaning": "to wither; to dry up" },
+      { "word": "枯葉", "answer": "かれは", "meaning": "dead leaves" },
+      { "word": "枯れ木", "answer": "かれき", "meaning": "dead tree" }
+    ]
+  },
+  {
+    "id": 149,
+    "kanji": "柔",
+    "answer": "ジュウ",
+    "meaning": "soft; flexible; gentle",
+    "onyomi": ["ジュウ(juu)", "ニュウ(nyuu)"],
+    "kunyomi": ["やわ・らか (yawa・raka)", "やわ・らかい (yawa・rakai)", "やわ・らぐ (yawa・ragu)", "やわ・らげる (yawa・rageru)"],
+    "jlpt": "N2",
+    "category": "Characteristics & Qualities",
+    "examples": [
+      { "word": "柔道", "answer": "じゅうどう", "meaning": "judo" },
+      { "word": "柔軟", "answer": "じゅうなん", "meaning": "flexibility; adaptability" },
+      { "word": "柔らかい", "answer": "やわらかい", "meaning": "soft; tender" }
+    ]
+  },
+  {
+    "id": 150,
+    "kanji": "柱",
+    "answer": "チュウ",
+    "meaning": "pillar; column; support",
+    "onyomi": ["チュウ(chuu)"],
+    "kunyomi": ["はしら (hashira)"],
+    "jlpt": "N2",
+    "category": "Buildings & Structures",
+    "examples": [
+      { "word": "柱", "answer": "はしら", "meaning": "pillar; column" },
+      { "word": "電柱", "answer": "でんちゅう", "meaning": "utility pole" },
+      { "word": "支柱", "answer": "しちゅう", "meaning": "supporting pillar; prop" }
+    ]
+  },
+  {
+    "id": 151,
+    "kanji": "査",
+    "answer": "サ",
+    "meaning": "investigation; inspection; examination",
+    "onyomi": ["サ(sa)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Investigation & Research",
+    "examples": [
+      { "word": "調査", "answer": "ちょうさ", "meaning": "investigation; survey" },
+      { "word": "検査", "answer": "けんさ", "meaning": "inspection; examination" },
+      { "word": "審査", "answer": "しんさ", "meaning": "screening; review" }
+    ]
+  },
+  {
+    "id": 152,
+    "kanji": "栄",
+    "answer": "エイ",
+    "meaning": "prosperity; glory; flourishing",
+    "onyomi": ["エイ(ei)"],
+    "kunyomi": ["さか・える (saka・eru)", "は・え (ha・e)", "は・える (ha・eru)"],
+    "jlpt": "N2",
+    "category": "Success & Achievement",
+    "examples": [
+      { "word": "栄養", "answer": "えいよう", "meaning": "nutrition" },
+      { "word": "繁栄", "answer": "はんえい", "meaning": "prosperity; flourishing" },
+      { "word": "栄える", "answer": "さかえる", "meaning": "to prosper; to flourish" }
+    ]
+  },
+  {
+    "id": 153,
+    "kanji": "根",
+    "answer": "コン",
+    "meaning": "root; source; foundation",
+    "onyomi": ["コン(kon)"],
+    "kunyomi": ["ね (ne)"],
+    "jlpt": "N2",
+    "category": "Nature & Foundations",
+    "examples": [
+      { "word": "根", "answer": "ね", "meaning": "root" },
+      { "word": "根本", "answer": "こんぽん", "meaning": "foundation; root; fundamental" },
+      { "word": "屋根", "answer": "やね", "meaning": "roof" }
+    ]
+  },
+  {
+    "id": 154,
+    "kanji": "械",
+    "answer": "カイ",
+    "meaning": "machine; mechanism",
+    "onyomi": ["カイ(kai)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Technology & Machines",
+    "examples": [
+      { "word": "機械", "answer": "きかい", "meaning": "machine" },
+      { "word": "機械的", "answer": "きかいてき", "meaning": "mechanical; automatic" },
+      { "word": "器械", "answer": "きかい", "meaning": "instrument; apparatus" }
+    ]
+  },
+  {
+    "id": 155,
+    "kanji": "棒",
+    "answer": "ボウ",
+    "meaning": "stick; rod; bar",
+    "onyomi": ["ボウ(bou)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Objects & Materials",
+    "examples": [
+      { "word": "棒", "answer": "ぼう", "meaning": "stick; rod" },
+      { "word": "鉄棒", "answer": "てつぼう", "meaning": "horizontal bar; iron bar" },
+      { "word": "棒読み", "answer": "ぼうよみ", "meaning": "reading in a flat, expressionless voice" }
+    ]
+  },
+  {
+    "id": 156,
+    "kanji": "森",
+    "answer": "シン",
+    "meaning": "forest; woods",
+    "onyomi": ["シン(shin)"],
+    "kunyomi": ["もり (mori)"],
+    "jlpt": "N2",
+    "category": "Nature & Geography",
+    "examples": [
+      { "word": "森", "answer": "もり", "meaning": "forest; woods" },
+      { "word": "森林", "answer": "しんりん", "meaning": "forest" },
+      { "word": "森林浴", "answer": "しんりんよく", "meaning": "forest bathing" }
+    ]
+  },
+  {
+    "id": 157,
+    "kanji": "植",
+    "answer": "ショク",
+    "meaning": "to plant; to grow; to implant",
+    "onyomi": ["ショク(shoku)"],
+    "kunyomi": ["う・える (u・eru)", "う・わる (u・waru)"],
+    "jlpt": "N2",
+    "category": "Nature & Actions",
+    "examples": [
+      { "word": "植物", "answer": "しょくぶつ", "meaning": "plant" },
+      { "word": "植木", "answer": "うえき", "meaning": "garden tree; potted plant" },
+      { "word": "植える", "answer": "うえる", "meaning": "to plant" }
+    ]
+  },
+  {
+    "id": 158,
+    "kanji": "極",
+    "answer": "キョク",
+    "meaning": "extreme; pole; utmost",
+    "onyomi": ["キョク(kyoku)", "ゴク(goku)"],
+    "kunyomi": ["きわ・める (kiwa・meru)", "きわ・まる (kiwa・maru)", "きわ・み (kiwa・mi)"],
+    "jlpt": "N2",
+    "category": "Degree & Extent",
+    "examples": [
+      { "word": "極端", "answer": "きょくたん", "meaning": "extreme; radical" },
+      { "word": "積極的", "answer": "せっきょくてき", "meaning": "positive; proactive" },
+      { "word": "極める", "answer": "きわめる", "meaning": "to master; to carry to the extreme" }
+    ]
+  },
+  {
+    "id": 159,
+    "kanji": "橋",
+    "answer": "キョウ",
+    "meaning": "bridge",
+    "onyomi": ["キョウ(kyou)"],
+    "kunyomi": ["はし (hashi)"],
+    "jlpt": "N2",
+    "category": "Buildings & Structures",
+    "examples": [
+      { "word": "橋", "answer": "はし", "meaning": "bridge" },
+      { "word": "歩道橋", "answer": "ほどうきょう", "meaning": "pedestrian bridge" },
+      { "word": "鉄橋", "answer": "てっきょう", "meaning": "iron bridge" }
+    ]
+  },
+  {
+    "id": 160,
+    "kanji": "欧",
+    "answer": "オウ",
+    "meaning": "Europe; European",
+    "onyomi": ["オウ(ou)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Countries & Geography",
+    "examples": [
+      { "word": "欧州", "answer": "おうしゅう", "meaning": "Europe" },
+      { "word": "欧米", "answer": "おうべい", "meaning": "Europe and America; the West" },
+      { "word": "北欧", "answer": "ほくおう", "meaning": "Northern Europe" }
+    ]
+  },
+  {
+    "id": 161,
+    "kanji": "武",
+    "answer": "ブ",
+    "meaning": "military; martial; warrior",
+    "onyomi": ["ブ(bu)", "ム(mu)"],
+    "kunyomi": ["たけ・し (take・shi)"],
+    "jlpt": "N2",
+    "category": "Military & Culture",
+    "examples": [
+      { "word": "武器", "answer": "ぶき", "meaning": "weapon" },
+      { "word": "武道", "answer": "ぶどう", "meaning": "martial arts" },
+      { "word": "武士", "answer": "ぶし", "meaning": "warrior; samurai" }
+    ]
+  },
+  {
+    "id": 162,
+    "kanji": "歴",
+    "answer": "レキ",
+    "meaning": "history; personal record; experience",
+    "onyomi": ["レキ(reki)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Time & History",
+    "examples": [
+      { "word": "歴史", "answer": "れきし", "meaning": "history" },
+      { "word": "経歴", "answer": "けいれき", "meaning": "career; personal history" },
+      { "word": "履歴書", "answer": "りれきしょ", "meaning": "résumé; CV" }
+    ]
+  },
+  {
+    "id": 163,
+    "kanji": "殿",
+    "answer": "デン",
+    "meaning": "palace; lord; honorific title",
+    "onyomi": ["デン(den)", "テン(ten)"],
+    "kunyomi": ["との (tono)", "どの (dono)"],
+    "jlpt": "N2",
+    "category": "People & Titles",
+    "examples": [
+      { "word": "殿様", "answer": "とのさま", "meaning": "feudal lord" },
+      { "word": "宮殿", "answer": "きゅうでん", "meaning": "palace" },
+      { "word": "殿下", "answer": "でんか", "meaning": "Your Highness" }
+    ]
+  },
+  {
+    "id": 164,
+    "kanji": "毒",
+    "answer": "ドク",
+    "meaning": "poison; harmful substance",
+    "onyomi": ["ドク(doku)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Health & Safety",
+    "examples": [
+      { "word": "毒薬", "answer": "どくやく", "meaning": "poison; toxic medicine" },
+      { "word": "中毒", "answer": "ちゅうどく", "meaning": "poisoning; addiction" },
+      { "word": "消毒", "answer": "しょうどく", "meaning": "disinfection; sterilization" }
+    ]
+  },
+  {
+    "id": 165,
+    "kanji": "比",
+    "answer": "ヒ",
+    "meaning": "to compare; ratio; proportion",
+    "onyomi": ["ヒ(hi)"],
+    "kunyomi": ["くら・べる (kura・beru)"],
+    "jlpt": "N2",
+    "category": "Comparison & Measurement",
+    "examples": [
+      { "word": "比較", "answer": "ひかく", "meaning": "comparison" },
+      { "word": "比例", "answer": "ひれい", "meaning": "proportion; ratio" },
+      { "word": "比べる", "answer": "くらべる", "meaning": "to compare" }
+    ]
+  },
+  {
+    "id": 166,
+    "kanji": "毛",
+    "answer": "モウ",
+    "meaning": "hair; fur; wool",
+    "onyomi": ["モウ(mou)"],
+    "kunyomi": ["け (ke)"],
+    "jlpt": "N2",
+    "category": "Body & Nature",
+    "examples": [
+      { "word": "毛", "answer": "け", "meaning": "hair; fur" },
+      { "word": "毛布", "answer": "もうふ", "meaning": "blanket" },
+      { "word": "毛糸", "answer": "けいと", "meaning": "wool yarn" }
+    ]
+  },
+  {
+    "id": 167,
+    "kanji": "氷",
+    "answer": "ヒョウ",
+    "meaning": "ice",
+    "onyomi": ["ヒョウ(hyou)"],
+    "kunyomi": ["こおり (koori)", "ひ (hi)"],
+    "jlpt": "N2",
+    "category": "Nature & Weather",
+    "examples": [
+      { "word": "氷", "answer": "こおり", "meaning": "ice" },
+      { "word": "氷山", "answer": "ひょうざん", "meaning": "iceberg" },
+      { "word": "氷点下", "answer": "ひょうてんか", "meaning": "below freezing" }
+    ]
+  },
+  {
+    "id": 168,
+    "kanji": "永",
+    "answer": "エイ",
+    "meaning": "eternal; everlasting; permanent",
+    "onyomi": ["エイ(ei)"],
+    "kunyomi": ["なが・い (naga・i)"],
+    "jlpt": "N2",
+    "category": "Time & Duration",
+    "examples": [
+      { "word": "永久", "answer": "えいきゅう", "meaning": "eternity; permanence" },
+      { "word": "永遠", "answer": "えいえん", "meaning": "eternity; forever" },
+      { "word": "永住", "answer": "えいじゅう", "meaning": "permanent residence" }
+    ]
+  },
+  {
+    "id": 169,
+    "kanji": "汗",
+    "answer": "カン",
+    "meaning": "sweat; perspiration",
+    "onyomi": ["カン(kan)"],
+    "kunyomi": ["あせ (ase)"],
+    "jlpt": "N2",
+    "category": "Body & Health",
+    "examples": [
+      { "word": "汗", "answer": "あせ", "meaning": "sweat" },
+      { "word": "汗水", "answer": "あせみず", "meaning": "sweat; hard work" },
+      { "word": "発汗", "answer": "はっかん", "meaning": "perspiration; sweating" }
+    ]
+  },
+  {
+    "id": 170,
+    "kanji": "汚",
+    "answer": "オ",
+    "meaning": "dirty; to pollute; to stain",
+    "onyomi": ["オ(o)"],
+    "kunyomi": ["けが・す (kega・su)", "けが・れる (kega・reru)", "けが・らわしい (kega・rawashii)", "よご・す (yogo・su)", "よご・れる (yogo・reru)", "きたな・い (kitana・i)"],
+    "jlpt": "N2",
+    "category": "Cleanliness & Conditions",
+    "examples": [
+      { "word": "汚れる", "answer": "よごれる", "meaning": "to get dirty" },
+      { "word": "汚染", "answer": "おせん", "meaning": "pollution; contamination" },
+      { "word": "汚す", "answer": "よごす", "meaning": "to make dirty; to stain" }
+    ]
+  },
+  {
+    "id": 171,
+    "kanji": "池",
+    "answer": "チ",
+    "meaning": "pond",
+    "onyomi": ["チ(chi)"],
+    "kunyomi": ["いけ (ike)"],
+    "jlpt": "N2",
+    "category": "Nature & Geography",
+    "examples": [
+      { "word": "池", "answer": "いけ", "meaning": "pond" },
+      { "word": "電池", "answer": "でんち", "meaning": "battery" },
+      { "word": "貯水池", "answer": "ちょすいち", "meaning": "reservoir" }
+    ]
+  },
+  {
+    "id": 172,
+    "kanji": "沈",
+    "answer": "チン",
+    "meaning": "to sink; to submerge; to become depressed",
+    "onyomi": ["チン(chin)"],
+    "kunyomi": ["しず・む (shizu・mu)", "しず・める (shizu・meru)"],
+    "jlpt": "N2",
+    "category": "Movement & Conditions",
+    "examples": [
+      { "word": "沈む", "answer": "しずむ", "meaning": "to sink; to set" },
+      { "word": "沈没", "answer": "ちんぼつ", "meaning": "sinking; submersion" },
+      { "word": "沈黙", "answer": "ちんもく", "meaning": "silence" }
+    ]
+  },
+  {
+    "id": 173,
+    "kanji": "河",
+    "answer": "カ",
+    "meaning": "river",
+    "onyomi": ["カ(ka)"],
+    "kunyomi": ["かわ (kawa)"],
+    "jlpt": "N2",
+    "category": "Nature & Geography",
+    "examples": [
+      { "word": "河川", "answer": "かせん", "meaning": "rivers" },
+      { "word": "運河", "answer": "うんが", "meaning": "canal" },
+      { "word": "銀河", "answer": "ぎんが", "meaning": "galaxy; Milky Way" }
+    ]
+  },
+  {
+    "id": 174,
+    "kanji": "沸",
+    "answer": "フツ",
+    "meaning": "to boil; to become excited",
+    "onyomi": ["フツ(futsu)"],
+    "kunyomi": ["わ・く (wa・ku)", "わ・かす (wa・kasu)"],
+    "jlpt": "N2",
+    "category": "Water & Daily Actions",
+    "examples": [
+      { "word": "沸く", "answer": "わく", "meaning": "to boil; to become excited" },
+      { "word": "沸かす", "answer": "わかす", "meaning": "to boil water" },
+      { "word": "沸騰", "answer": "ふっとう", "meaning": "boiling; reaching boiling point" }
+    ]
+  },
+  {
+    "id": 175,
+    "kanji": "油",
+    "answer": "ユ",
+    "meaning": "oil; grease",
+    "onyomi": ["ユ(yu)"],
+    "kunyomi": ["あぶら (abura)"],
+    "jlpt": "N2",
+    "category": "Food & Materials",
+    "examples": [
+      { "word": "油", "answer": "あぶら", "meaning": "oil; grease" },
+      { "word": "石油", "answer": "せきゆ", "meaning": "petroleum" },
+      { "word": "油断", "answer": "ゆだん", "meaning": "carelessness; letting one's guard down" }
+    ]
+  },
+  {
+    "id": 176,
+    "kanji": "況",
+    "answer": "キョウ",
+    "meaning": "condition; situation; circumstances",
+    "onyomi": ["キョウ(kyou)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Conditions & Situations",
+    "examples": [
+      { "word": "状況", "answer": "じょうきょう", "meaning": "situation; circumstances" },
+      { "word": "不況", "answer": "ふきょう", "meaning": "economic recession" },
+      { "word": "実況", "answer": "じっきょう", "meaning": "real-time report; live coverage" }
+    ]
+  },
+  {
+    "id": 177,
+    "kanji": "泉",
+    "answer": "セン",
+    "meaning": "spring; fountain",
+    "onyomi": ["セン(sen)"],
+    "kunyomi": ["いずみ (izumi)"],
+    "jlpt": "N2",
+    "category": "Nature & Geography",
+    "examples": [
+      { "word": "温泉", "answer": "おんせん", "meaning": "hot spring" },
+      { "word": "泉", "answer": "いずみ", "meaning": "spring; fountain" },
+      { "word": "源泉", "answer": "げんせん", "meaning": "source of a spring; origin" }
+    ]
+  },
+  {
+    "id": 178,
+    "kanji": "泊",
+    "answer": "ハク",
+    "meaning": "to stay overnight; to lodge",
+    "onyomi": ["ハク(haku)"],
+    "kunyomi": ["と・まる (to・maru)", "と・める (to・meru)"],
+    "jlpt": "N2",
+    "category": "Travel & Accommodation",
+    "examples": [
+      { "word": "宿泊", "answer": "しゅくはく", "meaning": "lodging; accommodation" },
+      { "word": "一泊", "answer": "いっぱく", "meaning": "one night's stay" },
+      { "word": "泊まる", "answer": "とまる", "meaning": "to stay overnight" }
+    ]
+  },
+  {
+    "id": 179,
+    "kanji": "波",
+    "answer": "ハ",
+    "meaning": "wave",
+    "onyomi": ["ハ(ha)"],
+    "kunyomi": ["なみ (nami)"],
+    "jlpt": "N2",
+    "category": "Nature & Weather",
+    "examples": [
+      { "word": "波", "answer": "なみ", "meaning": "wave" },
+      { "word": "津波", "answer": "つなみ", "meaning": "tsunami" },
+      { "word": "電波", "answer": "でんぱ", "meaning": "radio wave; signal" }
+    ]
+  },
+  {
+    "id": 180,
+    "kanji": "泥",
+    "answer": "デイ",
+    "meaning": "mud; dirt",
+    "onyomi": ["デイ(dei)"],
+    "kunyomi": ["どろ (doro)"],
+    "jlpt": "N2",
+    "category": "Nature & Materials",
+    "examples": [
+      { "word": "泥", "answer": "どろ", "meaning": "mud" },
+      { "word": "泥棒", "answer": "どろぼう", "meaning": "thief; burglar" },
+      { "word": "泥沼", "answer": "どろぬま", "meaning": "muddy swamp; difficult situation" }
+    ]
+  },
+  {
+    "id": 181,
+    "kanji": "浅",
+    "answer": "セン",
+    "meaning": "shallow; superficial; slight",
+    "onyomi": ["セン(sen)"],
+    "kunyomi": ["あさ・い (asa・i)"],
+    "jlpt": "N2",
+    "category": "Depth & Measurement",
+    "examples": [
+      { "word": "浅い", "answer": "あさい", "meaning": "shallow; not deep" },
+      { "word": "浅瀬", "answer": "あさせ", "meaning": "shallow water" },
+      { "word": "浅はか", "answer": "あさはか", "meaning": "shallow; thoughtless" }
+    ]
+  },
+  {
+    "id": 182,
+    "kanji": "浴",
+    "answer": "ヨク",
+    "meaning": "to bathe; to take a bath",
+    "onyomi": ["ヨク(yoku)"],
+    "kunyomi": ["あ・びる (a・biru)", "あ・びせる (a・biseru)"],
+    "jlpt": "N2",
+    "category": "Daily Life & Actions",
+    "examples": [
+      { "word": "入浴", "answer": "にゅうよく", "meaning": "bathing; taking a bath" },
+      { "word": "浴びる", "answer": "あびる", "meaning": "to bathe; to shower" },
+      { "word": "日光浴", "answer": "にっこうよく", "meaning": "sunbathing" }
+    ]
+  },
+  {
+    "id": 183,
+    "kanji": "涙",
+    "answer": "ルイ",
+    "meaning": "tears",
+    "onyomi": ["ルイ(rui)"],
+    "kunyomi": ["なみだ (namida)"],
+    "jlpt": "N2",
+    "category": "Body & Emotions",
+    "examples": [
+      { "word": "涙", "answer": "なみだ", "meaning": "tears" },
+      { "word": "涙声", "answer": "なみだごえ", "meaning": "tearful voice" },
+      { "word": "感涙", "answer": "かんるい", "meaning": "tears of emotion" }
+    ]
+  },
+  {
+    "id": 184,
+    "kanji": "液",
+    "answer": "エキ",
+    "meaning": "liquid; fluid",
+    "onyomi": ["エキ(eki)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Science & Materials",
+    "examples": [
+      { "word": "液体", "answer": "えきたい", "meaning": "liquid" },
+      { "word": "液晶", "answer": "えきしょう", "meaning": "liquid crystal" },
+      { "word": "血液", "answer": "けつえき", "meaning": "blood" }
+    ]
+  },
+  {
+    "id": 185,
+    "kanji": "涼",
+    "answer": "リョウ",
+    "meaning": "cool; refreshing",
+    "onyomi": ["リョウ(ryou)"],
+    "kunyomi": ["すず・しい (suzu・shii)", "すず・む (suzu・mu)"],
+    "jlpt": "N2",
+    "category": "Weather & Feelings",
+    "examples": [
+      { "word": "涼しい", "answer": "すずしい", "meaning": "cool; refreshing" },
+      { "word": "涼む", "answer": "すずむ", "meaning": "to cool off" },
+      { "word": "清涼飲料水", "answer": "せいりょういんりょうすい", "meaning": "soft drink; non-alcoholic refreshing beverage" }
+    ]
+  },
+  {
+    "id": 186,
+    "kanji": "混",
+    "answer": "コン",
+    "meaning": "mix; be mixed; confuse",
+    "onyomi": ["コン(kon)"],
+    "kunyomi": ["ま・じる (ma・jiru)", "ま・ぜる (ma・zeru)", "こ・む (ko・mu)"],
+    "jlpt": "N2",
+    "category": "Mixing",
+    "examples": [
+      { "word": "混雑", "answer": "こんざつ", "meaning": "congestion; crowding" },
+      { "word": "混合", "answer": "こんごう", "meaning": "mixture; mixing" },
+      { "word": "混乱", "answer": "こんらん", "meaning": "confusion; disorder" }
+    ]
+  },
+  {
+    "id": 187,
+    "kanji": "清",
+    "answer": "セイ",
+    "meaning": "pure; clear; clean",
+    "onyomi": ["セイ(sei)", "ショウ(shou)"],
+    "kunyomi": ["きよ・い (kiyo・i)", "きよ・める (kiyo・meru)", "きよ・まる (kiyo・maru)"],
+    "jlpt": "N2",
+    "category": "Cleanliness",
+    "examples": [
+      { "word": "清潔", "answer": "せいけつ", "meaning": "clean; hygienic" },
+      { "word": "清掃", "answer": "せいそう", "meaning": "cleaning" },
+      { "word": "清流", "answer": "せいりゅう", "meaning": "clear stream" }
+    ]
+  },
+  {
+    "id": 188,
+    "kanji": "減",
+    "answer": "ゲン",
+    "meaning": "decrease; reduce",
+    "onyomi": ["ゲン(gen)"],
+    "kunyomi": ["へ・る (he・ru)", "へ・らす (he・rasu)"],
+    "jlpt": "N2",
+    "category": "Change",
+    "examples": [
+      { "word": "減少", "answer": "げんしょう", "meaning": "decrease; reduction" },
+      { "word": "削減", "answer": "さくげん", "meaning": "cutback; reduction" },
+      { "word": "減点", "answer": "げんてん", "meaning": "deduction of points" }
+    ]
+  },
+  {
+    "id": 189,
+    "kanji": "温",
+    "answer": "オン",
+    "meaning": "warm; temperature",
+    "onyomi": ["オン(on)"],
+    "kunyomi": ["あたた・かい (atata・kai)", "あたた・まる (atata・maru)", "あたた・める (atata・meru)"],
+    "jlpt": "N2",
+    "category": "Temperature",
+    "examples": [
+      { "word": "温度", "answer": "おんど", "meaning": "temperature" },
+      { "word": "温泉", "answer": "おんせん", "meaning": "hot spring" },
+      { "word": "気温", "answer": "きおん", "meaning": "air temperature" }
+    ]
+  },
+  {
+    "id": 190,
+    "kanji": "測",
+    "answer": "ソク",
+    "meaning": "measure; estimate",
+    "onyomi": ["ソク(soku)"],
+    "kunyomi": ["はか・る (haka・ru)"],
+    "jlpt": "N2",
+    "category": "Measurement",
+    "examples": [
+      { "word": "測定", "answer": "そくてい", "meaning": "measurement" },
+      { "word": "予測", "answer": "よそく", "meaning": "prediction; forecast" },
+      { "word": "観測", "answer": "かんそく", "meaning": "observation; monitoring" }
+    ]
+  },
+  {
+    "id": 191,
+    "kanji": "湖",
+    "answer": "コ",
+    "meaning": "lake",
+    "onyomi": ["コ(ko)"],
+    "kunyomi": ["みずうみ (mizuumi)"],
+    "jlpt": "N2",
+    "category": "Nature",
+    "examples": [
+      { "word": "湖畔", "answer": "こはん", "meaning": "lakeside" },
+      { "word": "湖水", "answer": "こすい", "meaning": "lake water" },
+      { "word": "湖底", "answer": "こてい", "meaning": "lake bottom" }
+    ]
+  },
+  {
+    "id": 192,
+    "kanji": "湯",
+    "answer": "トウ",
+    "meaning": "hot water; bath",
+    "onyomi": ["トウ(tou)"],
+    "kunyomi": ["ゆ (yu)"],
+    "jlpt": "N2",
+    "category": "Daily Life",
+    "examples": [
+      { "word": "湯気", "answer": "ゆげ", "meaning": "steam" },
+      { "word": "熱湯", "answer": "ねっとう", "meaning": "boiling water" },
+      { "word": "湯船", "answer": "ゆぶね", "meaning": "bathtub" }
+    ]
+  },
+  {
+    "id": 193,
+    "kanji": "湾",
+    "answer": "ワン",
+    "meaning": "bay; gulf",
+    "onyomi": ["ワン(wan)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Geography",
+    "examples": [
+      { "word": "湾岸", "answer": "わんがん", "meaning": "bay coast" },
+      { "word": "東京湾", "answer": "とうきょうわん", "meaning": "Tokyo Bay" },
+      { "word": "湾内", "answer": "わんない", "meaning": "inside a bay" }
+    ]
+  },
+  {
+    "id": 194,
+    "kanji": "湿",
+    "answer": "シツ",
+    "meaning": "moist; damp; humid",
+    "onyomi": ["シツ(shitsu)"],
+    "kunyomi": ["しめ・る (shime・ru)", "しめ・す (shime・su)"],
+    "jlpt": "N2",
+    "category": "Weather",
+    "examples": [
+      { "word": "湿度", "answer": "しつど", "meaning": "humidity" },
+      { "word": "湿気", "answer": "しっけ", "meaning": "moisture; dampness" },
+      { "word": "湿原", "answer": "しつげん", "meaning": "marsh; wetland" }
+    ]
+  },
+  {
+    "id": 195,
+    "kanji": "準",
+    "answer": "ジュン",
+    "meaning": "standard; semi-; prepare",
+    "onyomi": ["ジュン(jun)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Standards",
+    "examples": [
+      { "word": "準備", "answer": "じゅんび", "meaning": "preparation" },
+      { "word": "基準", "answer": "きじゅん", "meaning": "standard; criterion" },
+      { "word": "準急", "answer": "じゅんきゅう", "meaning": "semi-express train" }
+    ]
+  },
+  {
+    "id": 196,
+    "kanji": "溶",
+    "answer": "ヨウ",
+    "meaning": "melt; dissolve",
+    "onyomi": ["ヨウ(you)"],
+    "kunyomi": ["と・ける (to・keru)", "と・く (to・ku)", "と・かす (to・kasu)"],
+    "jlpt": "N2",
+    "category": "Science",
+    "examples": [
+      { "word": "溶解", "answer": "ようかい", "meaning": "dissolution" },
+      { "word": "溶岩", "answer": "ようがん", "meaning": "lava" },
+      { "word": "溶液", "answer": "ようえき", "meaning": "solution" }
+    ]
+  },
+  {
+    "id": 197,
+    "kanji": "滴",
+    "answer": "テキ",
+    "meaning": "drop; drip",
+    "onyomi": ["テキ(teki)"],
+    "kunyomi": ["しずく (shizuku)", "したた・る (shitata・ru)"],
+    "jlpt": "N2",
+    "category": "Nature",
+    "examples": [
+      { "word": "水滴", "answer": "すいてき", "meaning": "drop of water" },
+      { "word": "点滴", "answer": "てんてき", "meaning": "IV drip" },
+      { "word": "滴下", "answer": "てきか", "meaning": "dripping; dropping" }
+    ]
+  },
+  {
+    "id": 198,
+    "kanji": "漁",
+    "answer": "ギョ",
+    "meaning": "fishing; fishery",
+    "onyomi": ["ギョ(gyo)", "リョウ(ryou)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Industry",
+    "examples": [
+      { "word": "漁業", "answer": "ぎょぎょう", "meaning": "fishing industry" },
+      { "word": "漁師", "answer": "りょうし", "meaning": "fisherman" },
+      { "word": "漁村", "answer": "ぎょそん", "meaning": "fishing village" }
+    ]
+  },
+  {
+    "id": 199,
+    "kanji": "濃",
+    "answer": "ノウ",
+    "meaning": "thick; dense; concentrated",
+    "onyomi": ["ノウ(nou)"],
+    "kunyomi": ["こ・い (ko・i)"],
+    "jlpt": "N2",
+    "category": "Properties",
+    "examples": [
+      { "word": "濃度", "answer": "のうど", "meaning": "concentration" },
+      { "word": "濃厚", "answer": "のうこう", "meaning": "rich; thick" },
+      { "word": "濃縮", "answer": "のうしゅく", "meaning": "concentration; condensation" }
+    ]
+  },
+  {
+    "id": 200,
+    "kanji": "濯",
+    "answer": "タク",
+    "meaning": "wash; rinse",
+    "onyomi": ["タク(taku)"],
+    "kunyomi": ["すす・ぐ (susu・gu)", "ゆす・ぐ (yusu・gu)"],
+    "jlpt": "N2",
+    "category": "Daily Life",
+    "examples": [
+      { "word": "洗濯", "answer": "せんたく", "meaning": "laundry; washing" },
+      { "word": "洗濯機", "answer": "せんたくき", "meaning": "washing machine" },
+      { "word": "洗濯物", "answer": "せんたくもの", "meaning": "laundry" }
+    ]
+  },
+  {
+    "id": 201,
+    "kanji": "灯",
+    "answer": "トウ",
+    "meaning": "lamp; light",
+    "onyomi": ["トウ(tou)"],
+    "kunyomi": ["ひ (hi)", "ほ (ho)"],
+    "jlpt": "N2",
+    "category": "Lighting",
+    "examples": [
+      { "word": "電灯", "answer": "でんとう", "meaning": "electric light" },
+      { "word": "街灯", "answer": "がいとう", "meaning": "streetlight" },
+      { "word": "灯台", "answer": "とうだい", "meaning": "lighthouse" }
+    ]
+  },
+  {
+    "id": 202,
+    "kanji": "灰",
+    "answer": "カイ",
+    "meaning": "ash; ashes; gray",
+    "onyomi": ["カイ(kai)"],
+    "kunyomi": ["はい (hai)"],
+    "jlpt": "N2",
+    "category": "Materials",
+    "examples": [
+      { "word": "灰色", "answer": "はいいろ", "meaning": "gray" },
+      { "word": "灰皿", "answer": "はいざら", "meaning": "ashtray" },
+      { "word": "火山灰", "answer": "かざんばい", "meaning": "volcanic ash" }
+    ]
+  },
+  {
+    "id": 203,
+    "kanji": "炭",
+    "answer": "タン",
+    "meaning": "charcoal; coal",
+    "onyomi": ["タン(tan)"],
+    "kunyomi": ["すみ (sumi)"],
+    "jlpt": "N2",
+    "category": "Materials",
+    "examples": [
+      { "word": "石炭", "answer": "せきたん", "meaning": "coal" },
+      { "word": "炭火", "answer": "すみび", "meaning": "charcoal fire" },
+      { "word": "炭素", "answer": "たんそ", "meaning": "carbon" }
+    ]
+  },
+  {
+    "id": 204,
+    "kanji": "焼",
+    "answer": "ショウ",
+    "meaning": "burn; bake; roast",
+    "onyomi": ["ショウ(shou)"],
+    "kunyomi": ["や・く (ya・ku)", "や・ける (ya・keru)"],
+    "jlpt": "N2",
+    "category": "Cooking",
+    "examples": [
+      { "word": "焼肉", "answer": "やきにく", "meaning": "grilled meat" },
+      { "word": "焼却", "answer": "しょうきゃく", "meaning": "incineration" },
+      { "word": "日焼け", "answer": "ひやけ", "meaning": "sunburn; suntan" }
+    ]
+  },
+  {
+    "id": 205,
+    "kanji": "照",
+    "answer": "ショウ",
+    "meaning": "shine; illuminate; compare",
+    "onyomi": ["ショウ(shou)"],
+    "kunyomi": ["て・る (te・ru)", "て・らす (te・rasu)", "て・れる (te・reru)"],
+    "jlpt": "N2",
+    "category": "Light",
+    "examples": [
+      { "word": "照明", "answer": "しょうめい", "meaning": "lighting; illumination" },
+      { "word": "参照", "answer": "さんしょう", "meaning": "reference; consultation" },
+      { "word": "日照", "answer": "にっしょう", "meaning": "sunshine; sunlight" }
+    ]
+  },
+  {
+    "id": 206,
+    "kanji": "燃",
+    "answer": "ネン",
+    "meaning": "burn; ignite",
+    "onyomi": ["ネン(nen)"],
+    "kunyomi": ["も・える (mo・eru)", "も・やす (mo・yasu)", "も・す (mo・su)"],
+    "jlpt": "N2",
+    "category": "Energy",
+    "examples": [
+      { "word": "燃料", "answer": "ねんりょう", "meaning": "fuel" },
+      { "word": "燃焼", "answer": "ねんしょう", "meaning": "combustion" },
+      { "word": "燃費", "answer": "ねんぴ", "meaning": "fuel efficiency" }
+    ]
+  },
+  {
+    "id": 207,
+    "kanji": "燥",
+    "answer": "ソウ",
+    "meaning": "dry; dryness",
+    "onyomi": ["ソウ(sou)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Properties",
+    "examples": [
+      { "word": "乾燥", "answer": "かんそう", "meaning": "dryness; drying" },
+      { "word": "燥熱", "answer": "そうねつ", "meaning": "dry heat" },
+      { "word": "燥ぐ", "answer": "はしゃぐ", "meaning": "to frolic; to be excited" }
+    ]
+  },
+  {
+    "id": 208,
+    "kanji": "爆",
+    "answer": "バク",
+    "meaning": "explode; burst",
+    "onyomi": ["バク(baku)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Events",
+    "examples": [
+      { "word": "爆発", "answer": "ばくはつ", "meaning": "explosion" },
+      { "word": "爆笑", "answer": "ばくしょう", "meaning": "burst of laughter" },
+      { "word": "爆弾", "answer": "ばくだん", "meaning": "bomb" }
+    ]
+  },
+  {
+    "id": 209,
+    "kanji": "片",
+    "answer": "ヘン",
+    "meaning": "one side; piece; fragment",
+    "onyomi": ["ヘン(hen)"],
+    "kunyomi": ["かた (kata)"],
+    "jlpt": "N2",
+    "category": "Objects",
+    "examples": [
+      { "word": "片方", "answer": "かたほう", "meaning": "one side; one of a pair" },
+      { "word": "片道", "answer": "かたみち", "meaning": "one-way" },
+      { "word": "破片", "answer": "はへん", "meaning": "fragment; shard" }
+    ]
+  },
+  {
+    "id": 210,
+    "kanji": "版",
+    "answer": "ハン",
+    "meaning": "edition; printing; plate",
+    "onyomi": ["ハン(han)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Publishing",
+    "examples": [
+      { "word": "出版", "answer": "しゅっぱん", "meaning": "publication" },
+      { "word": "版画", "answer": "はんが", "meaning": "print; woodblock print" },
+      { "word": "改訂版", "answer": "かいていばん", "meaning": "revised edition" }
+    ]
+  },
+  {
+    "id": 211,
+    "kanji": "玉",
+    "answer": "ギョク",
+    "meaning": "ball; jewel; gem",
+    "onyomi": ["ギョク(gyoku)"],
+    "kunyomi": ["たま (tama)"],
+    "jlpt": "N2",
+    "category": "Objects",
+    "examples": [
+      { "word": "玉ねぎ", "answer": "たまねぎ", "meaning": "onion" },
+      { "word": "目玉", "answer": "めだま", "meaning": "eyeball; main attraction" },
+      { "word": "宝玉", "answer": "ほうぎょく", "meaning": "precious jewel" }
+    ]
+  },
+  {
+    "id": 212,
+    "kanji": "珍",
+    "answer": "チン",
+    "meaning": "rare; unusual; precious",
+    "onyomi": ["チン(chin)"],
+    "kunyomi": ["めずら・しい (mezura・shii)"],
+    "jlpt": "N2",
+    "category": "Properties",
+    "examples": [
+      { "word": "珍しい", "answer": "めずらしい", "meaning": "rare; unusual" },
+      { "word": "珍品", "answer": "ちんぴん", "meaning": "rare article" },
+      { "word": "珍味", "answer": "ちんみ", "meaning": "delicacy" }
+    ]
+  },
+  {
+    "id": 213,
+    "kanji": "瓶",
+    "answer": "ビン",
+    "meaning": "bottle; jar",
+    "onyomi": ["ビン(bin)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Containers",
+    "examples": [
+      { "word": "瓶詰め", "answer": "びんづめ", "meaning": "bottled; preserved in a jar" },
+      { "word": "花瓶", "answer": "かびん", "meaning": "vase" },
+      { "word": "空瓶", "answer": "あきびん", "meaning": "empty bottle" }
+    ]
+  },
+  {
+    "id": 214,
+    "kanji": "甘",
+    "answer": "カン",
+    "meaning": "sweet; pleasant",
+    "onyomi": ["カン(kan)"],
+    "kunyomi": ["あま・い (ama・i)", "あま・える (ama・eru)", "あま・やかす (ama・yakasu)"],
+    "jlpt": "N2",
+    "category": "Taste",
+    "examples": [
+      { "word": "甘口", "answer": "あまくち", "meaning": "sweet taste; mild flavor" },
+      { "word": "甘党", "answer": "あまとう", "meaning": "person who likes sweets" },
+      { "word": "甘味", "answer": "かんみ", "meaning": "sweetness; sweet flavor" }
+    ]
+  },
+  {
+    "id": 215,
+    "kanji": "畜",
+    "answer": "チク",
+    "meaning": "livestock; domestic animals",
+    "onyomi": ["チク(chiku)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Animals",
+    "examples": [
+      { "word": "家畜", "answer": "かちく", "meaning": "livestock" },
+      { "word": "畜産", "answer": "ちくさん", "meaning": "livestock farming" },
+      { "word": "畜舎", "answer": "ちくしゃ", "meaning": "livestock shed" }
+    ]
+  },
+  {
+    "id": 216,
+    "kanji": "略",
+    "answer": "リャク",
+    "meaning": "abbreviation; omit; strategy",
+    "onyomi": ["リャク(ryaku)"],
+    "kunyomi": ["ほぼ (hobo)", "おか・す (oka・su)"],
+    "jlpt": "N2",
+    "category": "Language",
+    "examples": [
+      { "word": "略語", "answer": "りゃくご", "meaning": "abbreviation" },
+      { "word": "省略", "answer": "しょうりゃく", "meaning": "omission; abbreviation" },
+      { "word": "略称", "answer": "りゃくしょう", "meaning": "shortened name" }
+    ]
+  },
+  {
+    "id": 217,
+    "kanji": "畳",
+    "answer": "ジョウ",
+    "meaning": "tatami mat; fold",
+    "onyomi": ["ジョウ(jou)"],
+    "kunyomi": ["たた・む (tata・mu)", "たたみ (tatami)"],
+    "jlpt": "N2",
+    "category": "Daily Life",
+    "examples": [
+      { "word": "畳", "answer": "たたみ", "meaning": "tatami mat" },
+      { "word": "六畳", "answer": "ろくじょう", "meaning": "six tatami mats" },
+      { "word": "畳む", "answer": "たたむ", "meaning": "to fold" }
+    ]
+  },
+  {
+    "id": 218,
+    "kanji": "療",
+    "answer": "リョウ",
+    "meaning": "medical treatment; therapy",
+    "onyomi": ["リョウ(ryou)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Healthcare",
+    "examples": [
+      { "word": "治療", "answer": "ちりょう", "meaning": "medical treatment" },
+      { "word": "療法", "answer": "りょうほう", "meaning": "therapy; treatment method" },
+      { "word": "医療", "answer": "いりょう", "meaning": "medical care" }
+    ]
+  },
+  {
+    "id": 219,
+    "kanji": "皮",
+    "answer": "ヒ",
+    "meaning": "skin; peel; leather",
+    "onyomi": ["ヒ(hi)"],
+    "kunyomi": ["かわ (kawa)"],
+    "jlpt": "N2",
+    "category": "Body",
+    "examples": [
+      { "word": "皮膚", "answer": "ひふ", "meaning": "skin" },
+      { "word": "毛皮", "answer": "けがわ", "meaning": "fur; pelt" },
+      { "word": "皮肉", "answer": "ひにく", "meaning": "irony; sarcasm" }
+    ]
+  },
+  {
+    "id": 220,
+    "kanji": "皿",
+    "answer": "さら",
+    "meaning": "plate; dish",
+    "onyomi": [],
+    "kunyomi": ["さら (sara)"],
+    "jlpt": "N2",
+    "category": "Kitchen",
+    "examples": [
+      { "word": "皿洗い", "answer": "さらあらい", "meaning": "dishwashing" },
+      { "word": "小皿", "answer": "こざら", "meaning": "small plate" },
+      { "word": "灰皿", "answer": "はいざら", "meaning": "ashtray" }
+    ]
+  },
+  {
+    "id": 221,
+    "kanji": "省",
+    "answer": "ショウ",
+    "meaning": "ministry; omit; reflect",
+    "onyomi": ["ショウ(shou)", "セイ(sei)"],
+    "kunyomi": ["かえり・みる (kaeri・miru)", "はぶ・く (habu・ku)"],
+    "jlpt": "N2",
+    "category": "Government",
+    "examples": [
+      { "word": "省略", "answer": "しょうりゃく", "meaning": "omission; abbreviation" },
+      { "word": "反省", "answer": "はんせい", "meaning": "reflection; self-examination" },
+      { "word": "省エネ", "answer": "しょうえね", "meaning": "energy saving" }
+    ]
+  },
+  {
+    "id": 222,
+    "kanji": "県",
+    "answer": "ケン",
+    "meaning": "prefecture",
+    "onyomi": ["ケン(ken)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Geography",
+    "examples": [
+      { "word": "県庁", "answer": "けんちょう", "meaning": "prefectural office" },
+      { "word": "県民", "answer": "けんみん", "meaning": "prefectural resident" },
+      { "word": "県内", "answer": "けんない", "meaning": "within the prefecture" }
+    ]
+  },
+  {
+    "id": 223,
+    "kanji": "短",
+    "answer": "タン",
+    "meaning": "short; brief",
+    "onyomi": ["タン(tan)"],
+    "kunyomi": ["みじか・い (mijika・i)"],
+    "jlpt": "N2",
+    "category": "Properties",
+    "examples": [
+      { "word": "短所", "answer": "たんしょ", "meaning": "weak point; shortcoming" },
+      { "word": "短期", "answer": "たんき", "meaning": "short term" },
+      { "word": "短縮", "answer": "たんしゅく", "meaning": "shortening; reduction" }
+    ]
+  },
+  {
+    "id": 224,
+    "kanji": "砂",
+    "answer": "サ",
+    "meaning": "sand",
+    "onyomi": ["サ(sa)", "シャ(sha)"],
+    "kunyomi": ["すな (suna)"],
+    "jlpt": "N2",
+    "category": "Nature",
+    "examples": [
+      { "word": "砂浜", "answer": "すなはま", "meaning": "sandy beach" },
+      { "word": "砂糖", "answer": "さとう", "meaning": "sugar" },
+      { "word": "砂漠", "answer": "さばく", "meaning": "desert" }
+    ]
+  },
+  {
+    "id": 225,
+    "kanji": "硬",
+    "answer": "コウ",
+    "meaning": "hard; stiff",
+    "onyomi": ["コウ(kou)"],
+    "kunyomi": ["かた・い (kata・i)"],
+    "jlpt": "N2",
+    "category": "Properties",
+    "examples": [
+      { "word": "硬貨", "answer": "こうか", "meaning": "coin" },
+      { "word": "硬直", "answer": "こうちょく", "meaning": "stiffness; rigidity" },
+      { "word": "硬度", "answer": "こうど", "meaning": "hardness" }
+    ]
+  },
+  {
+    "id": 226,
+    "kanji": "磨",
+    "answer": "マ",
+    "meaning": "polish; grind; brush",
+    "onyomi": ["マ(ma)"],
+    "kunyomi": ["みが・く (miga・ku)"],
+    "jlpt": "N2",
+    "category": "Actions",
+    "examples": [
+      { "word": "歯磨き", "answer": "はみがき", "meaning": "toothbrushing; toothpaste" },
+      { "word": "研磨", "answer": "けんま", "meaning": "polishing; grinding" },
+      { "word": "磨耗", "answer": "まもう", "meaning": "wear; abrasion" }
+    ]
+  },
+  {
+    "id": 227,
+    "kanji": "祈",
+    "answer": "キ",
+    "meaning": "pray; wish",
+    "onyomi": ["キ(ki)"],
+    "kunyomi": ["いの・る (ino・ru)"],
+    "jlpt": "N2",
+    "category": "Religion",
+    "examples": [
+      { "word": "祈願", "answer": "きがん", "meaning": "prayer; wish" },
+      { "word": "祈り", "answer": "いのり", "meaning": "prayer" },
+      { "word": "祈念", "answer": "きねん", "meaning": "prayer; wishing" }
+    ]
+  },
+  {
+    "id": 228,
+    "kanji": "祝",
+    "answer": "シュク",
+    "meaning": "celebrate; congratulate",
+    "onyomi": ["シュク(shuku)", "シュウ(shuu)"],
+    "kunyomi": ["いわ・う (iwa・u)"],
+    "jlpt": "N2",
+    "category": "Celebrations",
+    "examples": [
+      { "word": "祝日", "answer": "しゅくじつ", "meaning": "national holiday" },
+      { "word": "祝福", "answer": "しゅくふく", "meaning": "blessing" },
+      { "word": "お祝い", "answer": "おいわい", "meaning": "celebration; congratulations" }
+    ]
+  },
+  {
+    "id": 229,
+    "kanji": "祭",
+    "answer": "サイ",
+    "meaning": "festival; worship",
+    "onyomi": ["サイ(sai)"],
+    "kunyomi": ["まつ・る (matsu・ru)", "まつ・り (matsu・ri)"],
+    "jlpt": "N2",
+    "category": "Culture",
+    "examples": [
+      { "word": "祭り", "answer": "まつり", "meaning": "festival" },
+      { "word": "文化祭", "answer": "ぶんかさい", "meaning": "cultural festival" },
+      { "word": "祭日", "answer": "さいじつ", "meaning": "festival day" }
+    ]
+  },
+  {
+    "id": 230,
+    "kanji": "禁",
+    "answer": "キン",
+    "meaning": "prohibit; forbid",
+    "onyomi": ["キン(kin)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Rules",
+    "examples": [
+      { "word": "禁止", "answer": "きんし", "meaning": "prohibition" },
+      { "word": "禁煙", "answer": "きんえん", "meaning": "no smoking" },
+      { "word": "禁句", "answer": "きんく", "meaning": "taboo word" }
+    ]
+  },
+  {
+    "id": 231,
+    "kanji": "秒",
+    "answer": "ビョウ",
+    "meaning": "second (unit of time)",
+    "onyomi": ["ビョウ(byou)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Time",
+    "examples": [
+      { "word": "秒数", "answer": "びょうすう", "meaning": "number of seconds" },
+      { "word": "秒速", "answer": "びょうそく", "meaning": "speed per second" },
+      { "word": "一秒", "answer": "いちびょう", "meaning": "one second" }
+    ]
+  },
+  {
+    "id": 232,
+    "kanji": "移",
+    "answer": "イ",
+    "meaning": "move; transfer; shift",
+    "onyomi": ["イ(i)"],
+    "kunyomi": ["うつ・る (utsu・ru)", "うつ・す (utsu・su)"],
+    "jlpt": "N2",
+    "category": "Movement",
+    "examples": [
+      { "word": "移動", "answer": "いどう", "meaning": "movement; transfer" },
+      { "word": "移転", "answer": "いてん", "meaning": "relocation; transfer" },
+      { "word": "移住", "answer": "いじゅう", "meaning": "migration; moving to live somewhere" }
+    ]
+  },
+  {
+    "id": 233,
+    "kanji": "税",
+    "answer": "ゼイ",
+    "meaning": "tax; taxation",
+    "onyomi": ["ゼイ(zei)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Finance",
+    "examples": [
+      { "word": "税金", "answer": "ぜいきん", "meaning": "tax" },
+      { "word": "消費税", "answer": "しょうひぜい", "meaning": "consumption tax" },
+      { "word": "税率", "answer": "ぜいりつ", "meaning": "tax rate" }
+    ]
+  },
+  {
+    "id": 234,
+    "kanji": "章",
+    "answer": "ショウ",
+    "meaning": "chapter; section; badge",
+    "onyomi": ["ショウ(shou)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Writing",
+    "examples": [
+      { "word": "文章", "answer": "ぶんしょう", "meaning": "sentence; writing" },
+      { "word": "章立て", "answer": "しょうだて", "meaning": "chapter organization" },
+      { "word": "第一章", "answer": "だいいっしょう", "meaning": "chapter one" }
+    ]
+  },
+  {
+    "id": 235,
+    "kanji": "童",
+    "answer": "ドウ",
+    "meaning": "child; juvenile",
+    "onyomi": ["ドウ(dou)"],
+    "kunyomi": ["わらべ (warabe)"],
+    "jlpt": "N2",
+    "category": "People",
+    "examples": [
+      { "word": "児童", "answer": "じどう", "meaning": "child; schoolchild" },
+      { "word": "童話", "answer": "どうわ", "meaning": "fairy tale; children's story" },
+      { "word": "童謡", "answer": "どうよう", "meaning": "children's song" }
+    ]
+  },
+  {
+    "id": 236,
+    "kanji": "競",
+    "answer": "キョウ",
+    "meaning": "compete; rival",
+    "onyomi": ["キョウ(kyou)", "ケイ(kei)"],
+    "kunyomi": ["きそ・う (kiso・u)", "せ・る (se・ru)"],
+    "jlpt": "N2",
+    "category": "Competition",
+    "examples": [
+      { "word": "競争", "answer": "きょうそう", "meaning": "competition" },
+      { "word": "競技", "answer": "きょうぎ", "meaning": "sport; athletic event" },
+      { "word": "競馬", "answer": "けいば", "meaning": "horse racing" }
+    ]
+  },
+  {
+    "id": 237,
+    "kanji": "竹",
+    "answer": "チク",
+    "meaning": "bamboo",
+    "onyomi": ["チク(chiku)"],
+    "kunyomi": ["たけ (take)"],
+    "jlpt": "N2",
+    "category": "Nature",
+    "examples": [
+      { "word": "竹林", "answer": "ちくりん", "meaning": "bamboo grove" },
+      { "word": "竹の子", "answer": "たけのこ", "meaning": "bamboo shoot" },
+      { "word": "竹細工", "answer": "たけざいく", "meaning": "bamboo craft" }
+    ]
+  },
+  {
+    "id": 238,
+    "kanji": "符",
+    "answer": "フ",
+    "meaning": "符号; mark; token; symbol",
+    "onyomi": ["フ(fu)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Symbols",
+    "examples": [
+      { "word": "切符", "answer": "きっぷ", "meaning": "ticket" },
+      { "word": "音符", "answer": "おんぷ", "meaning": "musical note" },
+      { "word": "符号", "answer": "ふごう", "meaning": "symbol; code" }
+    ]
+  },
+  {
+    "id": 239,
+    "kanji": "筆",
+    "answer": "ヒツ",
+    "meaning": "writing brush; writing",
+    "onyomi": ["ヒツ(hitsu)"],
+    "kunyomi": ["ふで (fude)"],
+    "jlpt": "N2",
+    "category": "Writing",
+    "examples": [
+      { "word": "筆記", "answer": "ひっき", "meaning": "note-taking; writing" },
+      { "word": "鉛筆", "answer": "えんぴつ", "meaning": "pencil" },
+      { "word": "筆者", "answer": "ひっしゃ", "meaning": "author; writer" }
+    ]
+  },
+  {
+    "id": 240,
+    "kanji": "筒",
+    "answer": "トウ",
+    "meaning": "tube; cylinder",
+    "onyomi": ["トウ(tou)"],
+    "kunyomi": ["つつ (tsutsu)"],
+    "jlpt": "N2",
+    "category": "Objects",
+    "examples": [
+      { "word": "封筒", "answer": "ふうとう", "meaning": "envelope" },
+      { "word": "水筒", "answer": "すいとう", "meaning": "water bottle; flask" },
+      { "word": "筒状", "answer": "つつじょう", "meaning": "cylindrical shape" }
+    ]
+  },
+  {
+    "id": 241,
+    "kanji": "算",
+    "answer": "サン",
+    "meaning": "calculate; count",
+    "onyomi": ["サン(san)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Mathematics",
+    "examples": [
+      { "word": "計算", "answer": "けいさん", "meaning": "calculation" },
+      { "word": "算数", "answer": "さんすう", "meaning": "arithmetic" },
+      { "word": "予算", "answer": "よさん", "meaning": "budget" }
+    ]
+  },
+  {
+    "id": 242,
+    "kanji": "管",
+    "answer": "カン",
+    "meaning": "pipe; manage; control",
+    "onyomi": ["カン(kan)"],
+    "kunyomi": ["くだ (kuda)"],
+    "jlpt": "N2",
+    "category": "Objects",
+    "examples": [
+      { "word": "管理", "answer": "かんり", "meaning": "management; administration" },
+      { "word": "水道管", "answer": "すいどうかん", "meaning": "water pipe" },
+      { "word": "保管", "answer": "ほかん", "meaning": "storage; safekeeping" }
+    ]
+  },
+  {
+    "id": 243,
+    "kanji": "築",
+    "answer": "チク",
+    "meaning": "build; construct",
+    "onyomi": ["チク(chiku)"],
+    "kunyomi": ["きず・く (kizu・ku)"],
+    "jlpt": "N2",
+    "category": "Construction",
+    "examples": [
+      { "word": "建築", "answer": "けんちく", "meaning": "architecture; construction" },
+      { "word": "新築", "answer": "しんちく", "meaning": "newly built" },
+      { "word": "築く", "answer": "きずく", "meaning": "to build; establish" }
+    ]
+  },
+  {
+    "id": 244,
+    "kanji": "簡",
+    "answer": "カン",
+    "meaning": "simple; brief",
+    "onyomi": ["カン(kan)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Properties",
+    "examples": [
+      { "word": "簡単", "answer": "かんたん", "meaning": "easy; simple" },
+      { "word": "簡潔", "answer": "かんけつ", "meaning": "concise" },
+      { "word": "簡略", "answer": "かんりゃく", "meaning": "simplified; abbreviated" }
+    ]
+  },
+  {
+    "id": 245,
+    "kanji": "籍",
+    "answer": "セキ",
+    "meaning": "register; membership; family register",
+    "onyomi": ["セキ(seki)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Records",
+    "examples": [
+      { "word": "国籍", "answer": "こくせき", "meaning": "nationality" },
+      { "word": "戸籍", "answer": "こせき", "meaning": "family register" },
+      { "word": "在籍", "answer": "ざいせき", "meaning": "enrollment; being registered" }
+    ]
+  },
+  {
+    "id": 246,
+    "kanji": "粉",
+    "answer": "フン",
+    "meaning": "powder; flour",
+    "onyomi": ["フン(fun)"],
+    "kunyomi": ["こ (ko)"],
+    "jlpt": "N2",
+    "category": "Food",
+    "examples": [
+      { "word": "小麦粉", "answer": "こむぎこ", "meaning": "wheat flour" },
+      { "word": "粉末", "answer": "ふんまつ", "meaning": "powder" },
+      { "word": "粉薬", "answer": "こなぐすり", "meaning": "powdered medicine" }
+    ]
+  },
+  {
+    "id": 247,
+    "kanji": "粒",
+    "answer": "リュウ",
+    "meaning": "grain; drop; particle",
+    "onyomi": ["リュウ(ryuu)"],
+    "kunyomi": ["つぶ (tsubu)"],
+    "jlpt": "N2",
+    "category": "Objects",
+    "examples": [
+      { "word": "粒子", "answer": "りゅうし", "meaning": "particle" },
+      { "word": "一粒", "answer": "ひとつぶ", "meaning": "one grain" },
+      { "word": "大粒", "answer": "おおつぶ", "meaning": "large grain" }
+    ]
+  },
+  {
+    "id": 248,
+    "kanji": "糸",
+    "answer": "シ",
+    "meaning": "thread; string",
+    "onyomi": ["シ(shi)"],
+    "kunyomi": ["いと (ito)"],
+    "jlpt": "N2",
+    "category": "Materials",
+    "examples": [
+      { "word": "毛糸", "answer": "けいと", "meaning": "wool yarn" },
+      { "word": "糸口", "answer": "いとぐち", "meaning": "clue; thread end" },
+      { "word": "絹糸", "answer": "きぬいと", "meaning": "silk thread" }
+    ]
+  },
+  {
+    "id": 249,
+    "kanji": "紅",
+    "answer": "コウ",
+    "meaning": "deep red; crimson",
+    "onyomi": ["コウ(kou)", "ク(ku)"],
+    "kunyomi": ["べに (beni)", "くれない (kurenai)"],
+    "jlpt": "N2",
+    "category": "Colors",
+    "examples": [
+      { "word": "紅茶", "answer": "こうちゃ", "meaning": "black tea" },
+      { "word": "口紅", "answer": "くちべに", "meaning": "lipstick" },
+      { "word": "紅葉", "answer": "こうよう", "meaning": "autumn leaves; fall colors" }
+    ]
+  },
+  {
+    "id": 250,
+    "kanji": "純",
+    "answer": "ジュン",
+    "meaning": "pure; genuine",
+    "onyomi": ["ジュン(jun)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Properties",
+    "examples": [
+      { "word": "純粋", "answer": "じゅんすい", "meaning": "pure; genuine" },
+      { "word": "単純", "answer": "たんじゅん", "meaning": "simple; uncomplicated" },
+      { "word": "純情", "answer": "じゅんじょう", "meaning": "innocent; pure-hearted" }
+    ]
+  },
+  {
+    "id": 251,
+    "kanji": "細",
+    "answer": "サイ",
+    "meaning": "thin; fine; detailed",
+    "onyomi": ["サイ(sai)"],
+    "kunyomi": ["ほそ・い (hoso・i)", "ほそ・る (hoso・ru)", "こま・かい (koma・kai)"],
+    "jlpt": "N2",
+    "category": "Properties",
+    "examples": [
+      { "word": "細部", "answer": "さいぶ", "meaning": "details" },
+      { "word": "細長い", "answer": "ほそながい", "meaning": "long and narrow" },
+      { "word": "細かい", "answer": "こまかい", "meaning": "small; detailed" }
+    ]
+  },
+  {
+    "id": 252,
+    "kanji": "紹",
+    "answer": "ショウ",
+    "meaning": "introduce; refer",
+    "onyomi": ["ショウ(shou)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Communication",
+    "examples": [
+      { "word": "紹介", "answer": "しょうかい", "meaning": "introduction" },
+      { "word": "自己紹介", "answer": "じこしょうかい", "meaning": "self-introduction" },
+      { "word": "紹介状", "answer": "しょうかいじょう", "meaning": "letter of introduction" }
+    ]
+  },
+  {
+    "id": 253,
+    "kanji": "絡",
+    "answer": "ラク",
+    "meaning": "entangle; connect; contact",
+    "onyomi": ["ラク(raku)"],
+    "kunyomi": ["から・む (kara・mu)", "から・まる (kara・maru)", "から・める (kara・meru)"],
+    "jlpt": "N2",
+    "category": "Communication",
+    "examples": [
+      { "word": "連絡", "answer": "れんらく", "meaning": "contact; communication" },
+      { "word": "絡む", "answer": "からむ", "meaning": "to become entangled" },
+      { "word": "短絡", "answer": "たんらく", "meaning": "short circuit; oversimplification" }
+    ]
+  },
+  {
+    "id": 254,
+    "kanji": "綿",
+    "answer": "メン",
+    "meaning": "cotton; padding",
+    "onyomi": ["メン(men)"],
+    "kunyomi": ["わた (wata)"],
+    "jlpt": "N2",
+    "category": "Materials",
+    "examples": [
+      { "word": "綿花", "answer": "めんか", "meaning": "cotton plant; raw cotton" },
+      { "word": "木綿", "answer": "もめん", "meaning": "cotton" },
+      { "word": "綿棒", "answer": "めんぼう", "meaning": "cotton swab" }
+    ]
+  },
+  {
+    "id": 255,
+    "kanji": "総",
+    "answer": "ソウ",
+    "meaning": "whole; total; general",
+    "onyomi": ["ソウ(sou)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Quantity",
+    "examples": [
+      { "word": "総合", "answer": "そうごう", "meaning": "comprehensive; overall" },
+      { "word": "総額", "answer": "そうがく", "meaning": "total amount" },
+      { "word": "総理", "answer": "そうり", "meaning": "prime minister" }
+    ]
+  },
+  {
+    "id": 256,
+    "kanji": "緑",
+    "answer": "リョク",
+    "meaning": "green; greenery",
+    "onyomi": ["リョク(ryoku)", "ロク(roku)"],
+    "kunyomi": ["みどり (midori)"],
+    "jlpt": "N2",
+    "category": "Colors",
+    "examples": [
+      { "word": "緑色", "answer": "みどりいろ", "meaning": "green color" },
+      { "word": "新緑", "answer": "しんりょく", "meaning": "fresh greenery" },
+      { "word": "緑茶", "answer": "りょくちゃ", "meaning": "green tea" }
+    ]
+  },
+  {
+    "id": 257,
+    "kanji": "線",
+    "answer": "セン",
+    "meaning": "line; route; wire",
+    "onyomi": ["セン(sen)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Shapes",
+    "examples": [
+      { "word": "直線", "answer": "ちょくせん", "meaning": "straight line" },
+      { "word": "新幹線", "answer": "しんかんせん", "meaning": "bullet train" },
+      { "word": "電話線", "answer": "でんわせん", "meaning": "telephone line" }
+    ]
+  },
+  {
+    "id": 258,
+    "kanji": "編",
+    "answer": "ヘン",
+    "meaning": "compile; edit; knit",
+    "onyomi": ["ヘン(hen)"],
+    "kunyomi": ["あ・む (a・mu)"],
+    "jlpt": "N2",
+    "category": "Writing",
+    "examples": [
+      { "word": "編集", "answer": "へんしゅう", "meaning": "editing" },
+      { "word": "編成", "answer": "へんせい", "meaning": "organization; formation" },
+      { "word": "短編", "answer": "たんぺん", "meaning": "short story; short work" }
+    ]
+  },
+  {
+    "id": 259,
+    "kanji": "練",
+    "answer": "レン",
+    "meaning": "practice; train; refine",
+    "onyomi": ["レン(ren)"],
+    "kunyomi": ["ね・る (ne・ru)"],
+    "jlpt": "N2",
+    "category": "Learning",
+    "examples": [
+      { "word": "練習", "answer": "れんしゅう", "meaning": "practice" },
+      { "word": "訓練", "answer": "くんれん", "meaning": "training" },
+      { "word": "熟練", "answer": "じゅくれん", "meaning": "skill; proficiency" }
+    ]
+  },
+  {
+    "id": 260,
+    "kanji": "績",
+    "answer": "セキ",
+    "meaning": "achievement; results; record",
+    "onyomi": ["セキ(seki)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Achievement",
+    "examples": [
+      { "word": "成績", "answer": "せいせき", "meaning": "grades; results" },
+      { "word": "業績", "answer": "ぎょうせき", "meaning": "business performance; achievements" },
+      { "word": "実績", "answer": "じっせき", "meaning": "track record; actual results" }
+    ]
+  },
+  {
+    "id": 261,
+    "kanji": "缶",
+    "answer": "カン",
+    "meaning": "can; tin",
+    "onyomi": ["カン(kan)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Containers",
+    "examples": [
+      { "word": "缶詰", "answer": "かんづめ", "meaning": "canned food" },
+      { "word": "空き缶", "answer": "あきかん", "meaning": "empty can" },
+      { "word": "缶切り", "answer": "かんきり", "meaning": "can opener" }
+    ]
+  },
+  {
+    "id": 262,
+    "kanji": "署",
+    "answer": "ショ",
+    "meaning": "government office; station; department",
+    "onyomi": ["ショ(sho)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Government",
+    "examples": [
+      { "word": "警察署", "answer": "けいさつしょ", "meaning": "police station" },
+      { "word": "消防署", "answer": "しょうぼうしょ", "meaning": "fire station" },
+      { "word": "署名", "answer": "しょめい", "meaning": "signature" }
+    ]
+  },
+  {
+    "id": 263,
+    "kanji": "群",
+    "answer": "グン",
+    "meaning": "group; crowd; flock",
+    "onyomi": ["グン(gun)"],
+    "kunyomi": ["む・れる (mu・reru)", "む・れ (mu・re)", "む・ら (mu・ra)"],
+    "jlpt": "N2",
+    "category": "Groups",
+    "examples": [
+      { "word": "群衆", "answer": "ぐんしゅう", "meaning": "crowd; throng" },
+      { "word": "群れ", "answer": "むれ", "meaning": "flock; group" },
+      { "word": "抜群", "answer": "ばつぐん", "meaning": "outstanding; exceptional" }
+    ]
+  },
+  {
+    "id": 264,
+    "kanji": "羽",
+    "answer": "ウ",
+    "meaning": "feather; wing",
+    "onyomi": ["ウ(u)"],
+    "kunyomi": ["はね (hane)", "は (ha)"],
+    "jlpt": "N2",
+    "category": "Animals",
+    "examples": [
+      { "word": "羽毛", "answer": "うもう", "meaning": "feathers; down" },
+      { "word": "羽根", "answer": "はね", "meaning": "feather; wing" },
+      { "word": "一羽", "answer": "いちわ", "meaning": "one bird" }
+    ]
+  },
+  {
+    "id": 265,
+    "kanji": "翌",
+    "answer": "ヨク",
+    "meaning": "the following; next",
+    "onyomi": ["ヨク(yoku)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Time",
+    "examples": [
+      { "word": "翌日", "answer": "よくじつ", "meaning": "the following day" },
+      { "word": "翌年", "answer": "よくねん", "meaning": "the following year" },
+      { "word": "翌朝", "answer": "よくあさ", "meaning": "the following morning" }
+    ]
+  },
+  {
+    "id": 266,
+    "kanji": "耕",
+    "answer": "コウ",
+    "meaning": "cultivate; plow",
+    "onyomi": ["コウ(kou)"],
+    "kunyomi": ["たがや・す (tagaya・su)"],
+    "jlpt": "N2",
+    "category": "Agriculture",
+    "examples": [
+      { "word": "耕作", "answer": "こうさく", "meaning": "cultivation; farming" },
+      { "word": "耕地", "answer": "こうち", "meaning": "cultivated land" },
+      { "word": "耕す", "answer": "たがやす", "meaning": "to cultivate; to plow" }
+    ]
+  },
+  {
+    "id": 267,
+    "kanji": "肌",
+    "answer": "はだ",
+    "meaning": "skin; complexion",
+    "onyomi": [],
+    "kunyomi": ["はだ (hada)"],
+    "jlpt": "N2",
+    "category": "Body",
+    "examples": [
+      { "word": "肌色", "answer": "はだいろ", "meaning": "skin color" },
+      { "word": "肌着", "answer": "はだぎ", "meaning": "underwear; undershirt" },
+      { "word": "肌寒い", "answer": "はだざむい", "meaning": "chilly; slightly cold" }
+    ]
+  },
+  {
+    "id": 268,
+    "kanji": "肩",
+    "answer": "ケン",
+    "meaning": "shoulder",
+    "onyomi": ["ケン(ken)"],
+    "kunyomi": ["かた (kata)"],
+    "jlpt": "N2",
+    "category": "Body",
+    "examples": [
+      { "word": "肩こり", "answer": "かたこり", "meaning": "stiff shoulders" },
+      { "word": "肩幅", "answer": "かたはば", "meaning": "shoulder width" },
+      { "word": "両肩", "answer": "りょうかた", "meaning": "both shoulders" }
+    ]
+  },
+  {
+    "id": 269,
+    "kanji": "肯",
+    "answer": "コウ",
+    "meaning": "agree; consent; approve",
+    "onyomi": ["コウ(kou)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Agreement",
+    "examples": [
+      { "word": "肯定", "answer": "こうてい", "meaning": "affirmation; approval" },
+      { "word": "肯く", "answer": "うなずく", "meaning": "to nod; to agree" },
+      { "word": "首肯", "answer": "しゅこう", "meaning": "assent; agreement" }
+    ]
+  },
+  {
+    "id": 270,
+    "kanji": "胃",
+    "answer": "イ",
+    "meaning": "stomach",
+    "onyomi": ["イ(i)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Body",
+    "examples": [
+      { "word": "胃痛", "answer": "いつう", "meaning": "stomachache" },
+      { "word": "胃薬", "answer": "いぐすり", "meaning": "stomach medicine" },
+      { "word": "胃腸", "answer": "いちょう", "meaning": "stomach and intestines" }
+    ]
+  },
+  {
+    "id": 271,
+    "kanji": "胸",
+    "answer": "キョウ",
+    "meaning": "chest; breast; heart",
+    "onyomi": ["キョウ(kyou)"],
+    "kunyomi": ["むね (mune)", "むな (muna)"],
+    "jlpt": "N2",
+    "category": "Body",
+    "examples": [
+      { "word": "胸部", "answer": "きょうぶ", "meaning": "chest area" },
+      { "word": "胸元", "answer": "むなもと", "meaning": "front of the chest" },
+      { "word": "胸騒ぎ", "answer": "むなさわぎ", "meaning": "feeling of uneasiness" }
+    ]
+  },
+  {
+    "id": 272,
+    "kanji": "脂",
+    "answer": "シ",
+    "meaning": "fat; grease; oil",
+    "onyomi": ["シ(shi)"],
+    "kunyomi": ["あぶら (abura)"],
+    "jlpt": "N2",
+    "category": "Body",
+    "examples": [
+      { "word": "脂肪", "answer": "しぼう", "meaning": "fat" },
+      { "word": "脂質", "answer": "ししつ", "meaning": "lipid; fat content" },
+      { "word": "油脂", "answer": "ゆし", "meaning": "oils and fats" }
+    ]
+  },
+  {
+    "id": 273,
+    "kanji": "脳",
+    "answer": "ノウ",
+    "meaning": "brain",
+    "onyomi": ["ノウ(nou)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Body",
+    "examples": [
+      { "word": "脳内", "answer": "のうない", "meaning": "inside the brain" },
+      { "word": "脳波", "answer": "のうは", "meaning": "brain waves" },
+      { "word": "頭脳", "answer": "ずのう", "meaning": "brain; intellect" }
+    ]
+  },
+  {
+    "id": 274,
+    "kanji": "腕",
+    "answer": "ワン",
+    "meaning": "arm; ability; skill",
+    "onyomi": ["ワン(wan)"],
+    "kunyomi": ["うで (ude)"],
+    "jlpt": "N2",
+    "category": "Body",
+    "examples": [
+      { "word": "腕時計", "answer": "うでどけい", "meaning": "wristwatch" },
+      { "word": "腕前", "answer": "うでまえ", "meaning": "skill; ability" },
+      { "word": "右腕", "answer": "みぎうで", "meaning": "right arm; trusted assistant" }
+    ]
+  },
+  {
+    "id": 275,
+    "kanji": "腰",
+    "answer": "ヨウ",
+    "meaning": "waist; lower back",
+    "onyomi": ["ヨウ(you)"],
+    "kunyomi": ["こし (koshi)"],
+    "jlpt": "N2",
+    "category": "Body",
+    "examples": [
+      { "word": "腰痛", "answer": "ようつう", "meaning": "lower back pain" },
+      { "word": "腰掛け", "answer": "こしかけ", "meaning": "seat; stool" },
+      { "word": "腰回り", "answer": "こしまわり", "meaning": "waist measurement; waist area" }
+    ]
+  },
+  {
+    "id": 276,
+    "kanji": "膚",
+    "answer": "フ",
+    "meaning": "skin",
+    "onyomi": ["フ(fu)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Body",
+    "examples": [
+      { "word": "皮膚", "answer": "ひふ", "meaning": "skin" },
+      { "word": "皮膚科", "answer": "ひふか", "meaning": "dermatology department" },
+      { "word": "皮膚炎", "answer": "ひふえん", "meaning": "dermatitis" }
+    ]
+  },
+  {
+    "id": 277,
+    "kanji": "臓",
+    "answer": "ゾウ",
+    "meaning": "internal organs",
+    "onyomi": ["ゾウ(zou)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Body",
+    "examples": [
+      { "word": "内臓", "answer": "ないぞう", "meaning": "internal organs" },
+      { "word": "心臓", "answer": "しんぞう", "meaning": "heart" },
+      { "word": "臓器", "answer": "ぞうき", "meaning": "internal organ" }
+    ]
+  },
+  {
+    "id": 278,
+    "kanji": "臣",
+    "answer": "シン",
+    "meaning": "retainer; minister; vassal",
+    "onyomi": ["シン(shin)", "ジン(jin)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Government",
+    "examples": [
+      { "word": "大臣", "answer": "だいじん", "meaning": "minister; cabinet member" },
+      { "word": "家臣", "answer": "かしん", "meaning": "vassal; retainer" },
+      { "word": "臣下", "answer": "しんか", "meaning": "subject; retainer" }
+    ]
+  },
+  {
+    "id": 279,
+    "kanji": "舟",
+    "answer": "シュウ",
+    "meaning": "boat; ship",
+    "onyomi": ["シュウ(shuu)"],
+    "kunyomi": ["ふね (fune)", "ふな (funa)"],
+    "jlpt": "N2",
+    "category": "Transportation",
+    "examples": [
+      { "word": "舟遊び", "answer": "ふなあそび", "meaning": "boating" },
+      { "word": "小舟", "answer": "こぶね", "meaning": "small boat" },
+      { "word": "舟歌", "answer": "ふなうた", "meaning": "boat song; rowing song" }
+    ]
+  },
+  {
+    "id": 280,
+    "kanji": "航",
+    "answer": "コウ",
+    "meaning": "navigate; sail; voyage",
+    "onyomi": ["コウ(kou)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Transportation",
+    "examples": [
+      { "word": "航空", "answer": "こうくう", "meaning": "aviation" },
+      { "word": "航海", "answer": "こうかい", "meaning": "voyage; navigation" },
+      { "word": "航路", "answer": "こうろ", "meaning": "sea or air route" }
+    ]
+  },
+  {
+    "id": 281,
+    "kanji": "角",
+    "answer": "カク",
+    "meaning": "angle; corner; horn",
+    "onyomi": ["カク(kaku)"],
+    "kunyomi": ["かど(kado)", "つの(tsuno)"],
+    "jlpt": "N2",
+    "category": "Shape and direction",
+    "examples": [
+      { "word": "角度", "answer": "かくど", "meaning": "angle; degree" },
+      { "word": "三角", "answer": "さんかく", "meaning": "triangle" },
+      { "word": "角笛", "answer": "つのぶえ", "meaning": "horn; bugle" }
+    ]
+  },
+  {
+    "id": 282,
+    "kanji": "触",
+    "answer": "ショク",
+    "meaning": "touch; contact",
+    "onyomi": ["ショク(shoku)"],
+    "kunyomi": ["ふ・れる(fu・reru)", "さわ・る(sawa・ru)"],
+    "jlpt": "N2",
+    "category": "Action and sensation",
+    "examples": [
+      { "word": "触れる", "answer": "ふれる", "meaning": "to touch; to come into contact" },
+      { "word": "接触", "answer": "せっしょく", "meaning": "contact; touching" },
+      { "word": "触覚", "answer": "しょっかく", "meaning": "sense of touch" }
+    ]
+  },
+  {
+    "id": 283,
+    "kanji": "訓",
+    "answer": "クン",
+    "meaning": "instruction; lesson; Japanese reading",
+    "onyomi": ["クン(kun)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Language and learning",
+    "examples": [
+      { "word": "訓練", "answer": "くんれん", "meaning": "training" },
+      { "word": "教訓", "answer": "きょうくん", "meaning": "lesson; moral" },
+      { "word": "訓読み", "answer": "くんよみ", "meaning": "Japanese reading of a kanji" }
+    ]
+  },
+  {
+    "id": 284,
+    "kanji": "設",
+    "answer": "セツ",
+    "meaning": "establish; set up; provide",
+    "onyomi": ["セツ(setsu)"],
+    "kunyomi": ["もう・ける(mō・keru)"],
+    "jlpt": "N2",
+    "category": "Organization and construction",
+    "examples": [
+      { "word": "設備", "answer": "せつび", "meaning": "equipment; facilities" },
+      { "word": "設定", "answer": "せってい", "meaning": "setting; configuration" },
+      { "word": "建設", "answer": "けんせつ", "meaning": "construction" }
+    ]
+  },
+  {
+    "id": 285,
+    "kanji": "詞",
+    "answer": "シ",
+    "meaning": "words; lyrics; parts of speech",
+    "onyomi": ["シ(shi)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Language and literature",
+    "examples": [
+      { "word": "歌詞", "answer": "かし", "meaning": "song lyrics" },
+      { "word": "作詞", "answer": "さくし", "meaning": "writing lyrics" },
+      { "word": "名詞", "answer": "めいし", "meaning": "noun" }
+    ]
+  },
+  {
+    "id": 286,
+    "kanji": "詰",
+    "answer": "キツ",
+    "meaning": "pack; stuff; be blocked",
+    "onyomi": ["キツ(kitsu)"],
+    "kunyomi": ["つ・める(tsu・meru)", "つ・まる(tsu・maru)", "つ・む(tsu・mu)"],
+    "jlpt": "N2",
+    "category": "Action and condition",
+    "examples": [
+      { "word": "詰める", "answer": "つめる", "meaning": "to pack; to fill" },
+      { "word": "詰まる", "answer": "つまる", "meaning": "to be blocked; to be packed" },
+      { "word": "缶詰", "answer": "かんづめ", "meaning": "canned food" }
+    ]
+  },
+  {
+    "id": 287,
+    "kanji": "誌",
+    "answer": "シ",
+    "meaning": "magazine; journal; publication",
+    "onyomi": ["シ(shi)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Media and publication",
+    "examples": [
+      { "word": "雑誌", "answer": "ざっし", "meaning": "magazine" },
+      { "word": "週刊誌", "answer": "しゅうかんし", "meaning": "weekly magazine" },
+      { "word": "誌面", "answer": "しめん", "meaning": "magazine page" }
+    ]
+  },
+  {
+    "id": 288,
+    "kanji": "課",
+    "answer": "カ",
+    "meaning": "section; lesson; department",
+    "onyomi": ["カ(ka)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Work and education",
+    "examples": [
+      { "word": "課題", "answer": "かだい", "meaning": "task; assignment; issue" },
+      { "word": "課長", "answer": "かちょう", "meaning": "section chief" },
+      { "word": "課税", "answer": "かぜい", "meaning": "taxation" }
+    ]
+  },
+  {
+    "id": 289,
+    "kanji": "諸",
+    "answer": "ショ",
+    "meaning": "various; many; several",
+    "onyomi": ["ショ(sho)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Quantity and variety",
+    "examples": [
+      { "word": "諸国", "answer": "しょこく", "meaning": "various countries" },
+      { "word": "諸問題", "answer": "しょもんだい", "meaning": "various problems" },
+      { "word": "諸事情", "answer": "しょじじょう", "meaning": "various circumstances" }
+    ]
+  },
+  {
+    "id": 290,
+    "kanji": "講",
+    "answer": "コウ",
+    "meaning": "lecture; give a talk",
+    "onyomi": ["コウ(kō)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Education and communication",
+    "examples": [
+      { "word": "講義", "answer": "こうぎ", "meaning": "lecture" },
+      { "word": "講演", "answer": "こうえん", "meaning": "speech; lecture" },
+      { "word": "講師", "answer": "こうし", "meaning": "instructor; lecturer" }
+    ]
+  },
+  {
+    "id": 291,
+    "kanji": "谷",
+    "answer": "タニ",
+    "meaning": "valley",
+    "onyomi": ["コク(koku)"],
+    "kunyomi": ["たに(tani)"],
+    "jlpt": "N2",
+    "category": "Nature and geography",
+    "examples": [
+      { "word": "谷間", "answer": "たにま", "meaning": "valley; ravine" },
+      { "word": "渓谷", "answer": "けいこく", "meaning": "ravine; gorge" },
+      { "word": "谷底", "answer": "たにぞこ", "meaning": "bottom of a valley" }
+    ]
+  },
+  {
+    "id": 292,
+    "kanji": "豊",
+    "answer": "ホウ",
+    "meaning": "abundant; rich; plentiful",
+    "onyomi": ["ホウ(hō)"],
+    "kunyomi": ["ゆた・か(yuta・ka)"],
+    "jlpt": "N2",
+    "category": "Quantity and quality",
+    "examples": [
+      { "word": "豊富", "answer": "ほうふ", "meaning": "abundant; plentiful" },
+      { "word": "豊作", "answer": "ほうさく", "meaning": "good harvest" },
+      { "word": "豊かな", "answer": "ゆたかな", "meaning": "rich; abundant" }
+    ]
+  },
+  {
+    "id": 293,
+    "kanji": "象",
+    "answer": "ゾウ",
+    "meaning": "elephant; phenomenon; image",
+    "onyomi": ["ゾウ(zō)", "ショウ(shō)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Nature and concepts",
+    "examples": [
+      { "word": "象徴", "answer": "しょうちょう", "meaning": "symbol; emblem" },
+      { "word": "対象", "answer": "たいしょう", "meaning": "target; subject" },
+      { "word": "現象", "answer": "げんしょう", "meaning": "phenomenon" }
+    ]
+  },
+  {
+    "id": 294,
+    "kanji": "貝",
+    "answer": "カイ",
+    "meaning": "shellfish; shell",
+    "onyomi": [],
+    "kunyomi": ["かい(kai)"],
+    "jlpt": "N2",
+    "category": "Nature and animals",
+    "examples": [
+      { "word": "貝殻", "answer": "かいがら", "meaning": "seashell" },
+      { "word": "貝類", "answer": "かいるい", "meaning": "shellfish" },
+      { "word": "巻貝", "answer": "まきがい", "meaning": "snail shell; spiral shell" }
+    ]
+  },
+  {
+    "id": 295,
+    "kanji": "貨",
+    "answer": "カ",
+    "meaning": "goods; money; currency",
+    "onyomi": ["カ(ka)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Business and finance",
+    "examples": [
+      { "word": "貨物", "answer": "かもつ", "meaning": "cargo; freight" },
+      { "word": "貨幣", "answer": "かへい", "meaning": "currency; money" },
+      { "word": "通貨", "answer": "つうか", "meaning": "currency" }
+    ]
+  },
+  {
+    "id": 296,
+    "kanji": "販",
+    "answer": "ハン",
+    "meaning": "sell; marketing; sales",
+    "onyomi": ["ハン(han)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Business and commerce",
+    "examples": [
+      { "word": "販売", "answer": "はんばい", "meaning": "sales; selling" },
+      { "word": "市販", "answer": "しはん", "meaning": "commercially available" },
+      { "word": "通販", "answer": "つうはん", "meaning": "mail-order sales; online shopping" }
+    ]
+  },
+  {
+    "id": 297,
+    "kanji": "貯",
+    "answer": "チョ",
+    "meaning": "save; store; accumulate",
+    "onyomi": ["チョ(cho)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Money and storage",
+    "examples": [
+      { "word": "貯金", "answer": "ちょきん", "meaning": "savings" },
+      { "word": "貯蔵", "answer": "ちょぞう", "meaning": "storage" },
+      { "word": "貯水池", "answer": "ちょすいち", "meaning": "reservoir" }
+    ]
+  },
+  {
+    "id": 298,
+    "kanji": "貿",
+    "answer": "ボウ",
+    "meaning": "trade; exchange",
+    "onyomi": ["ボウ(bō)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Business and international trade",
+    "examples": [
+      { "word": "貿易", "answer": "ぼうえき", "meaning": "trade; foreign trade" },
+      { "word": "貿易会社", "answer": "ぼうえきがいしゃ", "meaning": "trading company" },
+      { "word": "貿易港", "answer": "ぼうえきこう", "meaning": "trading port" }
+    ]
+  },
+  {
+    "id": 299,
+    "kanji": "賞",
+    "answer": "ショウ",
+    "meaning": "prize; award; reward",
+    "onyomi": ["ショウ(shō)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Recognition and achievement",
+    "examples": [
+      { "word": "賞金", "answer": "しょうきん", "meaning": "prize money" },
+      { "word": "賞品", "answer": "しょうひん", "meaning": "prize; award" },
+      { "word": "受賞", "answer": "じゅしょう", "meaning": "receiving an award" }
+    ]
+  },
+  {
+    "id": 300,
+    "kanji": "賢",
+    "answer": "ケン",
+    "meaning": "wise; intelligent; clever",
+    "onyomi": ["ケン(ken)"],
+    "kunyomi": ["かしこ・い(kashiko・i)"],
+    "jlpt": "N2",
+    "category": "Character and intelligence",
+    "examples": [
+      { "word": "賢い", "answer": "かしこい", "meaning": "wise; clever" },
+      { "word": "賢者", "answer": "けんじゃ", "meaning": "wise person; sage" },
+      { "word": "賢明", "answer": "けんめい", "meaning": "wise; sensible" }
+    ]
+  },
+  {
+    "id": 301,
+    "kanji": "贈",
+    "answer": "ゾウ",
+    "meaning": "give; present; gift",
+    "onyomi": ["ゾウ(zō)", "ソウ(sō)"],
+    "kunyomi": ["おく・る(oku・ru)"],
+    "jlpt": "N2",
+    "category": "Gifts and relationships",
+    "examples": [
+      { "word": "贈る", "answer": "おくる", "meaning": "to give; to present" },
+      { "word": "贈呈", "answer": "ぞうてい", "meaning": "presentation; giving a gift" },
+      { "word": "贈答", "answer": "ぞうとう", "meaning": "exchange of gifts" }
+    ]
+  },
+  {
+    "id": 302,
+    "kanji": "超",
+    "answer": "チョウ",
+    "meaning": "surpass; exceed; super",
+    "onyomi": ["チョウ(chō)"],
+    "kunyomi": ["こ・える(ko・eru)", "こ・す(ko・su)"],
+    "jlpt": "N2",
+    "category": "Degree and comparison",
+    "examples": [
+      { "word": "超える", "answer": "こえる", "meaning": "to exceed; to surpass" },
+      { "word": "超過", "answer": "ちょうか", "meaning": "excess; exceeding" },
+      { "word": "超高速", "answer": "ちょうこうそく", "meaning": "ultra-high speed" }
+    ]
+  },
+  {
+    "id": 303,
+    "kanji": "跡",
+    "answer": "セキ",
+    "meaning": "trace; mark; remains; ruins",
+    "onyomi": ["セキ(seki)"],
+    "kunyomi": ["あと(ato)"],
+    "jlpt": "N2",
+    "category": "History and traces",
+    "examples": [
+      { "word": "足跡", "answer": "あしあと", "meaning": "footprint; footsteps" },
+      { "word": "痕跡", "answer": "こんせき", "meaning": "trace; mark" },
+      { "word": "遺跡", "answer": "いせき", "meaning": "historical ruins" }
+    ]
+  },
+  {
+    "id": 304,
+    "kanji": "踊",
+    "answer": "ヨウ",
+    "meaning": "dance",
+    "onyomi": ["ヨウ(yō)"],
+    "kunyomi": ["おど・る(odo・ru)", "おど・り(odo・ri)"],
+    "jlpt": "N2",
+    "category": "Arts and movement",
+    "examples": [
+      { "word": "踊る", "answer": "おどる", "meaning": "to dance" },
+      { "word": "踊り", "answer": "おどり", "meaning": "dance" },
+      { "word": "踊り場", "answer": "おどりば", "meaning": "landing of a staircase" }
+    ]
+  },
+  {
+    "id": 305,
+    "kanji": "軍",
+    "answer": "グン",
+    "meaning": "army; military",
+    "onyomi": ["グン(gun)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Military and organization",
+    "examples": [
+      { "word": "軍隊", "answer": "ぐんたい", "meaning": "army; troops" },
+      { "word": "軍事", "answer": "ぐんじ", "meaning": "military affairs" },
+      { "word": "軍服", "answer": "ぐんぷく", "meaning": "military uniform" }
+    ]
+  },
+  {
+    "id": 306,
+    "kanji": "軒",
+    "answer": "ケン",
+    "meaning": "eaves; counter for houses",
+    "onyomi": ["ケン(ken)"],
+    "kunyomi": ["のき(noki)"],
+    "jlpt": "N2",
+    "category": "Buildings and counting",
+    "examples": [
+      { "word": "軒先", "answer": "のきさき", "meaning": "eaves; edge of a roof" },
+      { "word": "一軒家", "answer": "いっけんや", "meaning": "detached house" },
+      { "word": "軒数", "answer": "けんすう", "meaning": "number of houses" }
+    ]
+  },
+  {
+    "id": 307,
+    "kanji": "軟",
+    "answer": "ナン",
+    "meaning": "soft; flexible",
+    "onyomi": ["ナン(nan)"],
+    "kunyomi": ["やわ・らか(ya wa・raka)", "やわ・らかい(yawa・rakai)"],
+    "jlpt": "N2",
+    "category": "Texture and condition",
+    "examples": [
+      { "word": "軟らかい", "answer": "やわらかい", "meaning": "soft" },
+      { "word": "軟弱", "answer": "なんじゃく", "meaning": "weak; fragile" },
+      { "word": "軟式", "answer": "なんしき", "meaning": "soft-ball style; flexible format" }
+    ]
+  },
+  {
+    "id": 308,
+    "kanji": "軽",
+    "answer": "ケイ",
+    "meaning": "light; easy; careless",
+    "onyomi": ["ケイ(kei)"],
+    "kunyomi": ["かる・い(karu・i)", "かろ・やか(karo・yaka)"],
+    "jlpt": "N2",
+    "category": "Weight and degree",
+    "examples": [
+      { "word": "軽い", "answer": "かるい", "meaning": "light; not heavy" },
+      { "word": "軽量", "answer": "けいりょう", "meaning": "lightweight" },
+      { "word": "軽快", "answer": "けいかい", "meaning": "light; brisk; cheerful" }
+    ]
+  },
+  {
+    "id": 309,
+    "kanji": "輪",
+    "answer": "リン",
+    "meaning": "wheel; ring; circle",
+    "onyomi": ["リン(rin)"],
+    "kunyomi": ["わ(wa)"],
+    "jlpt": "N2",
+    "category": "Shape and objects",
+    "examples": [
+      { "word": "輪郭", "answer": "りんかく", "meaning": "outline; contour" },
+      { "word": "車輪", "answer": "しゃりん", "meaning": "wheel" },
+      { "word": "指輪", "answer": "ゆびわ", "meaning": "ring" }
+    ]
+  },
+  {
+    "id": 310,
+    "kanji": "輸",
+    "answer": "ユ",
+    "meaning": "transport; export; import",
+    "onyomi": ["ユ(yu)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Transportation and trade",
+    "examples": [
+      { "word": "輸出", "answer": "ゆしゅつ", "meaning": "export" },
+      { "word": "輸入", "answer": "ゆにゅう", "meaning": "import" },
+      { "word": "輸送", "answer": "ゆそう", "meaning": "transportation" }
+    ]
+  },
+  {
+    "id": 311,
+    "kanji": "辛",
+    "answer": "シン",
+    "meaning": "spicy; bitter; difficult",
+    "onyomi": ["シン(shin)"],
+    "kunyomi": ["から・い(kara・i)", "つら・い(tsura・i)"],
+    "jlpt": "N2",
+    "category": "Taste and feelings",
+    "examples": [
+      { "word": "辛い", "answer": "からい", "meaning": "spicy" },
+      { "word": "辛抱", "answer": "しんぼう", "meaning": "patience; endurance" },
+      { "word": "辛口", "answer": "からくち", "meaning": "dry; sharp-tasting" }
+    ]
+  },
+  {
+    "id": 312,
+    "kanji": "農",
+    "answer": "ノウ",
+    "meaning": "agriculture; farming",
+    "onyomi": ["ノウ(nō)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Agriculture",
+    "examples": [
+      { "word": "農業", "answer": "のうぎょう", "meaning": "agriculture" },
+      { "word": "農家", "answer": "のうか", "meaning": "farmer; farming household" },
+      { "word": "農村", "answer": "のうそん", "meaning": "farming village" }
+    ]
+  },
+  {
+    "id": 313,
+    "kanji": "辺",
+    "answer": "ヘン",
+    "meaning": "area; vicinity; side",
+    "onyomi": ["ヘン(hen)"],
+    "kunyomi": ["あた・り(ata・ri)", "べ(be)"],
+    "jlpt": "N2",
+    "category": "Location and direction",
+    "examples": [
+      { "word": "周辺", "answer": "しゅうへん", "meaning": "surroundings; vicinity" },
+      { "word": "辺り", "answer": "あたり", "meaning": "around; nearby" },
+      { "word": "海辺", "answer": "うみべ", "meaning": "seaside" }
+    ]
+  },
+  {
+    "id": 314,
+    "kanji": "述",
+    "answer": "ジュツ",
+    "meaning": "state; describe; mention",
+    "onyomi": ["ジュツ(jutsu)"],
+    "kunyomi": ["の・べる(no・beru)"],
+    "jlpt": "N2",
+    "category": "Communication",
+    "examples": [
+      { "word": "述べる", "answer": "のべる", "meaning": "to state; to describe" },
+      { "word": "記述", "answer": "きじゅつ", "meaning": "description; statement" },
+      { "word": "前述", "answer": "ぜんじゅつ", "meaning": "mentioned above" }
+    ]
+  },
+  {
+    "id": 315,
+    "kanji": "逆",
+    "answer": "ギャク",
+    "meaning": "opposite; reverse; against",
+    "onyomi": ["ギャク(gyaku)"],
+    "kunyomi": ["さか(saka)", "さか・らう(saka・rau)"],
+    "jlpt": "N2",
+    "category": "Direction and opposition",
+    "examples": [
+      { "word": "逆方向", "answer": "ぎゃくほうこう", "meaning": "opposite direction" },
+      { "word": "逆らう", "answer": "さからう", "meaning": "to go against; to resist" },
+      { "word": "逆転", "answer": "ぎゃくてん", "meaning": "reversal; turnaround" }
+    ]
+  },
+  {
+    "id": 316,
+    "kanji": "造",
+    "answer": "ゾウ",
+    "meaning": "make; build; create",
+    "onyomi": ["ゾウ(zō)"],
+    "kunyomi": ["つく・る(tsuku・ru)"],
+    "jlpt": "N2",
+    "category": "Manufacturing and construction",
+    "examples": [
+      { "word": "製造", "answer": "せいぞう", "meaning": "manufacturing" },
+      { "word": "構造", "answer": "こうぞう", "meaning": "structure" },
+      { "word": "造る", "answer": "つくる", "meaning": "to make; to build" }
+    ]
+  },
+  {
+    "id": 317,
+    "kanji": "郊",
+    "answer": "コウ",
+    "meaning": "suburbs; outskirts",
+    "onyomi": ["コウ(kō)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Location and geography",
+    "examples": [
+      { "word": "郊外", "answer": "こうがい", "meaning": "suburbs; outskirts" },
+      { "word": "近郊", "answer": "きんこう", "meaning": "suburbs; surrounding area" },
+      { "word": "郊外型", "answer": "こうがいがた", "meaning": "suburban type" }
+    ]
+  },
+  {
+    "id": 318,
+    "kanji": "郵",
+    "answer": "ユウ",
+    "meaning": "mail; postal service",
+    "onyomi": ["ユウ(yū)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Communication and mail",
+    "examples": [
+      { "word": "郵便", "answer": "ゆうびん", "meaning": "mail; postal service" },
+      { "word": "郵送", "answer": "ゆうそう", "meaning": "sending by mail" },
+      { "word": "郵便局", "answer": "ゆうびんきょく", "meaning": "post office" }
+    ]
+  },
+  {
+    "id": 319,
+    "kanji": "量",
+    "answer": "リョウ",
+    "meaning": "quantity; amount; measure",
+    "onyomi": ["リョウ(ryō)"],
+    "kunyomi": ["はか・る(haka・ru)"],
+    "jlpt": "N2",
+    "category": "Measurement and quantity",
+    "examples": [
+      { "word": "数量", "answer": "すうりょう", "meaning": "quantity; amount" },
+      { "word": "量る", "answer": "はかる", "meaning": "to measure; to weigh" },
+      { "word": "大量", "answer": "たいりょう", "meaning": "large quantity" }
+    ]
+  },
+  {
+    "id": 320,
+    "kanji": "針",
+    "answer": "シン",
+    "meaning": "needle; hand of a clock; direction",
+    "onyomi": ["シン(shin)"],
+    "kunyomi": ["はり(hari)"],
+    "jlpt": "N2",
+    "category": "Tools and measurement",
+    "examples": [
+      { "word": "針金", "answer": "はりがね", "meaning": "wire" },
+      { "word": "針仕事", "answer": "はりしごと", "meaning": "needlework" },
+      { "word": "方針", "answer": "ほうしん", "meaning": "policy; course of action" }
+    ]
+  },
+  {
+    "id": 321,
+    "kanji": "鈍",
+    "answer": "ドン",
+    "meaning": "dull; slow; blunt",
+    "onyomi": ["ドン(don)"],
+    "kunyomi": ["にぶ・い(nibu・i)", "にぶ・る(nibu・ru)"],
+    "jlpt": "N2",
+    "category": "Condition and ability",
+    "examples": [
+      { "word": "鈍い", "answer": "にぶい", "meaning": "dull; slow" },
+      { "word": "鈍感", "answer": "どんかん", "meaning": "insensitive; dull" },
+      { "word": "鈍器", "answer": "どんき", "meaning": "blunt weapon" }
+    ]
+  },
+  {
+    "id": 322,
+    "kanji": "鉄",
+    "answer": "テツ",
+    "meaning": "iron; steel",
+    "onyomi": ["テツ(tetsu)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Materials and industry",
+    "examples": [
+      { "word": "鉄道", "answer": "てつどう", "meaning": "railway" },
+      { "word": "鉄橋", "answer": "てっきょう", "meaning": "iron bridge" },
+      { "word": "鉄分", "answer": "てつぶん", "meaning": "iron content" }
+    ]
+  },
+  {
+    "id": 323,
+    "kanji": "鉱",
+    "answer": "コウ",
+    "meaning": "ore; mineral; mine",
+    "onyomi": ["コウ(kō)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Mining and natural resources",
+    "examples": [
+      { "word": "鉱山", "answer": "こうざん", "meaning": "mine" },
+      { "word": "鉱物", "answer": "こうぶつ", "meaning": "mineral" },
+      { "word": "鉱石", "answer": "こうせき", "meaning": "ore" }
+    ]
+  },
+  {
+    "id": 324,
+    "kanji": "銅",
+    "answer": "ドウ",
+    "meaning": "copper",
+    "onyomi": ["ドウ(dō)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Materials and metals",
+    "examples": [
+      { "word": "銅像", "answer": "どうぞう", "meaning": "bronze statue" },
+      { "word": "銅線", "answer": "どうせん", "meaning": "copper wire" },
+      { "word": "銅貨", "answer": "どうか", "meaning": "copper coin" }
+    ]
+  },
+  {
+    "id": 325,
+    "kanji": "鋭",
+    "answer": "エイ",
+    "meaning": "sharp; keen; perceptive",
+    "onyomi": ["エイ(ei)"],
+    "kunyomi": ["するど・い(surudo・i)"],
+    "jlpt": "N2",
+    "category": "Ability and characteristics",
+    "examples": [
+      { "word": "鋭い", "answer": "するどい", "meaning": "sharp; keen" },
+      { "word": "鋭角", "answer": "えいかく", "meaning": "acute angle" },
+      { "word": "鋭敏", "answer": "えいびん", "meaning": "sensitive; keen" }
+    ]
+  },
+  {
+    "id": 326,
+    "kanji": "録",
+    "answer": "ロク",
+    "meaning": "record; register",
+    "onyomi": ["ロク(roku)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Records and information",
+    "examples": [
+      { "word": "記録", "answer": "きろく", "meaning": "record" },
+      { "word": "録音", "answer": "ろくおん", "meaning": "audio recording" },
+      { "word": "登録", "answer": "とうろく", "meaning": "registration" }
+    ]
+  },
+  {
+    "id": 327,
+    "kanji": "門",
+    "answer": "モン",
+    "meaning": "gate; entrance; field of study",
+    "onyomi": ["モン(mon)"],
+    "kunyomi": ["かど(kado)"],
+    "jlpt": "N2",
+    "category": "Buildings and organization",
+    "examples": [
+      { "word": "門番", "answer": "もんばん", "meaning": "gatekeeper" },
+      { "word": "専門", "answer": "せんもん", "meaning": "specialty; field of expertise" },
+      { "word": "正門", "answer": "せいもん", "meaning": "main gate" }
+    ]
+  },
+  {
+    "id": 328,
+    "kanji": "防",
+    "answer": "ボウ",
+    "meaning": "prevent; defend; protect",
+    "onyomi": ["ボウ(bō)"],
+    "kunyomi": ["ふせ・ぐ(fuse・gu)"],
+    "jlpt": "N2",
+    "category": "Safety and protection",
+    "examples": [
+      { "word": "防止", "answer": "ぼうし", "meaning": "prevention" },
+      { "word": "予防", "answer": "よぼう", "meaning": "prevention; precaution" },
+      { "word": "防ぐ", "answer": "ふせぐ", "meaning": "to prevent; to defend against" }
+    ]
+  },
+  {
+    "id": 329,
+    "kanji": "陸",
+    "answer": "リク",
+    "meaning": "land; shore; continent",
+    "onyomi": ["リク(riku)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Geography",
+    "examples": [
+      { "word": "陸上", "answer": "りくじょう", "meaning": "land; track and field" },
+      { "word": "大陸", "answer": "たいりく", "meaning": "continent" },
+      { "word": "陸地", "answer": "りくち", "meaning": "land" }
+    ]
+  },
+  {
+    "id": 330,
+    "kanji": "隅",
+    "answer": "グウ",
+    "meaning": "corner; nook",
+    "onyomi": ["グウ(gū)"],
+    "kunyomi": ["すみ(sumi)"],
+    "jlpt": "N2",
+    "category": "Location and position",
+    "examples": [
+      { "word": "隅", "answer": "すみ", "meaning": "corner" },
+      { "word": "片隅", "answer": "かたすみ", "meaning": "corner; one side" },
+      { "word": "四隅", "answer": "よすみ", "meaning": "four corners" }
+    ]
+  },
+  {
+    "id": 331,
+    "kanji": "階",
+    "answer": "カイ",
+    "meaning": "floor; story; level",
+    "onyomi": ["カイ(kai)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Buildings and levels",
+    "examples": [
+      { "word": "階段", "answer": "かいだん", "meaning": "stairs; staircase" },
+      { "word": "二階", "answer": "にかい", "meaning": "second floor" },
+      { "word": "階級", "answer": "かいきゅう", "meaning": "rank; class" }
+    ]
+  },
+  {
+    "id": 332,
+    "kanji": "隻",
+    "answer": "セキ",
+    "meaning": "counter for ships and certain objects",
+    "onyomi": ["セキ(seki)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Counters and quantities",
+    "examples": [
+      { "word": "一隻", "answer": "いっせき", "meaning": "one ship" },
+      { "word": "隻眼", "answer": "せきがん", "meaning": "one-eyed" },
+      { "word": "船一隻", "answer": "ふねいっせき", "meaning": "one vessel" }
+    ]
+  },
+  {
+    "id": 333,
+    "kanji": "雇",
+    "answer": "コ",
+    "meaning": "employ; hire",
+    "onyomi": ["コ(ko)"],
+    "kunyomi": ["やと・う(yato・u)"],
+    "jlpt": "N2",
+    "category": "Work and employment",
+    "examples": [
+      { "word": "雇う", "answer": "やとう", "meaning": "to employ; to hire" },
+      { "word": "雇用", "answer": "こよう", "meaning": "employment" },
+      { "word": "解雇", "answer": "かいこ", "meaning": "dismissal; firing" }
+    ]
+  },
+  {
+    "id": 334,
+    "kanji": "雲",
+    "answer": "ウン",
+    "meaning": "cloud",
+    "onyomi": ["ウン(un)"],
+    "kunyomi": ["くも(kumo)"],
+    "jlpt": "N2",
+    "category": "Weather and nature",
+    "examples": [
+      { "word": "雲", "answer": "くも", "meaning": "cloud" },
+      { "word": "雲海", "answer": "うんかい", "meaning": "sea of clouds" },
+      { "word": "雨雲", "answer": "あまぐも", "meaning": "rain cloud" }
+    ]
+  },
+  {
+    "id": 335,
+    "kanji": "零",
+    "answer": "レイ",
+    "meaning": "zero; nothing; small amount",
+    "onyomi": ["レイ(rei)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Numbers and quantities",
+    "examples": [
+      { "word": "零度", "answer": "れいど", "meaning": "zero degrees" },
+      { "word": "零下", "answer": "れいか", "meaning": "below zero" },
+      { "word": "零細", "answer": "れいさい", "meaning": "very small; petty" }
+    ]
+  },
+  {
+    "id": 336,
+    "kanji": "震",
+    "answer": "シン",
+    "meaning": "shake; quake; tremble",
+    "onyomi": ["シン(shin)"],
+    "kunyomi": ["ふる・う(furu・u)", "ふる・える(furu・eru)"],
+    "jlpt": "N2",
+    "category": "Natural disasters and movement",
+    "examples": [
+      { "word": "地震", "answer": "じしん", "meaning": "earthquake" },
+      { "word": "震える", "answer": "ふるえる", "meaning": "to tremble; to shake" },
+      { "word": "震度", "answer": "しんど", "meaning": "seismic intensity" }
+    ]
+  },
+  {
+    "id": 337,
+    "kanji": "革",
+    "answer": "カク",
+    "meaning": "leather; reform; change",
+    "onyomi": ["カク(kaku)"],
+    "kunyomi": ["かわ(kawa)"],
+    "jlpt": "N2",
+    "category": "Materials and change",
+    "examples": [
+      { "word": "革靴", "answer": "かわぐつ", "meaning": "leather shoes" },
+      { "word": "革新的", "answer": "かくしんてき", "meaning": "innovative; revolutionary" },
+      { "word": "改革", "answer": "かいかく", "meaning": "reform" }
+    ]
+  },
+  {
+    "id": 338,
+    "kanji": "順",
+    "answer": "ジュン",
+    "meaning": "order; sequence; obey",
+    "onyomi": ["ジュン(jun)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Order and arrangement",
+    "examples": [
+      { "word": "順番", "answer": "じゅんばん", "meaning": "turn; order" },
+      { "word": "順序", "answer": "じゅんじょ", "meaning": "sequence; order" },
+      { "word": "手順", "answer": "てじゅん", "meaning": "procedure; steps" }
+    ]
+  },
+  {
+    "id": 339,
+    "kanji": "預",
+    "answer": "ヨ",
+    "meaning": "deposit; entrust; leave in someone's care",
+    "onyomi": ["ヨ(yo)"],
+    "kunyomi": ["あず・ける(azu・keru)", "あず・かる(azu・karu)"],
+    "jlpt": "N2",
+    "category": "Money and responsibility",
+    "examples": [
+      { "word": "預ける", "answer": "あずける", "meaning": "to deposit; to entrust" },
+      { "word": "預かる", "answer": "あずかる", "meaning": "to look after; to keep" },
+      { "word": "預金", "answer": "よきん", "meaning": "bank deposit; savings" }
+    ]
+  },
+  {
+    "id": 340,
+    "kanji": "領",
+    "answer": "リョウ",
+    "meaning": "territory; receive; control",
+    "onyomi": ["リョウ(ryō)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Authority and administration",
+    "examples": [
+      { "word": "領収書", "answer": "りょうしゅうしょ", "meaning": "receipt" },
+      { "word": "大統領", "answer": "だいとうりょう", "meaning": "president" },
+      { "word": "領土", "answer": "りょうど", "meaning": "territory" }
+    ]
+  },
+  {
+    "id": 341,
+    "kanji": "額",
+    "answer": "ガク",
+    "meaning": "amount; sum; forehead; frame",
+    "onyomi": ["ガク(gaku)"],
+    "kunyomi": ["ひたい(hitai)"],
+    "jlpt": "N2",
+    "category": "Money and body",
+    "examples": [
+      { "word": "金額", "answer": "きんがく", "meaning": "amount of money" },
+      { "word": "額", "answer": "ひたい", "meaning": "forehead" },
+      { "word": "総額", "answer": "そうがく", "meaning": "total amount" }
+    ]
+  },
+  {
+    "id": 342,
+    "kanji": "香",
+    "answer": "コウ",
+    "meaning": "fragrance; smell; incense",
+    "onyomi": ["コウ(kō)", "キョウ(kyō)"],
+    "kunyomi": ["か(ka)", "かお・り(kao・ri)", "かお・る(kao・ru)"],
+    "jlpt": "N2",
+    "category": "Smell and senses",
+    "examples": [
+      { "word": "香り", "answer": "かおり", "meaning": "fragrance; scent" },
+      { "word": "香水", "answer": "こうすい", "meaning": "perfume" },
+      { "word": "香辛料", "answer": "こうしんりょう", "meaning": "spices" }
+    ]
+  },
+  {
+    "id": 343,
+    "kanji": "駐",
+    "answer": "チュウ",
+    "meaning": "station; stop; be stationed",
+    "onyomi": ["チュウ(chū)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Transportation and location",
+    "examples": [
+      { "word": "駐車", "answer": "ちゅうしゃ", "meaning": "parking" },
+      { "word": "駐車場", "answer": "ちゅうしゃじょう", "meaning": "parking lot" },
+      { "word": "駐在", "answer": "ちゅうざい", "meaning": "being stationed; residing" }
+    ]
+  },
+  {
+    "id": 344,
+    "kanji": "骨",
+    "answer": "コツ",
+    "meaning": "bone; frame; knack",
+    "onyomi": ["コツ(kotsu)"],
+    "kunyomi": ["ほね(hone)"],
+    "jlpt": "N2",
+    "category": "Body and structure",
+    "examples": [
+      { "word": "骨折", "answer": "こっせつ", "meaning": "bone fracture" },
+      { "word": "骨組み", "answer": "ほねぐみ", "meaning": "framework; skeleton" },
+      { "word": "骨格", "answer": "こっかく", "meaning": "skeleton; framework" }
+    ]
+  },
+  {
+    "id": 345,
+    "kanji": "麦",
+    "answer": "バク",
+    "meaning": "wheat; barley",
+    "onyomi": ["バク(baku)"],
+    "kunyomi": ["むぎ(mugi)"],
+    "jlpt": "N2",
+    "category": "Food and agriculture",
+    "examples": [
+      { "word": "麦茶", "answer": "むぎちゃ", "meaning": "barley tea" },
+      { "word": "小麦", "answer": "こむぎ", "meaning": "wheat" },
+      { "word": "麦畑", "answer": "むぎばたけ", "meaning": "wheat field" }
+    ]
+  },
+  {
+    "id": 346,
+    "kanji": "黄",
+    "answer": "コウ",
+    "meaning": "yellow",
+    "onyomi": ["コウ(kō)", "オウ(ō)"],
+    "kunyomi": ["き(ki)", "こ(ko)"],
+    "jlpt": "N2",
+    "category": "Colors",
+    "examples": [
+      { "word": "黄色", "answer": "きいろ", "meaning": "yellow" },
+      { "word": "黄金", "answer": "おうごん", "meaning": "gold; golden" },
+      { "word": "黄緑", "answer": "きみどり", "meaning": "yellow-green" }
+    ]
+  },
+  {
+    "id": 347,
+    "kanji": "鼻",
+    "answer": "ビ",
+    "meaning": "nose",
+    "onyomi": ["ビ(bi)"],
+    "kunyomi": ["はな(hana)"],
+    "jlpt": "N2",
+    "category": "Body parts",
+    "examples": [
+      { "word": "鼻水", "answer": "はなみず", "meaning": "runny nose" },
+      { "word": "鼻血", "answer": "はなぢ", "meaning": "nosebleed" },
+      { "word": "鼻声", "answer": "はなごえ", "meaning": "nasal voice" }
+    ]
+  },
+  {
+    "id": 348,
+    "kanji": "齢",
+    "answer": "レイ",
+    "meaning": "age",
+    "onyomi": ["レイ(rei)"],
+    "kunyomi": [],
+    "jlpt": "N2",
+    "category": "Age and time",
+    "examples": [
+      { "word": "年齢", "answer": "ねんれい", "meaning": "age" },
+      { "word": "高齢", "answer": "こうれい", "meaning": "advanced age; elderly" },
+      { "word": "齢", "answer": "よわい", "meaning": "age; years of life" }
     ]
   }
 ]

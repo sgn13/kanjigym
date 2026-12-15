@@ -1,0 +1,379 @@
+{
+  "1": {
+    "set": 1,
+    "questions": [
+      {
+        "id": 1,
+        "kanji": "新聞",
+        "highlight": "しんぶん",
+        "meaning": "Newspaper",
+        "sentence": "毎朝、しんぶんを読みます。",
+        "options": [
+          { "value": "A", "label": "新聞" },
+          { "value": "B", "label": "新文" },
+          { "value": "C", "label": "親聞" },
+          { "value": "D", "label": "新問" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 2,
+        "kanji": "料理",
+        "highlight": "りょうり",
+        "meaning": "Cooking / Cuisine",
+        "sentence": "母は毎日、おいしいりょうりを作ります。",
+        "options": [
+          { "value": "A", "label": "料利" },
+          { "value": "B", "label": "料理" },
+          { "value": "C", "label": "科理" },
+          { "value": "D", "label": "料里" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 3,
+        "kanji": "時計",
+        "highlight": "とけい",
+        "meaning": "Clock / Watch",
+        "sentence": "このとけいはとても古いです。",
+        "options": [
+          { "value": "A", "label": "時形" },
+          { "value": "B", "label": "寺計" },
+          { "value": "C", "label": "時計" },
+          { "value": "D", "label": "時系" }
+        ],
+        "answer": "C"
+      },
+      {
+        "id": 4,
+        "kanji": "病院",
+        "highlight": "びょういん",
+        "meaning": "Hospital",
+        "sentence": "父は今日、びょういんへ行きます。",
+        "options": [
+          { "value": "A", "label": "病員" },
+          { "value": "B", "label": "秒院" },
+          { "value": "C", "label": "病園" },
+          { "value": "D", "label": "病院" }
+        ],
+        "answer": "D"
+      },
+      {
+        "id": 5,
+        "kanji": "野菜",
+        "highlight": "やさい",
+        "meaning": "Vegetables",
+        "sentence": "スーパーでやさいを買いました。",
+        "options": [
+          { "value": "A", "label": "野菜" },
+          { "value": "B", "label": "野采" },
+          { "value": "C", "label": "里菜" },
+          { "value": "D", "label": "野葉" }
+        ],
+        "answer": "A"
+      }
+    ]
+  },
+
+  "2": {
+    "set": 2,
+    "questions": [
+      {
+        "id": 6,
+        "kanji": "天気",
+        "highlight": "てんき",
+        "meaning": "Weather",
+        "sentence": "今日はとてもいいてんきです。",
+        "options": [
+          { "value": "A", "label": "天記" },
+          { "value": "B", "label": "天気" },
+          { "value": "C", "label": "夫気" },
+          { "value": "D", "label": "天汽" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 7,
+        "kanji": "自転車",
+        "highlight": "じてんしゃ",
+        "meaning": "Bicycle",
+        "sentence": "毎朝、じてんしゃで学校へ行きます。",
+        "options": [
+          { "value": "A", "label": "自転車" },
+          { "value": "B", "label": "自転者" },
+          { "value": "C", "label": "白転車" },
+          { "value": "D", "label": "自伝車" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 8,
+        "kanji": "台所",
+        "highlight": "だいどころ",
+        "meaning": "Kitchen",
+        "sentence": "母はだいどころで料理をしています。",
+        "options": [
+          { "value": "A", "label": "大所" },
+          { "value": "B", "label": "台処" },
+          { "value": "C", "label": "台所" },
+          { "value": "D", "label": "台戸" }
+        ],
+        "answer": "C"
+      },
+      {
+        "id": 9,
+        "kanji": "手紙",
+        "highlight": "てがみ",
+        "meaning": "Letter",
+        "sentence": "友達にてがみを書きました。",
+        "options": [
+          { "value": "A", "label": "手神" },
+          { "value": "B", "label": "手紙" },
+          { "value": "C", "label": "出紙" },
+          { "value": "D", "label": "手紙い" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 10,
+        "kanji": "外国",
+        "highlight": "がいこく",
+        "meaning": "Foreign country",
+        "sentence": "私はがいこくの文化に興味があります。",
+        "options": [
+          { "value": "A", "label": "外黒" },
+          { "value": "B", "label": "外国" },
+          { "value": "C", "label": "外園" },
+          { "value": "D", "label": "外国く" }
+        ],
+        "answer": "B"
+      }
+    ]
+  },
+  "3": {
+    "set": 3,
+    "questions": [
+      {
+        "id": 11,
+        "kanji": "入口",
+        "highlight": "いりぐち",
+        "meaning": "Entrance",
+        "sentence": "あの建物のいりぐちは大きいです。",
+        "options": [
+          { "value": "A", "label": "人口" },
+          { "value": "B", "label": "入口" },
+          { "value": "C", "label": "入目" },
+          { "value": "D", "label": "人口り" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 12,
+        "kanji": "出口",
+        "highlight": "でぐち",
+        "meaning": "Exit",
+        "sentence": "駅のでぐちはあちらです。",
+        "options": [
+          { "value": "A", "label": "出目" },
+          { "value": "B", "label": "出口" },
+          { "value": "C", "label": "山口" },
+          { "value": "D", "label": "出国" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 13,
+        "kanji": "名前",
+        "highlight": "なまえ",
+        "meaning": "Name",
+        "sentence": "ここにあなたのなまえを書いてください。",
+        "options": [
+          { "value": "A", "label": "名前" },
+          { "value": "B", "label": "名先" },
+          { "value": "C", "label": "名前" },
+          { "value": "D", "label": "各前" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 14,
+        "kanji": "会社",
+        "highlight": "かいしゃ",
+        "meaning": "Company",
+        "sentence": "兄は東京のかいしゃで働いています。",
+        "options": [
+          { "value": "A", "label": "会者" },
+          { "value": "B", "label": "合社" },
+          { "value": "C", "label": "会社" },
+          { "value": "D", "label": "会杜" }
+        ],
+        "answer": "C"
+      },
+      {
+        "id": 15,
+        "kanji": "勉強",
+        "highlight": "べんきょう",
+        "meaning": "Study",
+        "sentence": "毎晩、日本語をべんきょうします。",
+        "options": [
+          { "value": "A", "label": "勉強" },
+          { "value": "B", "label": "免強" },
+          { "value": "C", "label": "勉教" },
+          { "value": "D", "label": "免教" }
+        ],
+        "answer": "A"
+      }
+    ]
+  },
+  "4": {
+    "set": 4,
+    "questions": [
+      {
+        "id": 16,
+        "kanji": "食堂",
+        "highlight": "しょくどう",
+        "meaning": "Dining hall",
+        "sentence": "昼ご飯は学校のしょくどうで食べます。",
+        "options": [
+          { "value": "A", "label": "食道" },
+          { "value": "B", "label": "飲堂" },
+          { "value": "C", "label": "食堂" },
+          { "value": "D", "label": "食同" }
+        ],
+        "answer": "C"
+      },
+      {
+        "id": 17,
+        "kanji": "花火",
+        "highlight": "はなび",
+        "meaning": "Fireworks",
+        "sentence": "夏の夜に、はなびを見ました。",
+        "options": [
+          { "value": "A", "label": "花火" },
+          { "value": "B", "label": "草火" },
+          { "value": "C", "label": "花水" },
+          { "value": "D", "label": "化火" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 18,
+        "kanji": "冬休み",
+        "highlight": "ふゆやすみ",
+        "meaning": "Winter vacation",
+        "sentence": "ふゆやすみに国へ帰ります。",
+        "options": [
+          { "value": "A", "label": "冬安み" },
+          { "value": "B", "label": "冬休み" },
+          { "value": "C", "label": "各休み" },
+          { "value": "D", "label": "冬体み" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 19,
+        "kanji": "外国人",
+        "highlight": "がいこくじん",
+        "meaning": "Foreigner",
+        "sentence": "この町にはがいこくじんがたくさんいます。",
+        "options": [
+          { "value": "A", "label": "外国入" },
+          { "value": "B", "label": "外園人" },
+          { "value": "C", "label": "外国人" },
+          { "value": "D", "label": "外国仁" }
+        ],
+        "answer": "C"
+      },
+      {
+        "id": 20,
+        "kanji": "教室",
+        "highlight": "きょうしつ",
+        "meaning": "Classroom",
+        "sentence": "学生たちはきょうしつにいます。",
+        "options": [
+          { "value": "A", "label": "教室" },
+          { "value": "B", "label": "教空" },
+          { "value": "C", "label": "交室" },
+          { "value": "D", "label": "教屋" }
+        ],
+        "answer": "A"
+      }
+    ]
+  },
+  "5": {
+    "set": 5,
+    "questions": [
+      {
+        "id": 21,
+        "kanji": "牛肉",
+        "highlight": "ぎゅうにく",
+        "meaning": "Beef",
+        "sentence": "昨日、ぎゅうにくを買いました。",
+        "options": [
+          { "value": "A", "label": "牛内" },
+          { "value": "B", "label": "午肉" },
+          { "value": "C", "label": "牛肉" },
+          { "value": "D", "label": "牛有" }
+        ],
+        "answer": "C"
+      },
+      {
+        "id": 22,
+        "kanji": "魚屋",
+        "highlight": "さかなや",
+        "meaning": "Fish shop",
+        "sentence": "駅の近くのさかなやで魚を買います。",
+        "options": [
+          { "value": "A", "label": "魚屋" },
+          { "value": "B", "label": "魚室" },
+          { "value": "C", "label": "角屋" },
+          { "value": "D", "label": "魚家" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 23,
+        "kanji": "切手",
+        "highlight": "きって",
+        "meaning": "Postage stamp",
+        "sentence": "郵便局で、きってを買いました。",
+        "options": [
+          { "value": "A", "label": "切手" },
+          { "value": "B", "label": "切毛" },
+          { "value": "C", "label": "七手" },
+          { "value": "D", "label": "刀手" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 24,
+        "kanji": "半分",
+        "highlight": "はんぶん",
+        "meaning": "Half",
+        "sentence": "りんごをはんぶんに切りました。",
+        "options": [
+          { "value": "A", "label": "半文" },
+          { "value": "B", "label": "牛分" },
+          { "value": "C", "label": "半分" },
+          { "value": "D", "label": "平分" }
+        ],
+        "answer": "C"
+      },
+      {
+        "id": 25,
+        "kanji": "毎晩",
+        "highlight": "まいばん",
+        "meaning": "Every night",
+        "sentence": "まいばん、本を読んでから寝ます。",
+        "options": [
+          { "value": "A", "label": "毎夜" },
+          { "value": "B", "label": "毎晩" },
+          { "value": "C", "label": "毎晚" },
+          { "value": "D", "label": "毎目" }
+        ],
+        "answer": "B"
+      }
+    ]
+  }
+
+}

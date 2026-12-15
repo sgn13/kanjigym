@@ -1,0 +1,352 @@
+{
+  "1": {
+    "set": 1,
+    "questions": [
+      {
+        "id": 1,
+        "highlight": "あらかじめ",
+        "meaning": "In advance / Beforehand",
+        "sentence": "会議の資料をあらかじめ準備しておいてください。",
+        "options": [
+          { "value": "A", "label": "余め" },
+          { "value": "B", "label": "預め" },
+          { "value": "C", "label": "予め" },
+          { "value": "D", "label": "与め" }
+        ],
+        "answer": "C"
+      },
+      {
+        "id": 2,
+        "highlight": "いちじるしい",
+        "meaning": "Remarkable / Significant",
+        "sentence": "この地域では人口の減少がいちじるしい。",
+        "options": [
+          { "value": "A", "label": "署しい" },
+          { "value": "B", "label": "著しい" },
+          { "value": "C", "label": "諸しい" },
+          { "value": "D", "label": "暑しい" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 3,
+        "highlight": "おだやか",
+        "meaning": "Calm / Peaceful",
+        "sentence": "今日は海もおだやかで、船がよく見える。",
+        "options": [
+          { "value": "A", "label": "温やか" },
+          { "value": "B", "label": "穂やか" },
+          { "value": "C", "label": "隠やか" },
+          { "value": "D", "label": "穏やか" }
+        ],
+        "answer": "D"
+      },
+      {
+        "id": 4,
+        "highlight": "さかん",
+        "meaning": "Active / Flourishing",
+        "sentence": "この町では昔から農業がさかんに行われている。",
+        "options": [
+          { "value": "A", "label": "盛ん" },
+          { "value": "B", "label": "成ん" },
+          { "value": "C", "label": "盛かん" },
+          { "value": "D", "label": "盛んん" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 5,
+        "highlight": "たしか",
+        "meaning": "Certain / Sure",
+        "sentence": "彼が来るのはたしか明日の午後だったと思う。",
+        "options": [
+          { "value": "A", "label": "獲か" },
+          { "value": "B", "label": "穫か" },
+          { "value": "C", "label": "確か" },
+          { "value": "D", "label": "隔か" }
+        ],
+        "answer": "C"
+      }
+    ]
+  },
+  "2": {
+    "set": 2,
+    "questions": [
+      {
+        "id": 6,
+        "highlight": "あつかう",
+        "meaning": "To handle / To deal with",
+        "sentence": "この店では海外から輸入した商品もあつかっている。",
+        "options": [
+          { "value": "A", "label": "投う" },
+          { "value": "B", "label": "抜う" },
+          { "value": "C", "label": "技う" },
+          { "value": "D", "label": "扱う" }
+        ],
+        "answer": "D"
+      },
+      {
+        "id": 7,
+        "highlight": "うながす",
+        "meaning": "To encourage / To urge",
+        "sentence": "医師は患者に早めの受診をうながした。",
+        "options": [
+          { "value": "A", "label": "足す" },
+          { "value": "B", "label": "促す" },
+          { "value": "C", "label": "束す" },
+          { "value": "D", "label": "速す" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 8,
+        "highlight": "おぎなう",
+        "meaning": "To compensate for / To make up for",
+        "sentence": "不足している栄養は食事でおぎなう必要がある。",
+        "options": [
+          { "value": "A", "label": "補う" },
+          { "value": "B", "label": "舗う" },
+          { "value": "C", "label": "捕う" },
+          { "value": "D", "label": "浦う" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 9,
+        "highlight": "かさなる",
+        "meaning": "To overlap / To coincide",
+        "sentence": "仕事の予定と旅行の日程がかさなってしまった。",
+        "options": [
+          { "value": "A", "label": "種なる" },
+          { "value": "B", "label": "動なる" },
+          { "value": "C", "label": "重なる" },
+          { "value": "D", "label": "童なる" }
+        ],
+        "answer": "C"
+      },
+      {
+        "id": 10,
+        "highlight": "くわしい",
+        "meaning": "Detailed / Knowledgeable",
+        "sentence": "この問題について、もっとくわしく説明してください。",
+        "options": [
+          { "value": "A", "label": "緒しい" },
+          { "value": "B", "label": "諸しい" },
+          { "value": "C", "label": "署しい" },
+          { "value": "D", "label": "詳しい" }
+        ],
+        "answer": "D"
+      }
+    ]
+  },
+  "3": {
+    "set": 3,
+    "questions": [
+      {
+        "id": 11,
+        "highlight": "こころみる",
+        "meaning": "To try / To attempt",
+        "sentence": "新しい方法をこころみたが、うまくいかなかった。",
+        "options": [
+          { "value": "A", "label": "誌みる" },
+          { "value": "B", "label": "試みる" },
+          { "value": "C", "label": "詞みる" },
+          { "value": "D", "label": "詩みる" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 12,
+        "highlight": "さまたげる",
+        "meaning": "To disturb / To interfere with",
+        "sentence": "大きな音が勉強のじゃまをさまたげている。",
+        "options": [
+          { "value": "A", "label": "妨げる" },
+          { "value": "B", "label": "坊げる" },
+          { "value": "C", "label": "訪げる" },
+          { "value": "D", "label": "防げる" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 13,
+        "highlight": "したがう",
+        "meaning": "To follow / To obey",
+        "sentence": "規則にしたがって、正しく行動してください。",
+        "options": [
+          { "value": "A", "label": "徐う" },
+          { "value": "B", "label": "徒う" },
+          { "value": "C", "label": "除う" },
+          { "value": "D", "label": "従う" }
+        ],
+        "answer": "D"
+      },
+      {
+        "id": 14,
+        "highlight": "そなえる",
+        "meaning": "To prepare for / To provide",
+        "sentence": "地震にそなえて、水や食料を用意しておこう。",
+        "options": [
+          { "value": "A", "label": "供える" },
+          { "value": "B", "label": "帯える" },
+          { "value": "C", "label": "備える" },
+          { "value": "D", "label": "構える" }
+        ],
+        "answer": "C"
+      },
+      {
+        "id": 15,
+        "highlight": "たもつ",
+        "meaning": "To maintain / To preserve",
+        "sentence": "健康をたもつためには、十分な睡眠が必要だ。",
+        "options": [
+          { "value": "A", "label": "保証つ" },
+          { "value": "B", "label": "保つ" },
+          { "value": "C", "label": "保持つ" },
+          { "value": "D", "label": "保もつ" }
+        ],
+        "answer": "B"
+      }
+    ]
+  },
+  "4": {
+    "set": 4,
+    "questions": [
+      {
+        "id": 16,
+        "highlight": "のぞむ",
+        "meaning": "To face / To look forward to",
+        "sentence": "彼は海にのぞむホテルに泊まった。",
+        "options": [
+          { "value": "A", "label": "臨む" },
+          { "value": "B", "label": "除む" },
+          { "value": "C", "label": "望ぞむ" },
+          { "value": "D", "label": "望む" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 17,
+        "highlight": "のがれる",
+        "meaning": "To escape / To avoid",
+        "sentence": "彼は責任からのがれようとしている。",
+        "options": [
+          { "value": "A", "label": "避れる" },
+          { "value": "B", "label": "逃れる" },
+          { "value": "C", "label": "遁れる" },
+          { "value": "D", "label": "免れる" }
+        ],
+        "answer": "D"
+      },
+      {
+        "id": 18,
+        "highlight": "まかなう",
+        "meaning": "To cover expenses / To provide",
+        "sentence": "大学の学費はアルバイトの収入でまかなっている。",
+        "options": [
+          { "value": "A", "label": "購う" },
+          { "value": "B", "label": "償う" },
+          { "value": "C", "label": "賄う" },
+          { "value": "D", "label": "扱う" }
+        ],
+        "answer": "C"
+      },
+      {
+        "id": 19,
+        "highlight": "みたす",
+        "meaning": "To satisfy / To fulfill",
+        "sentence": "この商品は安全基準をみたしている。",
+        "options": [
+          { "value": "A", "label": "満足たす" },
+          { "value": "B", "label": "満たす" },
+          { "value": "C", "label": "満す" },
+          { "value": "D", "label": "満足す" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 20,
+        "highlight": "もとづく",
+        "meaning": "To be based on",
+        "sentence": "この報告書は実際の調査結果にもとづいている。",
+        "options": [
+          { "value": "A", "label": "基づく" },
+          { "value": "B", "label": "素づく" },
+          { "value": "C", "label": "元づく" },
+          { "value": "D", "label": "本づく" }
+        ],
+        "answer": "A"
+      }
+    ]
+  },
+  "5": {
+    "set": 5,
+    "questions": [
+      {
+        "id": 21,
+        "highlight": "あやまる",
+        "meaning": "To apologize",
+        "sentence": "彼は自分の失敗について、すぐにあやまった。",
+        "options": [
+          { "value": "A", "label": "誤る" },
+          { "value": "B", "label": "捨る" },
+          { "value": "C", "label": "射る" },
+          { "value": "D", "label": "謝る" }
+        ],
+        "answer": "D"
+      },
+      {
+        "id": 22,
+        "highlight": "うたがう",
+        "meaning": "To doubt / To suspect",
+        "sentence": "彼の説明が本当なのか、少しうたがっている。",
+        "options": [
+          { "value": "A", "label": "議う" },
+          { "value": "B", "label": "凝う" },
+          { "value": "C", "label": "疑う" },
+          { "value": "D", "label": "擬う" }
+        ],
+        "answer": "C"
+      },
+      {
+        "id": 23,
+        "highlight": "おそれる",
+        "meaning": "To fear / To be afraid",
+        "sentence": "彼女は失敗をおそれずに、新しいことに挑戦した。",
+        "options": [
+          { "value": "A", "label": "慌れる" },
+          { "value": "B", "label": "恐れる" },
+          { "value": "C", "label": "驚れる" },
+          { "value": "D", "label": "怒れる" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 24,
+        "highlight": "まぬがれる",
+        "meaning": "To escape / To avoid",
+        "sentence": "彼は運よく大きな事故をまぬがれた。",
+        "options": [
+          { "value": "A", "label": "免れる" },
+          { "value": "B", "label": "避れる" },
+          { "value": "C", "label": "除れる" },
+          { "value": "D", "label": "逃れる" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 25,
+        "highlight": "ゆるやか",
+        "meaning": "Gentle / Gradual / Loose",
+        "sentence": "この道はゆるやかな坂になっている。",
+        "options": [
+          { "value": "A", "label": "暖やか" },
+          { "value": "B", "label": "援やか" },
+          { "value": "C", "label": "練やか" },
+          { "value": "D", "label": "緩やか" }
+        ],
+        "answer": "D"
+      }
+    ]
+  }
+}

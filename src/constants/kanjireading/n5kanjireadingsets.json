@@ -1,0 +1,377 @@
+{
+  "1": {
+    "set": 1,
+    "questions": [
+      {
+        "id": 1,
+        "kanji": "日本",
+        "highlight": "日本",
+        "meaning": "Japan",
+        "sentence": "私は日本に住んでいます。",
+        "options": [
+          { "value": "A", "label": "にほん" },
+          { "value": "B", "label": "にちほん" },
+          { "value": "C", "label": "にっぽんご" },
+          { "value": "D", "label": "ひほん" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 2,
+        "kanji": "学校",
+        "highlight": "学校",
+        "meaning": "School",
+        "sentence": "毎朝、学校へ行きます。",
+        "options": [
+          { "value": "A", "label": "がくこう" },
+          { "value": "B", "label": "がっこう" },
+          { "value": "C", "label": "がっきょう" },
+          { "value": "D", "label": "がくごう" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 3,
+        "kanji": "先生",
+        "highlight": "先生",
+        "meaning": "Teacher",
+        "sentence": "先生はとても親切です。",
+        "options": [
+          { "value": "A", "label": "せんせい" },
+          { "value": "B", "label": "せんしょう" },
+          { "value": "C", "label": "せいせん" },
+          { "value": "D", "label": "せんじょう" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 4,
+        "kanji": "学生",
+        "highlight": "学生",
+        "meaning": "Student",
+        "sentence": "兄は大学の学生です。",
+        "options": [
+          { "value": "A", "label": "がくせい" },
+          { "value": "B", "label": "がくしょう" },
+          { "value": "C", "label": "がっせい" },
+          { "value": "D", "label": "がくじょう" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 5,
+        "kanji": "友達",
+        "highlight": "友達",
+        "meaning": "Friend",
+        "sentence": "週末に友達と映画を見ます。",
+        "options": [
+          { "value": "A", "label": "ゆうたち" },
+          { "value": "B", "label": "ともたち" },
+          { "value": "C", "label": "ともだち" },
+          { "value": "D", "label": "ゆうだち" }
+        ],
+        "answer": "C"
+      }
+    ]
+  },
+  "2": {
+    "set": 2,
+    "questions": [
+      {
+        "id": 6,
+        "kanji": "今日",
+        "highlight": "今日",
+        "meaning": "Today",
+        "sentence": "今日はとても暑いです。",
+        "options": [
+          { "value": "A", "label": "きょう" },
+          { "value": "B", "label": "こんにち" },
+          { "value": "C", "label": "あした" },
+          { "value": "D", "label": "きのう" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 7,
+        "kanji": "明日",
+        "highlight": "明日",
+        "meaning": "Tomorrow",
+        "sentence": "明日は友達に会います。",
+        "options": [
+          { "value": "A", "label": "あさって" },
+          { "value": "B", "label": "きのう" },
+          { "value": "C", "label": "あした" },
+          { "value": "D", "label": "きょう" }
+        ],
+        "answer": "C"
+      },
+      {
+        "id": 8,
+        "kanji": "昨日",
+        "highlight": "昨日",
+        "meaning": "Yesterday",
+        "sentence": "昨日は雨が降りました。",
+        "options": [
+          { "value": "A", "label": "きょう" },
+          { "value": "B", "label": "きのう" },
+          { "value": "C", "label": "あした" },
+          { "value": "D", "label": "おととい" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 9,
+        "kanji": "毎日",
+        "highlight": "毎日",
+        "meaning": "Every day",
+        "sentence": "毎日、日本語を勉強します。",
+        "options": [
+          { "value": "A", "label": "まいじつ" },
+          { "value": "B", "label": "まにち" },
+          { "value": "C", "label": "まいにち" },
+          { "value": "D", "label": "まいひ" }
+        ],
+        "answer": "C"
+      },
+      {
+        "id": 10,
+        "kanji": "毎朝",
+        "highlight": "毎朝",
+        "meaning": "Every morning",
+        "sentence": "毎朝、六時に起きます。",
+        "options": [
+          { "value": "A", "label": "まいちょう" },
+          { "value": "B", "label": "まいあさ" },
+          { "value": "C", "label": "まいそう" },
+          { "value": "D", "label": "まいよる" }
+        ],
+        "answer": "B"
+      }
+    ]
+  },
+  "3": {
+    "set": 3,
+    "questions": [
+      {
+        "id": 11,
+        "kanji": "時間",
+        "highlight": "時間",
+        "meaning": "Time / Hour",
+        "sentence": "学校まで一時間かかります。",
+        "options": [
+          { "value": "A", "label": "じげん" },
+          { "value": "B", "label": "じかん" },
+          { "value": "C", "label": "しかん" },
+          { "value": "D", "label": "じこん" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 12,
+        "kanji": "午前",
+        "highlight": "午前",
+        "meaning": "Morning / A.M.",
+        "sentence": "午前九時に会社へ行きます。",
+        "options": [
+          { "value": "A", "label": "ごぜん" },
+          { "value": "B", "label": "ごまえ" },
+          { "value": "C", "label": "うまえ" },
+          { "value": "D", "label": "ごせん" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 13,
+        "kanji": "午後",
+        "highlight": "午後",
+        "meaning": "Afternoon / P.M.",
+        "sentence": "午後三時に友達と会います。",
+        "options": [
+          { "value": "A", "label": "ごあと" },
+          { "value": "B", "label": "ごご" },
+          { "value": "C", "label": "こうご" },
+          { "value": "D", "label": "ごうご" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 14,
+        "kanji": "今週",
+        "highlight": "今週",
+        "meaning": "This week",
+        "sentence": "今週はとても忙しいです。",
+        "options": [
+          { "value": "A", "label": "こんしゅう" },
+          { "value": "B", "label": "いましゅう" },
+          { "value": "C", "label": "こんしゅ" },
+          { "value": "D", "label": "きんしゅう" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 15,
+        "kanji": "来年",
+        "highlight": "来年",
+        "meaning": "Next year",
+        "sentence": "来年、日本へ行きたいです。",
+        "options": [
+          { "value": "A", "label": "らいねん" },
+          { "value": "B", "label": "くるねん" },
+          { "value": "C", "label": "らいとし" },
+          { "value": "D", "label": "きねん" }
+        ],
+        "answer": "A"
+      }
+    ]
+  },
+  "4": {
+    "set": 4,
+    "questions": [
+      {
+        "id": 16,
+        "kanji": "大きい",
+        "highlight": "大きい",
+        "meaning": "Big / Large",
+        "sentence": "あの大きい犬はかわいいです。",
+        "options": [
+          { "value": "A", "label": "おおきい" },
+          { "value": "B", "label": "だいきい" },
+          { "value": "C", "label": "おきい" },
+          { "value": "D", "label": "おおしい" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 17,
+        "kanji": "小さい",
+        "highlight": "小さい",
+        "meaning": "Small / Little",
+        "sentence": "妹は小さいかばんを買いました。",
+        "options": [
+          { "value": "A", "label": "しょうさい" },
+          { "value": "B", "label": "ちいさい" },
+          { "value": "C", "label": "こさい" },
+          { "value": "D", "label": "ちさい" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 18,
+        "kanji": "新しい",
+        "highlight": "新しい",
+        "meaning": "New",
+        "sentence": "新しい車を買いました。",
+        "options": [
+          { "value": "A", "label": "しんしい" },
+          { "value": "B", "label": "あたらしい" },
+          { "value": "C", "label": "あらしい" },
+          { "value": "D", "label": "あたしい" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 19,
+        "kanji": "古い",
+        "highlight": "古い",
+        "meaning": "Old",
+        "sentence": "これは古い写真です。",
+        "options": [
+          { "value": "A", "label": "こい" },
+          { "value": "B", "label": "ふりい" },
+          { "value": "C", "label": "ふるい" },
+          { "value": "D", "label": "ふるしい" }
+        ],
+        "answer": "C"
+      },
+      {
+        "id": 20,
+        "kanji": "高い",
+        "highlight": "高い",
+        "meaning": "High / Expensive",
+        "sentence": "この時計はとても高いです。",
+        "options": [
+          { "value": "A", "label": "こうい" },
+          { "value": "B", "label": "たかい" },
+          { "value": "C", "label": "たけい" },
+          { "value": "D", "label": "たがい" }
+        ],
+        "answer": "B"
+      }
+    ]
+  },
+  "5": {
+    "set": 5,
+    "questions": [
+      {
+        "id": 21,
+        "kanji": "水曜日",
+        "highlight": "水曜日",
+        "meaning": "Wednesday",
+        "sentence": "水曜日は学校が休みです。",
+        "options": [
+          { "value": "A", "label": "みずようび" },
+          { "value": "B", "label": "すいようび" },
+          { "value": "C", "label": "すいようひ" },
+          { "value": "D", "label": "みずようひ" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 22,
+        "kanji": "月曜日",
+        "highlight": "月曜日",
+        "meaning": "Monday",
+        "sentence": "月曜日から仕事が始まります。",
+        "options": [
+          { "value": "A", "label": "つきようび" },
+          { "value": "B", "label": "がつようび" },
+          { "value": "C", "label": "げつようび" },
+          { "value": "D", "label": "げつようひ" }
+        ],
+        "answer": "C"
+      },
+      {
+        "id": 23,
+        "kanji": "火曜日",
+        "highlight": "火曜日",
+        "meaning": "Tuesday",
+        "sentence": "火曜日に病院へ行きます。",
+        "options": [
+          { "value": "A", "label": "ひようび" },
+          { "value": "B", "label": "かようび" },
+          { "value": "C", "label": "ほようび" },
+          { "value": "D", "label": "かようひ" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 24,
+        "kanji": "金曜日",
+        "highlight": "金曜日",
+        "meaning": "Friday",
+        "sentence": "金曜日の夜に映画を見ます。",
+        "options": [
+          { "value": "A", "label": "かねようび" },
+          { "value": "B", "label": "きようび" },
+          { "value": "C", "label": "きんようび" },
+          { "value": "D", "label": "きんようひ" }
+        ],
+        "answer": "C"
+      },
+      {
+        "id": 25,
+        "kanji": "土曜日",
+        "highlight": "土曜日",
+        "meaning": "Saturday",
+        "sentence": "土曜日に友達と買い物をします。",
+        "options": [
+          { "value": "A", "label": "つちようび" },
+          { "value": "B", "label": "どようび" },
+          { "value": "C", "label": "とようび" },
+          { "value": "D", "label": "どようひ" }
+        ],
+        "answer": "B"
+      }
+    ]
+  }
+}

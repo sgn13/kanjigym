@@ -54,3 +54,36 @@ export const jlptLevel = [
     active: false,
   },
 ];
+
+export const testSets = [
+  {
+    id: 1,
+    level: 'n5',
+    label: 'Test 1',
+    active: true,
+  },
+  {
+    id: 2,
+    level: 'n4',
+    label: 'Test 2',
+    active: true,
+  },
+  {
+    id: 3,
+    level: 'n3',
+    label: 'Test 3',
+    active: true,
+  },
+  {
+    id: 4,
+    level: 'n2',
+    label: 'Test 4',
+    active: true,
+  },
+  {
+    id: 5,
+    level: 'n1',
+    label: 'Test 5',
+    active: false,
+  },
+];

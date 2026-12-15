@@ -1,0 +1,377 @@
+{
+  "1": {
+    "set": 1,
+    "questions": [
+      {
+        "id": 1,
+        "kanji": "会議",
+        "highlight": "会議",
+        "meaning": "Meeting",
+        "sentence": "午後から大切な会議があります。",
+        "options": [
+          { "value": "A", "label": "かいき" },
+          { "value": "B", "label": "かいぎ" },
+          { "value": "C", "label": "あいぎ" },
+          { "value": "D", "label": "かいご" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 2,
+        "kanji": "説明",
+        "highlight": "説明",
+        "meaning": "Explanation",
+        "sentence": "先生が使い方を説明しました。",
+        "options": [
+          { "value": "A", "label": "せつめい" },
+          { "value": "B", "label": "せつみょう" },
+          { "value": "C", "label": "ぜつめい" },
+          { "value": "D", "label": "せっめい" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 3,
+        "kanji": "必要",
+        "highlight": "必要",
+        "meaning": "Necessary",
+        "sentence": "旅行にはパスポートが必要です。",
+        "options": [
+          { "value": "A", "label": "ひつよ" },
+          { "value": "B", "label": "ひっよう" },
+          { "value": "C", "label": "ひつよう" },
+          { "value": "D", "label": "ひちよう" }
+        ],
+        "answer": "C"
+      },
+      {
+        "id": 4,
+        "kanji": "特別",
+        "highlight": "特別",
+        "meaning": "Special",
+        "sentence": "今日は特別な日です。",
+        "options": [
+          { "value": "A", "label": "とくべつ" },
+          { "value": "B", "label": "とっべつ" },
+          { "value": "C", "label": "どくべつ" },
+          { "value": "D", "label": "とくべち" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 5,
+        "kanji": "自由",
+        "highlight": "自由",
+        "meaning": "Freedom",
+        "sentence": "休みの日は自由に過ごします。",
+        "options": [
+          { "value": "A", "label": "じゆ" },
+          { "value": "B", "label": "しゆう" },
+          { "value": "C", "label": "じゆう" },
+          { "value": "D", "label": "じゅう" }
+        ],
+        "answer": "C"
+      }
+    ]
+  },
+  "2": {
+    "set": 2,
+    "questions": [
+      {
+        "id": 6,
+        "kanji": "旅行",
+        "highlight": "旅行",
+        "meaning": "Travel / Trip",
+        "sentence": "夏休みに家族と旅行します。",
+        "options": [
+          { "value": "A", "label": "りょこう" },
+          { "value": "B", "label": "りょうこう" },
+          { "value": "C", "label": "りょこ" },
+          { "value": "D", "label": "りょうこ" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 7,
+        "kanji": "運転",
+        "highlight": "運転",
+        "meaning": "Driving",
+        "sentence": "父は毎日車を運転します。",
+        "options": [
+          { "value": "A", "label": "うんでん" },
+          { "value": "B", "label": "うんてん" },
+          { "value": "C", "label": "うてん" },
+          { "value": "D", "label": "うんてい" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 8,
+        "kanji": "住所",
+        "highlight": "住所",
+        "meaning": "Address",
+        "sentence": "ここに住所を書いてください。",
+        "options": [
+          { "value": "A", "label": "じゅうじょ" },
+          { "value": "B", "label": "じゅしょ" },
+          { "value": "C", "label": "じょうしょ" },
+          { "value": "D", "label": "じゅうしょ" }
+        ],
+        "answer": "D"
+      },
+      {
+        "id": 9,
+        "kanji": "準備",
+        "highlight": "準備",
+        "meaning": "Preparation",
+        "sentence": "旅行の準備はもう終わりました。",
+        "options": [
+          { "value": "A", "label": "じゅんび" },
+          { "value": "B", "label": "じゅんぴ" },
+          { "value": "C", "label": "しゅんび" },
+          { "value": "D", "label": "じゅびん" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 10,
+        "kanji": "連絡",
+        "highlight": "連絡",
+        "meaning": "Contact / Communication",
+        "sentence": "着いたら私に連絡してください。",
+        "options": [
+          { "value": "A", "label": "れんらく" },
+          { "value": "B", "label": "れんろく" },
+          { "value": "C", "label": "れいらく" },
+          { "value": "D", "label": "れんらっく" }
+        ],
+        "answer": "A"
+      }
+    ]
+  },
+  "3": {
+    "set": 3,
+    "questions": [
+      {
+        "id": 11,
+        "kanji": "経験",
+        "highlight": "経験",
+        "meaning": "Experience",
+        "sentence": "私は日本で働いた経験があります。",
+        "options": [
+          { "value": "A", "label": "けいけん" },
+          { "value": "B", "label": "けいげん" },
+          { "value": "C", "label": "きょうけん" },
+          { "value": "D", "label": "けげん" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 12,
+        "kanji": "研究",
+        "highlight": "研究",
+        "meaning": "Research / Study",
+        "sentence": "大学で日本の歴史を研究しています。",
+        "options": [
+          { "value": "A", "label": "けんきょう" },
+          { "value": "B", "label": "けんぎゅう" },
+          { "value": "C", "label": "けんきゅう" },
+          { "value": "D", "label": "げんきゅう" }
+        ],
+        "answer": "C"
+      },
+      {
+        "id": 13,
+        "kanji": "文化",
+        "highlight": "文化",
+        "meaning": "Culture",
+        "sentence": "日本の文化について勉強しています。",
+        "options": [
+          { "value": "A", "label": "ぶんが" },
+          { "value": "B", "label": "ぶんか" },
+          { "value": "C", "label": "ふんか" },
+          { "value": "D", "label": "ぶんけ" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 14,
+        "kanji": "歴史",
+        "highlight": "歴史",
+        "meaning": "History",
+        "sentence": "私は日本の歴史に興味があります。",
+        "options": [
+          { "value": "A", "label": "れきじ" },
+          { "value": "B", "label": "れっし" },
+          { "value": "C", "label": "れきし" },
+          { "value": "D", "label": "りきし" }
+        ],
+        "answer": "C"
+      },
+      {
+        "id": 15,
+        "kanji": "社会",
+        "highlight": "社会",
+        "meaning": "Society",
+        "sentence": "社会の問題について話しました。",
+        "options": [
+          { "value": "A", "label": "しゃかい" },
+          { "value": "B", "label": "しゃがい" },
+          { "value": "C", "label": "じゃかい" },
+          { "value": "D", "label": "しゃけい" }
+        ],
+        "answer": "A"
+      }
+    ]
+  },
+  "4": {
+    "set": 4,
+    "questions": [
+      {
+        "id": 16,
+        "kanji": "季節",
+        "highlight": "季節",
+        "meaning": "Season",
+        "sentence": "日本には四つの季節があります。",
+        "options": [
+          { "value": "A", "label": "きせつ" },
+          { "value": "B", "label": "きぜつ" },
+          { "value": "C", "label": "きせち" },
+          { "value": "D", "label": "きさつ" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 17,
+        "kanji": "台風",
+        "highlight": "台風",
+        "meaning": "Typhoon",
+        "sentence": "台風が近づいているので気をつけてください。",
+        "options": [
+          { "value": "A", "label": "だいふう" },
+          { "value": "B", "label": "たいふう" },
+          { "value": "C", "label": "たいかぜ" },
+          { "value": "D", "label": "だいかぜ" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 18,
+        "kanji": "地震",
+        "highlight": "地震",
+        "meaning": "Earthquake",
+        "sentence": "昨日の夜、大きな地震がありました。",
+        "options": [
+          { "value": "A", "label": "ちしん" },
+          { "value": "B", "label": "じじん" },
+          { "value": "C", "label": "じしん" },
+          { "value": "D", "label": "ちじん" }
+        ],
+        "answer": "C"
+      },
+      {
+        "id": 19,
+        "kanji": "温度",
+        "highlight": "温度",
+        "meaning": "Temperature",
+        "sentence": "部屋の温度を少し下げてください。",
+        "options": [
+          { "value": "A", "label": "おんど" },
+          { "value": "B", "label": "おんと" },
+          { "value": "C", "label": "うんど" },
+          { "value": "D", "label": "おんとう" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 20,
+        "kanji": "景色",
+        "highlight": "景色",
+        "meaning": "Scenery / View",
+        "sentence": "山の上から美しい景色が見えます。",
+        "options": [
+          { "value": "A", "label": "けいしょく" },
+          { "value": "B", "label": "けしき" },
+          { "value": "C", "label": "けいしき" },
+          { "value": "D", "label": "けしょく" }
+        ],
+        "answer": "B"
+      }
+    ]
+  },
+  "5": {
+    "set": 5,
+    "questions": [
+      {
+        "id": 21,
+        "kanji": "安全",
+        "highlight": "安全",
+        "meaning": "Safety / Safe",
+        "sentence": "安全のためにシートベルトをしてください。",
+        "options": [
+          { "value": "A", "label": "あんせん" },
+          { "value": "B", "label": "あんぜん" },
+          { "value": "C", "label": "あぜん" },
+          { "value": "D", "label": "あんぜい" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 22,
+        "kanji": "注意",
+        "highlight": "注意",
+        "meaning": "Attention / Caution",
+        "sentence": "車に注意して道を渡ってください。",
+        "options": [
+          { "value": "A", "label": "ちゅうい" },
+          { "value": "B", "label": "ちゅい" },
+          { "value": "C", "label": "ちょうい" },
+          { "value": "D", "label": "じゅうい" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 23,
+        "kanji": "禁止",
+        "highlight": "禁止",
+        "meaning": "Prohibition / Forbidden",
+        "sentence": "この場所では写真を撮ることは禁止です。",
+        "options": [
+          { "value": "A", "label": "きんし" },
+          { "value": "B", "label": "きんじ" },
+          { "value": "C", "label": "こんし" },
+          { "value": "D", "label": "きんせ" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 24,
+        "kanji": "失敗",
+        "highlight": "失敗",
+        "meaning": "Failure / Mistake",
+        "sentence": "失敗しても、もう一度頑張りましょう。",
+        "options": [
+          { "value": "A", "label": "しっぱい" },
+          { "value": "B", "label": "しつはい" },
+          { "value": "C", "label": "しっばい" },
+          { "value": "D", "label": "しっぱいん" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 25,
+        "kanji": "成功",
+        "highlight": "成功",
+        "meaning": "Success",
+        "sentence": "努力した結果、仕事が成功しました。",
+        "options": [
+          { "value": "A", "label": "せいこう" },
+          { "value": "B", "label": "せいごう" },
+          { "value": "C", "label": "しょうこう" },
+          { "value": "D", "label": "せこう" }
+        ],
+        "answer": "A"
+      }
+    ]
+  }
+}

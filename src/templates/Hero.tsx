@@ -27,20 +27,28 @@ export const Hero = () => {
           {[
             {
               id: 1,
-              type: 'quiz',
-              title: 'Gym',
-              description: 'Practice kanji at your JLPT level',
-              link: '/quiz',
+              type: 'kanji',
+              title: 'Kanji Reading',
+              description: 'Practice kanji reading',
+              link: '/kanji/reading',
               active: true,
             },
             {
               id: 2,
               type: 'kanji',
-              title: 'Kanji',
-              description: 'Learn JLPT kanji by level',
-              link: '/kanji',
+              title: 'Kanji Writing',
+              description: 'Practice kanji writing',
+              link: '/kanji/writing',
               active: true,
             },
+            // {
+            //   id: 10,
+            //   type: 'quiz',
+            //   title: 'Gym (Random)',
+            //   description: 'Practice kanji at your JLPT level',
+            //   link: '/quiz',
+            //   active: true,
+            // },
 
           ]?.map((list, index) => {
             return (

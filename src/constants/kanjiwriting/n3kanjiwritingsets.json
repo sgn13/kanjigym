@@ -1,0 +1,377 @@
+{
+  "1": {
+    "set": 1,
+    "questions": [
+      {
+        "id": 1,
+        "kanji": "影響",
+        "highlight": "えいきょう",
+        "meaning": "Influence / Effect",
+        "sentence": "毎日の生活は健康に大きなえいきょうを与えます。",
+        "options": [
+          { "value": "A", "label": "映響" },
+          { "value": "B", "label": "影響" },
+          { "value": "C", "label": "景響" },
+          { "value": "D", "label": "影郷" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 2,
+        "kanji": "状況",
+        "highlight": "じょうきょう",
+        "meaning": "Situation / Circumstances",
+        "sentence": "今のじょうきょうについて説明してください。",
+        "options": [
+          { "value": "A", "label": "状態" },
+          { "value": "B", "label": "状境" },
+          { "value": "C", "label": "情況" },
+          { "value": "D", "label": "状況" }
+        ],
+        "answer": "D"
+      },
+      {
+        "id": 3,
+        "kanji": "確認",
+        "highlight": "かくにん",
+        "meaning": "Confirmation / Checking",
+        "sentence": "出発する前に、時間をかくにんしてください。",
+        "options": [
+          { "value": "A", "label": "確認" },
+          { "value": "B", "label": "確忍" },
+          { "value": "C", "label": "角認" },
+          { "value": "D", "label": "確任" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 4,
+        "kanji": "準備",
+        "highlight": "じゅんび",
+        "meaning": "Preparation",
+        "sentence": "旅行のじゅんびはもう終わりました。",
+        "options": [
+          { "value": "A", "label": "順備" },
+          { "value": "B", "label": "準尾" },
+          { "value": "C", "label": "準備" },
+          { "value": "D", "label": "准備" }
+        ],
+        "answer": "C"
+      },
+      {
+        "id": 5,
+        "kanji": "変更",
+        "highlight": "へんこう",
+        "meaning": "Change / Modification",
+        "sentence": "会議の時間がへんこうになりました。",
+        "options": [
+          { "value": "A", "label": "変行" },
+          { "value": "B", "label": "変考" },
+          { "value": "C", "label": "編更" },
+          { "value": "D", "label": "変更" }
+        ],
+        "answer": "D"
+      }
+    ]
+  },
+  "2": {
+    "set": 2,
+    "questions": [
+      {
+        "id": 6,
+        "kanji": "比較",
+        "highlight": "ひかく",
+        "meaning": "Comparison",
+        "sentence": "二つの商品をひかくしてから買いました。",
+        "options": [
+          { "value": "A", "label": "比覚" },
+          { "value": "B", "label": "非較" },
+          { "value": "C", "label": "比較" },
+          { "value": "D", "label": "比校" }
+        ],
+        "answer": "C"
+      },
+      {
+        "id": 7,
+        "kanji": "原因",
+        "highlight": "げんいん",
+        "meaning": "Cause / Reason",
+        "sentence": "事故のげんいんを調べています。",
+        "options": [
+          { "value": "A", "label": "原因" },
+          { "value": "B", "label": "元因" },
+          { "value": "C", "label": "原員" },
+          { "value": "D", "label": "現因" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 8,
+        "kanji": "結果",
+        "highlight": "けっか",
+        "meaning": "Result / Outcome",
+        "sentence": "試験のけっかは来週発表されます。",
+        "options": [
+          { "value": "A", "label": "結課" },
+          { "value": "B", "label": "結果" },
+          { "value": "C", "label": "決果" },
+          { "value": "D", "label": "結菓" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 9,
+        "kanji": "解決",
+        "highlight": "かいけつ",
+        "meaning": "Solution / Resolution",
+        "sentence": "みんなで話し合って問題をかいけつしました。",
+        "options": [
+          { "value": "A", "label": "解結" },
+          { "value": "B", "label": "会決" },
+          { "value": "C", "label": "解欠" },
+          { "value": "D", "label": "解決" }
+        ],
+        "answer": "D"
+      },
+      {
+        "id": 10,
+        "kanji": "確率",
+        "highlight": "かくりつ",
+        "meaning": "Probability / Rate",
+        "sentence": "雨が降るかくりつは高いそうです。",
+        "options": [
+          { "value": "A", "label": "確率" },
+          { "value": "B", "label": "確立" },
+          { "value": "C", "label": "角率" },
+          { "value": "D", "label": "確律" }
+        ],
+        "answer": "A"
+      }
+    ]
+  },
+  "3": {
+    "set": 3,
+    "questions": [
+      {
+        "id": 11,
+        "kanji": "責任",
+        "highlight": "せきにん",
+        "meaning": "Responsibility",
+        "sentence": "自分の仕事には最後までせきにんを持ちましょう。",
+        "options": [
+          { "value": "A", "label": "積任" },
+          { "value": "B", "label": "責人" },
+          { "value": "C", "label": "積人" },
+          { "value": "D", "label": "責任" }
+        ],
+        "answer": "D"
+      },
+      {
+        "id": 12,
+        "kanji": "関係",
+        "highlight": "かんけい",
+        "meaning": "Relationship / Connection",
+        "sentence": "この二つの問題には深いかんけいがあります。",
+        "options": [
+          { "value": "A", "label": "関型" },
+          { "value": "B", "label": "関係" },
+          { "value": "C", "label": "関系" },
+          { "value": "D", "label": "間係" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 13,
+        "kanji": "場合",
+        "highlight": "ばあい",
+        "meaning": "Case / Situation",
+        "sentence": "雨の場合は、試合を中止します。",
+        "options": [
+          { "value": "A", "label": "場会" },
+          { "value": "B", "label": "場合" },
+          { "value": "C", "label": "場介" },
+          { "value": "D", "label": "場回" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 14,
+        "kanji": "機会",
+        "highlight": "きかい",
+        "meaning": "Opportunity / Chance",
+        "sentence": "日本の文化を学ぶきかいがあれば、参加したいです。",
+        "options": [
+          { "value": "A", "label": "機会" },
+          { "value": "B", "label": "機回" },
+          { "value": "C", "label": "気会" },
+          { "value": "D", "label": "機合" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 15,
+        "kanji": "意見",
+        "highlight": "いけん",
+        "meaning": "Opinion",
+        "sentence": "会議で自分のいけんを伝えました。",
+        "options": [
+          { "value": "A", "label": "意見" },
+          { "value": "B", "label": "異見" },
+          { "value": "C", "label": "意現" },
+          { "value": "D", "label": "意験" }
+        ],
+        "answer": "A"
+      }
+    ]
+  },
+  "4": {
+    "set": 4,
+    "questions": [
+      {
+        "id": 16,
+        "kanji": "提案",
+        "highlight": "ていあん",
+        "meaning": "Proposal / Suggestion",
+        "sentence": "会議で新しいアイデアをていあんしました。",
+        "options": [
+          { "value": "A", "label": "定案" },
+          { "value": "B", "label": "提安" },
+          { "value": "C", "label": "提案" },
+          { "value": "D", "label": "低案" }
+        ],
+        "answer": "C"
+      },
+      {
+        "id": 17,
+        "kanji": "判断",
+        "highlight": "はんだん",
+        "meaning": "Judgment / Decision",
+        "sentence": "正しい情報を集めてから、はんだんしてください。",
+        "options": [
+          { "value": "A", "label": "判段" },
+          { "value": "B", "label": "判断" },
+          { "value": "C", "label": "半断" },
+          { "value": "D", "label": "判談" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 18,
+        "kanji": "調査",
+        "highlight": "ちょうさ",
+        "meaning": "Investigation / Survey",
+        "sentence": "警察は事故の原因をちょうさしています。",
+        "options": [
+          { "value": "A", "label": "調査" },
+          { "value": "B", "label": "朝査" },
+          { "value": "C", "label": "調砂" },
+          { "value": "D", "label": "調差" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 19,
+        "kanji": "発見",
+        "highlight": "はっけん",
+        "meaning": "Discovery / Finding",
+        "sentence": "山の中で珍しい植物をはっけんしました。",
+        "options": [
+          { "value": "A", "label": "発見" },
+          { "value": "B", "label": "発現" },
+          { "value": "C", "label": "初見" },
+          { "value": "D", "label": "発険" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 20,
+        "kanji": "発表",
+        "highlight": "はっぴょう",
+        "meaning": "Announcement / Presentation",
+        "sentence": "学生たちは研究の結果をはっぴょうしました。",
+        "options": [
+          { "value": "A", "label": "発表" },
+          { "value": "B", "label": "発票" },
+          { "value": "C", "label": "初表" },
+          { "value": "D", "label": "発標" }
+        ],
+        "answer": "A"
+      }
+    ]
+  },
+  "5": {
+    "set": 5,
+    "questions": [
+      {
+        "id": 21,
+        "kanji": "反省",
+        "highlight": "はんせい",
+        "meaning": "Reflection / Self-examination",
+        "sentence": "昨日の失敗について、よくはんせいしました。",
+        "options": [
+          { "value": "A", "label": "反正" },
+          { "value": "B", "label": "反省" },
+          { "value": "C", "label": "返省" },
+          { "value": "D", "label": "反性" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 22,
+        "kanji": "努力",
+        "highlight": "どりょく",
+        "meaning": "Effort",
+        "sentence": "夢を実現するために、毎日どりょくしています。",
+        "options": [
+          { "value": "A", "label": "動力" },
+          { "value": "B", "label": "努力" },
+          { "value": "C", "label": "怒力" },
+          { "value": "D", "label": "努緑" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 23,
+        "kanji": "協力",
+        "highlight": "きょうりょく",
+        "meaning": "Cooperation",
+        "sentence": "みんなできょうりょくして、仕事を終わらせました。",
+        "options": [
+          { "value": "A", "label": "協力" },
+          { "value": "B", "label": "共力" },
+          { "value": "C", "label": "協動" },
+          { "value": "D", "label": "強力" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 24,
+        "kanji": "成長",
+        "highlight": "せいちょう",
+        "meaning": "Growth / Development",
+        "sentence": "子どものせいちょうを見るのは楽しいです。",
+        "options": [
+          { "value": "A", "label": "成長" },
+          { "value": "B", "label": "正長" },
+          { "value": "C", "label": "成張" },
+          { "value": "D", "label": "成帳" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 25,
+        "kanji": "利用",
+        "highlight": "りよう",
+        "meaning": "Use / Utilization",
+        "sentence": "図書館のパソコンを自由にりようできます。",
+        "options": [
+          { "value": "A", "label": "理用" },
+          { "value": "B", "label": "利様" },
+          { "value": "C", "label": "利用" },
+          { "value": "D", "label": "利要" }
+        ],
+        "answer": "C"
+      }
+    ]
+  }
+}

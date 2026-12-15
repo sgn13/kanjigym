@@ -1,0 +1,377 @@
+{
+  "1": {
+    "set": 1,
+    "questions": [
+      {
+        "id": 26,
+        "kanji": "著名",
+        "highlight": "著名",
+        "meaning": "Famous / Well-known",
+        "sentence": "彼は世界的に著名な科学者です。",
+        "options": [
+          { "value": "A", "label": "しょめい" },
+          { "value": "B", "label": "ちょうめい" },
+          { "value": "C", "label": "ちょめい" },
+          { "value": "D", "label": "ちょみょう" }
+        ],
+        "answer": "C"
+      },
+      {
+        "id": 27,
+        "kanji": "慎重",
+        "highlight": "慎重",
+        "meaning": "Careful / Cautious",
+        "sentence": "大切な書類なので、慎重に扱ってください。",
+        "options": [
+          { "value": "A", "label": "しんちょう" },
+          { "value": "B", "label": "しんじゅう" },
+          { "value": "C", "label": "じんちょう" },
+          { "value": "D", "label": "しんしょう" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 28,
+        "kanji": "曖昧",
+        "highlight": "曖昧",
+        "meaning": "Ambiguous / Vague",
+        "sentence": "彼の説明は曖昧で、よく分かりませんでした。",
+        "options": [
+          { "value": "A", "label": "あいばい" },
+          { "value": "B", "label": "あやまい" },
+          { "value": "C", "label": "あいめい" },
+          { "value": "D", "label": "あいまい" }
+        ],
+        "answer": "D"
+      },
+      {
+        "id": 29,
+        "kanji": "著す",
+        "highlight": "著す",
+        "meaning": "To write / To publish",
+        "sentence": "彼は日本の歴史について多くの本を著す予定です。",
+        "options": [
+          { "value": "A", "label": "しるす" },
+          { "value": "B", "label": "あらわす" },
+          { "value": "C", "label": "あらす" },
+          { "value": "D", "label": "かざす" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 30,
+        "kanji": "審査",
+        "highlight": "審査",
+        "meaning": "Examination / Screening",
+        "sentence": "応募者の書類を専門家が審査します。",
+        "options": [
+          { "value": "A", "label": "しんしゃ" },
+          { "value": "B", "label": "じんさ" },
+          { "value": "C", "label": "しんさ" },
+          { "value": "D", "label": "しんざ" }
+        ],
+        "answer": "C"
+      }
+    ]
+  },
+  "2": {
+    "set": 2,
+    "questions": [
+      {
+        "id": 31,
+        "kanji": "譲る",
+        "highlight": "譲る",
+        "meaning": "To give up / To hand over",
+        "sentence": "電車の中では、お年寄りに席を譲るようにしましょう。",
+        "options": [
+          { "value": "A", "label": "ゆるす" },
+          { "value": "B", "label": "わたる" },
+          { "value": "C", "label": "じょうる" },
+          { "value": "D", "label": "ゆずる" }
+        ],
+        "answer": "D"
+      },
+      {
+        "id": 32,
+        "kanji": "却下",
+        "highlight": "却下",
+        "meaning": "Rejection / Dismissal",
+        "sentence": "彼の提案は会議で却下されました。",
+        "options": [
+          { "value": "A", "label": "きゃくか" },
+          { "value": "B", "label": "きゃっか" },
+          { "value": "C", "label": "ぎゃっか" },
+          { "value": "D", "label": "きゃっが" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 33,
+        "kanji": "促す",
+        "highlight": "促す",
+        "meaning": "To urge / To encourage",
+        "sentence": "先生は学生に早く提出するように促すことがあります。",
+        "options": [
+          { "value": "A", "label": "せかす" },
+          { "value": "B", "label": "すすめる" },
+          { "value": "C", "label": "うながす" },
+          { "value": "D", "label": "うなかす" }
+        ],
+        "answer": "C"
+      },
+      {
+        "id": 34,
+        "kanji": "遂げる",
+        "highlight": "遂げる",
+        "meaning": "To accomplish / To achieve",
+        "sentence": "彼女は長年の努力によって目標を遂げることができました。",
+        "options": [
+          { "value": "A", "label": "とげる" },
+          { "value": "B", "label": "つげる" },
+          { "value": "C", "label": "すげる" },
+          { "value": "D", "label": "おえる" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 35,
+        "kanji": "伴う",
+        "highlight": "伴う",
+        "meaning": "To accompany / To involve",
+        "sentence": "新しい仕事には大きな責任が伴うことがあります。",
+        "options": [
+          { "value": "A", "label": "とももう" },
+          { "value": "B", "label": "はなう" },
+          { "value": "C", "label": "ばんう" },
+          { "value": "D", "label": "ともなう" }
+        ],
+        "answer": "D"
+      }
+    ]
+  },
+  "3": {
+    "set": 3,
+    "questions": [
+      {
+        "id": 36,
+        "kanji": "著しい",
+        "highlight": "著しい",
+        "meaning": "Remarkable / Significant",
+        "sentence": "この地域では経済の発展が著しいです。",
+        "options": [
+          { "value": "A", "label": "いちるしい" },
+          { "value": "B", "label": "いちじるしい" },
+          { "value": "C", "label": "あらしい" },
+          { "value": "D", "label": "ちょしい" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 37,
+        "kanji": "膨大",
+        "highlight": "膨大",
+        "meaning": "Enormous / Huge",
+        "sentence": "この研究には膨大な時間と費用が必要です。",
+        "options": [
+          { "value": "A", "label": "ほうだい" },
+          { "value": "B", "label": "ぼうたい" },
+          { "value": "C", "label": "ぼうだい" },
+          { "value": "D", "label": "ぼだい" }
+        ],
+        "answer": "C"
+      },
+      {
+        "id": 38,
+        "kanji": "頻繁",
+        "highlight": "頻繁",
+        "meaning": "Frequent",
+        "sentence": "最近、この地域では地震が頻繁に起きています。",
+        "options": [
+          { "value": "A", "label": "ひんぱん" },
+          { "value": "B", "label": "びんぱん" },
+          { "value": "C", "label": "ひんばん" },
+          { "value": "D", "label": "ひんはん" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 39,
+        "kanji": "緩やか",
+        "highlight": "緩やか",
+        "meaning": "Gentle / Gradual",
+        "sentence": "この道は緩やかな坂になっています。",
+        "options": [
+          { "value": "A", "label": "かんやか" },
+          { "value": "B", "label": "ゆるらか" },
+          { "value": "C", "label": "ゆるか" },
+          { "value": "D", "label": "ゆるやか" }
+        ],
+        "answer": "D"
+      },
+      {
+        "id": 40,
+        "kanji": "乏しい",
+        "highlight": "乏しい",
+        "meaning": "Scarce / Insufficient",
+        "sentence": "この地域は水が乏しいため、節約が必要です。",
+        "options": [
+          { "value": "A", "label": "まずしい" },
+          { "value": "B", "label": "とぼしい" },
+          { "value": "C", "label": "さびしい" },
+          { "value": "D", "label": "ともししい" }
+        ],
+        "answer": "B"
+      }
+    ]
+  },
+  "4": {
+    "set": 4,
+    "questions": [
+      {
+        "id": 41,
+        "kanji": "概念",
+        "highlight": "概念",
+        "meaning": "Concept / Notion",
+        "sentence": "この言葉の概念を正しく理解することが大切です。",
+        "options": [
+          { "value": "A", "label": "がいねん" },
+          { "value": "B", "label": "かいねん" },
+          { "value": "C", "label": "がいねい" },
+          { "value": "D", "label": "がねん" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 42,
+        "kanji": "措置",
+        "highlight": "措置",
+        "meaning": "Measure / Action",
+        "sentence": "政府は問題を解決するための措置を発表しました。",
+        "options": [
+          { "value": "A", "label": "しょち" },
+          { "value": "B", "label": "そじ" },
+          { "value": "C", "label": "そうち" },
+          { "value": "D", "label": "そち" }
+        ],
+        "answer": "D"
+      },
+      {
+        "id": 43,
+        "kanji": "排除",
+        "highlight": "排除",
+        "meaning": "Removal / Exclusion",
+        "sentence": "この制度は不公平を排除するために作られました。",
+        "options": [
+          { "value": "A", "label": "はいしょう" },
+          { "value": "B", "label": "ばいじょ" },
+          { "value": "C", "label": "はいじょ" },
+          { "value": "D", "label": "はいしょ" }
+        ],
+        "answer": "C"
+      },
+      {
+        "id": 44,
+        "kanji": "譲歩",
+        "highlight": "譲歩",
+        "meaning": "Compromise / Concession",
+        "sentence": "お互いに譲歩すれば、問題を解決できるでしょう。",
+        "options": [
+          { "value": "A", "label": "じょうぶ" },
+          { "value": "B", "label": "じょうほ" },
+          { "value": "C", "label": "じゅうほ" },
+          { "value": "D", "label": "じょうぼ" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 45,
+        "kanji": "根拠",
+        "highlight": "根拠",
+        "meaning": "Basis / Evidence",
+        "sentence": "その意見には十分な根拠がありません。",
+        "options": [
+          { "value": "A", "label": "こんきょ" },
+          { "value": "B", "label": "こんこ" },
+          { "value": "C", "label": "ねきょ" },
+          { "value": "D", "label": "こんぎょ" }
+        ],
+        "answer": "A"
+      }
+    ]
+  },
+  "5": {
+    "set": 5,
+    "questions": [
+      {
+        "id": 46,
+        "kanji": "顕著",
+        "highlight": "顕著",
+        "meaning": "Remarkable / Noticeable",
+        "sentence": "最近、若者の生活習慣に顕著な変化が見られます。",
+        "options": [
+          { "value": "A", "label": "げんちょ" },
+          { "value": "B", "label": "けんしょ" },
+          { "value": "C", "label": "けんじょ" },
+          { "value": "D", "label": "けんちょ" }
+        ],
+        "answer": "D"
+      },
+      {
+        "id": 47,
+        "kanji": "措く",
+        "highlight": "措く",
+        "meaning": "To set aside / To leave",
+        "sentence": "その問題はひとまず措くことにしましょう。",
+        "options": [
+          { "value": "A", "label": "そく" },
+          { "value": "B", "label": "おさく" },
+          { "value": "C", "label": "おく" },
+          { "value": "D", "label": "おこく" }
+        ],
+        "answer": "C"
+      },
+      {
+        "id": 48,
+        "kanji": "記述",
+        "highlight": "記述",
+        "meaning": "Description / Statement",
+        "sentence": "答案用紙に自分の考えを記述してください。",
+        "options": [
+          { "value": "A", "label": "きじつ" },
+          { "value": "B", "label": "きじゅつ" },
+          { "value": "C", "label": "きしゅつ" },
+          { "value": "D", "label": "きじゅう" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 49,
+        "kanji": "妨げる",
+        "highlight": "妨げる",
+        "meaning": "To hinder / To obstruct",
+        "sentence": "大きな音が勉強を妨げることがあります。",
+        "options": [
+          { "value": "A", "label": "さまたげる" },
+          { "value": "B", "label": "さまたる" },
+          { "value": "C", "label": "さわげる" },
+          { "value": "D", "label": "さまたける" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 50,
+        "kanji": "覆す",
+        "highlight": "覆す",
+        "meaning": "To overturn / To reverse",
+        "sentence": "新しい証拠は、これまでの考えを覆す可能性があります。",
+        "options": [
+          { "value": "A", "label": "おおす" },
+          { "value": "B", "label": "くつかえす" },
+          { "value": "C", "label": "くつがえす" },
+          { "value": "D", "label": "ふくす" }
+        ],
+        "answer": "C"
+      }
+    ]
+  }
+}

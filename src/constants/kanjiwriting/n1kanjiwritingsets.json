@@ -1,0 +1,352 @@
+{
+  "1": {
+    "set": 1,
+    "questions": [
+      {
+        "id": 1,
+        "highlight": "あざむく",
+        "meaning": "To deceive / To trick",
+        "sentence": "彼は巧みな話術で人々をあざむいた。",
+        "options": [
+          { "value": "A", "label": "偽く" },
+          { "value": "B", "label": "欺く" },
+          { "value": "C", "label": "詐く" },
+          { "value": "D", "label": "騙く" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 2,
+        "highlight": "いちじるしい",
+        "meaning": "Remarkable / Striking",
+        "sentence": "この地域では近年、人口の減少がいちじるしい。",
+        "options": [
+          { "value": "A", "label": "署しい" },
+          { "value": "B", "label": "諸しい" },
+          { "value": "C", "label": "暑しい" },
+          { "value": "D", "label": "著しい" }
+        ],
+        "answer": "D"
+      },
+      {
+        "id": 3,
+        "highlight": "おとろえる",
+        "meaning": "To weaken / To decline",
+        "sentence": "年齢とともに体力がおとろえてきた。",
+        "options": [
+          { "value": "A", "label": "哀える" },
+          { "value": "B", "label": "壊える" },
+          { "value": "C", "label": "衰える" },
+          { "value": "D", "label": "疲える" }
+        ],
+        "answer": "C"
+      },
+      {
+        "id": 4,
+        "highlight": "きずく",
+        "meaning": "To build / To establish",
+        "sentence": "彼らは長い年月をかけて信頼関係をきずいた。",
+        "options": [
+          { "value": "A", "label": "降く" },
+          { "value": "B", "label": "範く" },
+          { "value": "C", "label": "職く" },
+          { "value": "D", "label": "築く" }
+        ],
+        "answer": "D"
+      },
+      {
+        "id": 5,
+        "highlight": "さえぎる",
+        "meaning": "To block / To interrupt",
+        "sentence": "大きな建物が日光をさえぎっている。",
+        "options": [
+          { "value": "A", "label": "遮ぎる" },
+          { "value": "B", "label": "遮るる" },
+          { "value": "C", "label": "遮る" },
+          { "value": "D", "label": "遮切る" }
+        ],
+        "answer": "C"
+      }
+    ]
+  },
+  "2": {
+    "set": 2,
+    "questions": [
+      {
+        "id": 6,
+        "highlight": "そこなう",
+        "meaning": "To damage / To harm",
+        "sentence": "無理な運動は健康をそこなうおそれがある。",
+        "options": [
+          { "value": "A", "label": "孫なう" },
+          { "value": "B", "label": "損なう" },
+          { "value": "C", "label": "尊なう" },
+          { "value": "D", "label": "損う" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 7,
+        "highlight": "たたずむ",
+        "meaning": "To stand still / To linger",
+        "sentence": "彼は夕暮れの海辺に静かにたたずんでいた。",
+        "options": [
+          { "value": "A", "label": "停む" },
+          { "value": "B", "label": "待む" },
+          { "value": "C", "label": "住む" },
+          { "value": "D", "label": "佇む" }
+        ],
+        "answer": "D"
+      },
+      {
+        "id": 8,
+        "highlight": "つつしむ",
+        "meaning": "To be moderate / To refrain",
+        "sentence": "健康のため、酒を飲む量をつつしんでいる。",
+        "options": [
+          { "value": "A", "label": "謹む" },
+          { "value": "B", "label": "勤む" },
+          { "value": "C", "label": "慎む" },
+          { "value": "D", "label": "緊む" }
+        ],
+        "answer": "C"
+      },
+      {
+        "id": 9,
+        "highlight": "とぼしい",
+        "meaning": "Scarce / Poor in",
+        "sentence": "この地域は雨が少なく、水資源にとぼしい。",
+        "options": [
+          { "value": "A", "label": "貧しい" },
+          { "value": "B", "label": "乏しい" },
+          { "value": "C", "label": "乏しいい" },
+          { "value": "D", "label": "乏い" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 10,
+        "highlight": "はぐくむ",
+        "meaning": "To nurture / To foster",
+        "sentence": "学校では子どもたちの個性をはぐくむ教育が大切だ。",
+        "options": [
+          { "value": "A", "label": "養む" },
+          { "value": "B", "label": "培む" },
+          { "value": "C", "label": "育くむ" },
+          { "value": "D", "label": "育む" }
+        ],
+        "answer": "D"
+      }
+    ]
+  },
+  "3": {
+    "set": 3,
+    "questions": [
+      {
+        "id": 11,
+        "highlight": "まかなう",
+        "meaning": "To cover expenses / To provide",
+        "sentence": "会社の利益で新しい設備の費用をまかなった。",
+        "options": [
+          { "value": "A", "label": "償う" },
+          { "value": "B", "label": "購う" },
+          { "value": "C", "label": "賄う" },
+          { "value": "D", "label": "扱う" }
+        ],
+        "answer": "C"
+      },
+      {
+        "id": 12,
+        "highlight": "もたらす",
+        "meaning": "To bring about / To cause",
+        "sentence": "新しい技術は社会に大きな変化をもたらした。",
+        "options": [
+          { "value": "A", "label": "催す" },
+          { "value": "B", "label": "齎す" },
+          { "value": "C", "label": "促す" },
+          { "value": "D", "label": "戻らす" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 13,
+        "highlight": "ゆだねる",
+        "meaning": "To entrust / To leave to",
+        "sentence": "最終的な判断は専門家にゆだねることにした。",
+        "options": [
+          { "value": "A", "label": "任ねる" },
+          { "value": "B", "label": "預ねる" },
+          { "value": "C", "label": "依ねる" },
+          { "value": "D", "label": "委ねる" }
+        ],
+        "answer": "D"
+      },
+      {
+        "id": 14,
+        "highlight": "わずらう",
+        "meaning": "To suffer from / To be troubled by",
+        "sentence": "彼は長い間、重い病気をわずらっていた。",
+        "options": [
+          { "value": "A", "label": "煩う" },
+          { "value": "B", "label": "悩う" },
+          { "value": "C", "label": "患う" },
+          { "value": "D", "label": "憂う" }
+        ],
+        "answer": "C"
+      },
+      {
+        "id": 15,
+        "highlight": "あなどる",
+        "meaning": "To look down on / To underestimate",
+        "sentence": "相手の実力をあなどってはいけない。",
+        "options": [
+          { "value": "A", "label": "蔑る" },
+          { "value": "B", "label": "軽る" },
+          { "value": "C", "label": "欺る" },
+          { "value": "D", "label": "侮る" }
+        ],
+        "answer": "D"
+      }
+    ]
+  },
+  "4": {
+    "set": 4,
+    "questions": [
+      {
+        "id": 16,
+        "highlight": "いとなむ",
+        "meaning": "To run / To conduct / To lead",
+        "sentence": "彼の家族は小さな店をいとなみながら暮らしている。",
+        "options": [
+          { "value": "A", "label": "栄む" },
+          { "value": "B", "label": "営なむ" },
+          { "value": "C", "label": "営むむ" },
+          { "value": "D", "label": "営む" }
+        ],
+        "answer": "D"
+      },
+      {
+        "id": 17,
+        "highlight": "おびやかす",
+        "meaning": "To threaten / To endanger",
+        "sentence": "地球温暖化は多くの生物の生存をおびやかしている。",
+        "options": [
+          { "value": "A", "label": "恐かす" },
+          { "value": "B", "label": "脅かす" },
+          { "value": "C", "label": "驚かす" },
+          { "value": "D", "label": "脅す" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 18,
+        "highlight": "かえりみる",
+        "meaning": "To reflect on / To look back on",
+        "sentence": "過去の失敗をかえりみて、同じ間違いを防ごう。",
+        "options": [
+          { "value": "A", "label": "顧みる" },
+          { "value": "B", "label": "返りみる" },
+          { "value": "C", "label": "省みる" },
+          { "value": "D", "label": "帰りみる" }
+        ],
+        "answer": "C"
+      },
+      {
+        "id": 19,
+        "highlight": "くつがえす",
+        "meaning": "To overturn / To reverse",
+        "sentence": "新しい証拠がこれまでの判決をくつがえした。",
+        "options": [
+          { "value": "A", "label": "複す" },
+          { "value": "B", "label": "覆す" },
+          { "value": "C", "label": "復す" },
+          { "value": "D", "label": "腹す" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 20,
+        "highlight": "つらぬく",
+        "meaning": "To pierce / To carry through",
+        "sentence": "彼女は最後まで自分の信念をつらぬいた。",
+        "options": [
+          { "value": "A", "label": "費く" },
+          { "value": "B", "label": "遺く" },
+          { "value": "C", "label": "遣く" },
+          { "value": "D", "label": "貫く" }
+        ],
+        "answer": "D"
+      }
+    ]
+  },
+  "5": {
+    "set": 5,
+    "questions": [
+      {
+        "id": 21,
+        "highlight": "なげく",
+        "meaning": "To lament / To grieve",
+        "sentence": "彼は社会の不公平さをなげいていた。",
+        "options": [
+          { "value": "A", "label": "歎く" },
+          { "value": "B", "label": "泣く" },
+          { "value": "C", "label": "嘆く" },
+          { "value": "D", "label": "鳴く" }
+        ],
+        "answer": "C"
+      },
+      {
+        "id": 22,
+        "highlight": "はばむ",
+        "meaning": "To prevent / To obstruct",
+        "sentence": "悪天候が登山者の進行をはばんだ。",
+        "options": [
+          { "value": "A", "label": "妨む" },
+          { "value": "B", "label": "阻む" },
+          { "value": "C", "label": "防む" },
+          { "value": "D", "label": "拒む" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 23,
+        "highlight": "ほころぶ",
+        "meaning": "To come apart / To blossom",
+        "sentence": "春になり、庭の梅の花がほころび始めた。",
+        "options": [
+          { "value": "A", "label": "解ぶ" },
+          { "value": "B", "label": "緩ぶ" },
+          { "value": "C", "label": "崩ぶ" },
+          { "value": "D", "label": "綻ぶ" }
+        ],
+        "answer": "D"
+      },
+      {
+        "id": 24,
+        "highlight": "まぬがれる",
+        "meaning": "To escape / To avoid",
+        "sentence": "彼は幸運にも大きな責任をまぬがれた。",
+        "options": [
+          { "value": "A", "label": "逃れる" },
+          { "value": "B", "label": "免れる" },
+          { "value": "C", "label": "避れる" },
+          { "value": "D", "label": "除れる" }
+        ],
+        "answer": "B"
+      },
+      {
+        "id": 25,
+        "highlight": "ゆるがす",
+        "meaning": "To shake / To undermine",
+        "sentence": "その事件は社会の信頼を大きくゆるがした。",
+        "options": [
+          { "value": "A", "label": "緩がす" },
+          { "value": "B", "label": "震がす" },
+          { "value": "C", "label": "動がす" },
+          { "value": "D", "label": "揺るがす" }
+        ],
+        "answer": "D"
+      }
+    ]
+  }
+}

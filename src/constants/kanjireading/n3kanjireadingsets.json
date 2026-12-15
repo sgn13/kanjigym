@@ -1,0 +1,377 @@
+{
+  "1": {
+    "set": 1,
+    "questions": [
+      {
+        "id": 1,
+        "kanji": "把握",
+        "highlight": "把握",
+        "meaning": "Understanding / Grasp",
+        "sentence": "まず、問題の内容を正確に把握する必要があります。",
+        "options": [
+          { "value": "A", "label": "はあく" },
+          { "value": "B", "label": "はおく" },
+          { "value": "C", "label": "ばあく" },
+          { "value": "D", "label": "はくあく" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 2,
+        "kanji": "維持",
+        "highlight": "維持",
+        "meaning": "Maintenance / Preservation",
+        "sentence": "健康を維持するために、毎日運動しています。",
+        "options": [
+          { "value": "A", "label": "いじ" },
+          { "value": "B", "label": "いし" },
+          { "value": "C", "label": "ゆいじ" },
+          { "value": "D", "label": "いち" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 3,
+        "kanji": "促進",
+        "highlight": "促進",
+        "meaning": "Promotion / Acceleration",
+        "sentence": "会社は社員の交流を促進する活動を始めました。",
+        "options": [
+          { "value": "A", "label": "そくしん" },
+          { "value": "B", "label": "そっしん" },
+          { "value": "C", "label": "そくじん" },
+          { "value": "D", "label": "ぞくしん" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 4,
+        "kanji": "妥当",
+        "highlight": "妥当",
+        "meaning": "Appropriate / Reasonable",
+        "sentence": "この計画は妥当な方法だと思います。",
+        "options": [
+          { "value": "A", "label": "だとう" },
+          { "value": "B", "label": "たとう" },
+          { "value": "C", "label": "だどう" },
+          { "value": "D", "label": "だと" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 5,
+        "kanji": "抽象",
+        "highlight": "抽象",
+        "meaning": "Abstract",
+        "sentence": "彼の説明は抽象的で、少し分かりにくかったです。",
+        "options": [
+          { "value": "A", "label": "ちゅうしょう" },
+          { "value": "B", "label": "ちゅうぞう" },
+          { "value": "C", "label": "ちょうしょう" },
+          { "value": "D", "label": "ちゅしょう" }
+        ],
+        "answer": "A"
+      }
+    ]
+  },
+  "2": {
+    "set": 2,
+    "questions": [
+      {
+        "id": 6,
+        "kanji": "著しい",
+        "highlight": "著しい",
+        "meaning": "Remarkable / Significant",
+        "sentence": "最近、この地域では人口の増加が著しいです。",
+        "options": [
+          { "value": "A", "label": "いちじるしい" },
+          { "value": "B", "label": "ちょしい" },
+          { "value": "C", "label": "いちるしい" },
+          { "value": "D", "label": "あらしい" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 7,
+        "kanji": "著者",
+        "highlight": "著者",
+        "meaning": "Author",
+        "sentence": "この本の著者は有名な作家です。",
+        "options": [
+          { "value": "A", "label": "ちょしゃ" },
+          { "value": "B", "label": "しょしゃ" },
+          { "value": "C", "label": "ちょじゃ" },
+          { "value": "D", "label": "ちょうしゃ" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 8,
+        "kanji": "措置",
+        "highlight": "措置",
+        "meaning": "Measure / Action",
+        "sentence": "政府は問題を解決するために必要な措置を取りました。",
+        "options": [
+          { "value": "A", "label": "そち" },
+          { "value": "B", "label": "しょち" },
+          { "value": "C", "label": "そじ" },
+          { "value": "D", "label": "そうち" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 9,
+        "kanji": "普及",
+        "highlight": "普及",
+        "meaning": "Spread / Popularization",
+        "sentence": "スマートフォンは世界中に普及しています。",
+        "options": [
+          { "value": "A", "label": "ふきゅう" },
+          { "value": "B", "label": "ふっきゅう" },
+          { "value": "C", "label": "ふぎゅう" },
+          { "value": "D", "label": "ふきょう" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 10,
+        "kanji": "削減",
+        "highlight": "削減",
+        "meaning": "Reduction / Cut",
+        "sentence": "会社は経費を削減する方法を考えています。",
+        "options": [
+          { "value": "A", "label": "さくげん" },
+          { "value": "B", "label": "さっげん" },
+          { "value": "C", "label": "さくけん" },
+          { "value": "D", "label": "しゃくげん" }
+        ],
+        "answer": "A"
+      }
+    ]
+  },
+  "3": {
+    "set": 3,
+    "questions": [
+      {
+        "id": 11,
+        "kanji": "承認",
+        "highlight": "承認",
+        "meaning": "Approval / Recognition",
+        "sentence": "新しい計画は社長に承認されました。",
+        "options": [
+          { "value": "A", "label": "しょうにん" },
+          { "value": "B", "label": "じょうにん" },
+          { "value": "C", "label": "しょうじん" },
+          { "value": "D", "label": "せいにん" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 12,
+        "kanji": "拒否",
+        "highlight": "拒否",
+        "meaning": "Refusal / Rejection",
+        "sentence": "彼は会社からの提案を拒否しました。",
+        "options": [
+          { "value": "A", "label": "きょひ" },
+          { "value": "B", "label": "きょび" },
+          { "value": "C", "label": "こひ" },
+          { "value": "D", "label": "きょうひ" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 13,
+        "kanji": "批判",
+        "highlight": "批判",
+        "meaning": "Criticism",
+        "sentence": "彼の意見に対して多くの人が批判しました。",
+        "options": [
+          { "value": "A", "label": "ひはん" },
+          { "value": "B", "label": "ひばん" },
+          { "value": "C", "label": "びはん" },
+          { "value": "D", "label": "ひなん" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 14,
+        "kanji": "傾向",
+        "highlight": "傾向",
+        "meaning": "Tendency / Trend",
+        "sentence": "最近、若者の間で読書をする人が増える傾向があります。",
+        "options": [
+          { "value": "A", "label": "けいこう" },
+          { "value": "B", "label": "けいごう" },
+          { "value": "C", "label": "きょうこう" },
+          { "value": "D", "label": "けこう" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 15,
+        "kanji": "克服",
+        "highlight": "克服",
+        "meaning": "Overcoming",
+        "sentence": "彼女は努力して困難を克服しました。",
+        "options": [
+          { "value": "A", "label": "こくふく" },
+          { "value": "B", "label": "こっぷく" },
+          { "value": "C", "label": "こくぶく" },
+          { "value": "D", "label": "こうふく" }
+        ],
+        "answer": "A"
+      }
+    ]
+  },
+  "4": {
+    "set": 4,
+    "questions": [
+      {
+        "id": 16,
+        "kanji": "著作権",
+        "highlight": "著作権",
+        "meaning": "Copyright",
+        "sentence": "インターネットにある画像にも著作権があります。",
+        "options": [
+          { "value": "A", "label": "ちょさくけん" },
+          { "value": "B", "label": "ちょさっけん" },
+          { "value": "C", "label": "しょさくけん" },
+          { "value": "D", "label": "ちょうさくけん" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 17,
+        "kanji": "貿易",
+        "highlight": "貿易",
+        "meaning": "Trade / Foreign Trade",
+        "sentence": "この国は外国との貿易が盛んです。",
+        "options": [
+          { "value": "A", "label": "ぼうえき" },
+          { "value": "B", "label": "ぼうやく" },
+          { "value": "C", "label": "むえき" },
+          { "value": "D", "label": "ぼうえっき" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 18,
+        "kanji": "需要",
+        "highlight": "需要",
+        "meaning": "Demand",
+        "sentence": "この商品は需要が高いため、よく売れています。",
+        "options": [
+          { "value": "A", "label": "じゅよう" },
+          { "value": "B", "label": "しゅよう" },
+          { "value": "C", "label": "じゅうよう" },
+          { "value": "D", "label": "じゅよ" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 19,
+        "kanji": "供給",
+        "highlight": "供給",
+        "meaning": "Supply / Provision",
+        "sentence": "電力の供給が不足している地域があります。",
+        "options": [
+          { "value": "A", "label": "きょうきゅう" },
+          { "value": "B", "label": "きょうきょう" },
+          { "value": "C", "label": "くきゅう" },
+          { "value": "D", "label": "きょきゅう" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 20,
+        "kanji": "雇用",
+        "highlight": "雇用",
+        "meaning": "Employment",
+        "sentence": "政府は若者の雇用を増やす政策を進めています。",
+        "options": [
+          { "value": "A", "label": "こよう" },
+          { "value": "B", "label": "こゆう" },
+          { "value": "C", "label": "こうよう" },
+          { "value": "D", "label": "ごよう" }
+        ],
+        "answer": "A"
+      }
+    ]
+  },
+  "5": {
+    "set": 5,
+    "questions": [
+      {
+        "id": 21,
+        "kanji": "遂行",
+        "highlight": "遂行",
+        "meaning": "Execution / Carrying out",
+        "sentence": "彼は与えられた任務を最後まで遂行しました。",
+        "options": [
+          { "value": "A", "label": "すいこう" },
+          { "value": "B", "label": "ついこう" },
+          { "value": "C", "label": "すいぎょう" },
+          { "value": "D", "label": "ずいこう" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 22,
+        "kanji": "徹底",
+        "highlight": "徹底",
+        "meaning": "Thoroughness / Thorough",
+        "sentence": "安全のために、ルールを徹底してください。",
+        "options": [
+          { "value": "A", "label": "てってい" },
+          { "value": "B", "label": "てつてい" },
+          { "value": "C", "label": "てって" },
+          { "value": "D", "label": "てつだい" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 23,
+        "kanji": "把握",
+        "highlight": "把握",
+        "meaning": "Grasp / Understanding",
+        "sentence": "状況を正しく把握してから行動しましょう。",
+        "options": [
+          { "value": "A", "label": "はあく" },
+          { "value": "B", "label": "はおく" },
+          { "value": "C", "label": "ばあく" },
+          { "value": "D", "label": "はくあく" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 24,
+        "kanji": "緩和",
+        "highlight": "緩和",
+        "meaning": "Relaxation / Mitigation",
+        "sentence": "政府は交通渋滞を緩和する対策を考えています。",
+        "options": [
+          { "value": "A", "label": "かんわ" },
+          { "value": "B", "label": "かんか" },
+          { "value": "C", "label": "ゆるわ" },
+          { "value": "D", "label": "かんは" }
+        ],
+        "answer": "A"
+      },
+      {
+        "id": 25,
+        "kanji": "促す",
+        "highlight": "促し",
+        "meaning": "To urge / To encourage",
+        "sentence": "先生は学生に早く帰るように促しました。",
+        "options": [
+          { "value": "A", "label": "うながす" },
+          { "value": "B", "label": "そくす" },
+          { "value": "C", "label": "うなかす" },
+          { "value": "D", "label": "おながす" }
+        ],
+        "answer": "A"
+      }
+    ]
+  }
+}
