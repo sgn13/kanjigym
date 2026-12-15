@@ -20,7 +20,7 @@ export const Hero = () => {
             </span>
           </div>
         )}
-        description="Perfect for beginners, JLPT learners, and daily life in Japan."
+        description="Perfect for JLPT learners preparing for the N5 to N1 exams. Practice with interactive quizzes."
       />
       <div className="mx-auto ">
         <div className="grid grid-cols-1 gap-8 text-left md:grid-cols-2 lg:grid-cols-2">
