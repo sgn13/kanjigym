@@ -49,3 +49,16 @@ local
 
 # vercel
 .vercel
+
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# OpenNext
+.open-next/
+
+# Cloudflare
+.wrangler/
