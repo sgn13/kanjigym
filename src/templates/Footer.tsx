@@ -6,7 +6,7 @@ import { Logo } from './Logo';
 
 export const Footer = () => {
   return (
-    <Section className="pb-8 pt-0">
+    <Section className="bg-slate-100 pb-8 pt-0">
       <footer className="">
         <div className="mx-auto max-w-7xl px-6 py-10">
 
@@ -14,12 +14,15 @@ export const Footer = () => {
 
             {/* Brand */}
             <div>
-              <Link
-                href="/"
-                className="text-2xl font-bold"
-              >
-                <Logo />
-              </Link>
+              <div className="w-min ">
+
+                <Link
+                  href="/"
+                  className="text-2xl font-bold"
+                >
+                  <Logo />
+                </Link>
+              </div>
 
               <p className="mt-3 text-sm ">
                 Practice Kanji by JLPT level with quizzes,
@@ -37,7 +40,7 @@ export const Footer = () => {
                 <li>
                   <Link
                     href="/jlpt/n5/kanji"
-                    className="hover:text-gray-700"
+                    className="hover:text-purple-800"
                   >
                     JLPT N5 Kanji
                   </Link>
@@ -46,7 +49,7 @@ export const Footer = () => {
                 <li>
                   <Link
                     href="/jlpt/n4/kanji"
-                    className="hover:text-gray-700"
+                    className="hover:text-purple-800"
                   >
                     JLPT N4 Kanji
                   </Link>
@@ -55,7 +58,7 @@ export const Footer = () => {
                 <li>
                   <Link
                     href="/jlpt/n3/kanji"
-                    className="hover:text-gray-700"
+                    className="hover:text-purple-800"
                   >
                     JLPT N3 Kanji
                   </Link>
@@ -64,7 +67,7 @@ export const Footer = () => {
                 <li>
                   <Link
                     href="/quiz"
-                    className="hover:text-gray-700"
+                    className="hover:text-purple-800"
                   >
                     Kanji Quiz
                   </Link>
@@ -82,7 +85,7 @@ export const Footer = () => {
                 <li>
                   <Link
                     href="/about"
-                    className="hover:text-gray-700"
+                    className="hover:text-purple-800"
                   >
                     About
                   </Link>
@@ -91,7 +94,7 @@ export const Footer = () => {
                 <li>
                   <Link
                     href="/#"
-                    className="hover:text-gray-700"
+                    className="hover:text-purple-800"
                   >
                     Privacy Policy
                   </Link>
@@ -100,7 +103,7 @@ export const Footer = () => {
                 <li>
                   <Link
                     href="/#"
-                    className="hover:text-gray-700"
+                    className="hover:text-purple-800"
                   >
                     Contact
                   </Link>
@@ -111,7 +114,7 @@ export const Footer = () => {
           </div>
 
           {/* Bottom */}
-          <div className="mt-10 border-t border-gray-700 pt-6 text-center text-sm text-gray-400">
+          <div className="mt-10 border-t border-gray-500 pt-6 text-center text-sm text-gray-500">
             ©
             {' '}
             {new Date().getFullYear()}

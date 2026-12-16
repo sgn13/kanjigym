@@ -11,7 +11,7 @@ export const CenteredFooter = (props: {
     <div className="flex flex-col items-center text-center">
       {props.logo}
 
-      <ul className="mt-4 flex gap-x-8 text-lg max-sm:flex-col [&_a:hover]:opacity-100 [&_a]:opacity-60">
+      <ul className="mt-4 flex gap-x-8 text-lg max-sm:flex-col [&_a:hover]:opacity-60 [&_a]:opacity-100">
         {props.children}
       </ul>
 

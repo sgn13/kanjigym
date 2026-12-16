@@ -1,81 +1,158 @@
-import { EnterIcon } from '@radix-ui/react-icons';
 import Link from 'next/link';
 
+import { Card } from '@/features/landing/Card';
 import { CenteredHero } from '@/features/landing/CenteredHero';
-import { CTABanner } from '@/features/landing/CTABanner';
 import { Section } from '@/features/landing/Section';
 
 import { Chibi } from './Chibi';
 
 export const Hero = () => {
+  const examDate1 = new Date('2027-07-04');
+  const examDate2 = new Date('2027-12-05');
+  const today = new Date();
+
+  const daysLeft1 = Math.ceil(
+    (examDate1.getTime()
+      - new Date(today.getFullYear(), today.getMonth(), today.getDate()).getTime())
+    / (1000 * 60 * 60 * 24),
+  );
+
+  const daysLeft2 = Math.ceil(
+    (examDate2.getTime()
+      - new Date(today.getFullYear(), today.getMonth(), today.getDate()).getTime())
+    / (1000 * 60 * 60 * 24),
+  );
+
   return (
     <Section className="py-16">
       <CenteredHero
         title={(
-          <div className=" flex items-end justify-center gap-4 text-[#131D2E]">
-            <Chibi />
+          <div className=" mt-8 flex items-end justify-center gap-4 text-[#131D2E]">
             <span>
+              Your
               {' '}
-              Kanji Gym
+              <span
+                className="text-[#CA16D7]"
+              >
+                JLPT
+              </span>
+              {' '}
+              Preparation Starts Here
+
             </span>
           </div>
         )}
-        description="Perfect for JLPT learners preparing for the N5 to N1 exams. Practice with interactive quizzes."
+        description="Practice kanji, vocabulary, and reading for JLPT N5–N1. Get exam-ready with interactive quizzes and focused practice."
       />
-      <div className="mx-auto ">
-        <div className="grid grid-cols-1 gap-8 text-left md:grid-cols-2 lg:grid-cols-2">
-          {[
-            {
-              id: 1,
-              type: 'kanji',
-              title: 'Kanji Reading',
-              description: 'Practice kanji reading',
-              link: '/kanji/reading',
-              active: true,
-            },
-            {
-              id: 2,
-              type: 'kanji',
-              title: 'Kanji Writing',
-              description: 'Practice kanji writing',
-              link: '/kanji/writing',
-              active: true,
-            },
-            // {
-            //   id: 10,
-            //   type: 'quiz',
-            //   title: 'Gym (Random)',
-            //   description: 'Practice kanji at your JLPT level',
-            //   link: '/quiz',
-            //   active: true,
-            // },
 
-          ]?.map((list, index) => {
-            return (
-              <Link
-                key={index}
-                href={list.link}
-              >
-                <div>
-                  <CTABanner
-                    title={`${list.title}`}
-                    description={`${list.description}`}
+      <div className="relative m-auto mb-4 mt-8 w-max rounded-xl bg-muted bg-gradient-to-br from-indigo-400 via-purple-400 to-pink-400 p-4 text-center ">
+        <div className="absolute left-[-64px] top-0">
 
-                  >
-                    <div className="mx-auto mt-4 flex flex-col items-center gap-2 text-center sm:w-4/5 md:w-2/3 lg:w-1/2">
-                      <EnterIcon className="text-white " width="24px" height="24px" />
-
-                    </div>
-
-                  </CTABanner>
-
-                </div>
-              </Link>
-
-            );
-          })}
-
+          <Chibi />
         </div>
+
+        <div className="  text-primary-foreground">
+          <b>{daysLeft1 - 1}</b>
+          {' '}
+          days left for JLPT
+          {' '}
+          <span className="rounded-xl bg-indigo-100 p-1 text-sm text-gray-700">
+            4
+            <sup>th</sup>
+            {' '}
+            Jul, 2027
+          </span>
+        </div>
+
+        {/* <div className="mt-6">{props.buttons}</div> */}
+      </div>
+
+      <div className="m-auto w-max rounded-xl bg-muted bg-gradient-to-br  p-2 text-center">
+        <div className="text-sm ">
+          <b>
+            {' '}
+            {daysLeft2 - 1}
+          </b>
+          {' '}
+          days left for JLPT  05
+          <sup>th</sup>
+          {' '}
+          Dec, 2027
+        </div>
+
+        {/* <div className="mt-6">{props.buttons}</div> */}
+      </div>
+
+      <div className="mt-16 gap-8 rounded-xl border px-8 py-16 text-left">
+        <div className="text-3xl font-medium ">
+          Set Practice for Exam
+        </div>
+
+        <div className="mt-2 text-lg ">
+          Practicing sets makes a good amount of gym
+        </div>
+        <div className="mx-auto mt-8">
+          <div className="grid grid-cols-1 gap-8 text-left md:grid-cols-2 lg:grid-cols-2">
+            {[
+              {
+                id: 1,
+                type: 'kanji',
+                title: 'Kanji Reading',
+                description: 'Practice kanji reading',
+                link: '/kanji/reading',
+                active: true,
+              },
+              {
+                id: 2,
+                type: 'kanji',
+                title: 'Kanji Writing',
+                description: 'Practice kanji writing',
+                link: '/kanji/writing',
+                active: true,
+              },
+              // {
+              //   id: 10,
+              //   type: 'quiz',
+              //   title: 'Gym (Random)',
+              //   description: 'Practice kanji at your JLPT level',
+              //   link: '/quiz',
+              //   active: true,
+              // },
+
+            ]?.map((list, index) => {
+              return (
+                <Link
+                  key={index}
+                  href={list.link}
+                >
+                  <div>
+                    <Card
+                      title={`${list.title}`}
+                      description={`${list.description}`}
+
+                    >
+                      <div className="mx-auto mt-4 flex flex-col  ">
+                        {/* <EnterIcon className=" " width="24px" height="24px" /> */}
+                        <div className="grid grid-cols-3 gap-4 text-left md:grid-cols-4 lg:grid-cols-5">
+                          <div className="rounded-md bg-yellow-100 p-2">N5</div>
+                          <div className="rounded-md bg-red-100 p-2">N4</div>
+                          <div className="rounded-md bg-green-100 p-2">N3</div>
+                          <div className="rounded-md bg-blue-100 p-2">N2</div>
+                          <div className="rounded-md bg-purple-100 p-2">N1</div>
+                        </div>
+                      </div>
+
+                    </Card>
+
+                  </div>
+                </Link>
+
+              );
+            })}
+
+          </div>
+        </div>
+
       </div>
 
     </Section>
