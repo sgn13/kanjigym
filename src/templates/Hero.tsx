@@ -1,6 +1,5 @@
 import Link from 'next/link';
 
-import { Card } from '@/features/landing/Card';
 import { CenteredHero } from '@/features/landing/CenteredHero';
 import { Section } from '@/features/landing/Section';
 
@@ -84,55 +83,179 @@ export const Hero = () => {
       </div>
 
       <div className="mt-16 gap-8 rounded-xl border px-8 py-16 text-left">
-        <div className="text-3xl font-medium ">
+        <div className="text-center text-3xl font-medium">
           Set Practice for Exam
         </div>
 
-        <div className="mt-2 text-lg ">
+        <div className="mt-2 text-center text-lg ">
           Practicing sets makes a good amount of gym
         </div>
         <div className="mx-auto mt-8">
-          <div className="grid grid-cols-1 gap-8 text-left md:grid-cols-2 lg:grid-cols-2">
+          <div className="grid grid-cols-1 gap-8 text-center md:grid-cols-2 lg:grid-cols-3">
             {[
               {
                 id: 1,
                 type: 'kanji',
+                level: 'N5',
+                rate: 'Beginner',
                 title: 'Kanji Reading',
+                bg_color: 'bg-green-400',
                 description: 'Practice kanji reading',
-                link: '/kanji/reading',
+                buttons: [
+                  {
+                    id: 1,
+                    title: 'Kanji reading sets',
+                    link: '/kanji/reading',
+
+                  },
+                  {
+                    id: 2,
+                    title: 'Kanji writing sets',
+                    link: '/kanji/writing',
+
+                  },
+                ],
                 active: true,
               },
               {
                 id: 2,
                 type: 'kanji',
+                level: 'N4',
+                rate: 'Elementary',
                 title: 'Kanji Writing',
+                bg_color: 'bg-blue-400',
                 description: 'Practice kanji writing',
-                link: '/kanji/writing',
+                buttons: [
+                  {
+                    id: 1,
+                    title: 'Kanji reading sets',
+                    link: '/kanji/reading',
+
+                  },
+                  {
+                    id: 2,
+                    title: 'Kanji writing sets',
+                    link: '/kanji/writing',
+
+                  },
+                ],
                 active: true,
               },
+              {
+                id: 3,
+                type: 'kanji',
+                level: 'N3',
+                rate: 'Intermediate',
+                title: 'Kanji Reading',
+                bg_color: 'bg-orange-400',
+                description: 'Practice kanji reading',
+                buttons: [
+                  {
+                    id: 1,
+                    title: 'Kanji reading sets',
+                    link: '/kanji/reading',
+
+                  },
+                  {
+                    id: 2,
+                    title: 'Kanji writing sets',
+                    link: '/kanji/writing',
+
+                  },
+                ],
+                active: true,
+              },
+              {
+                id: 4,
+                type: 'kanji',
+                level: 'N2',
+                rate: 'Advanced',
+                title: 'Kanji Writing',
+                bg_color: 'bg-purple-400',
+                description: 'Practice kanji writing',
+                buttons: [
+                  {
+                    id: 1,
+                    title: 'Kanji reading sets',
+                    link: '/kanji/reading',
+
+                  },
+                  {
+                    id: 2,
+                    title: 'Kanji writing sets',
+                    link: '/kanji/writing',
+
+                  },
+                ],
+                active: true,
+              },
+              {
+                id: 5,
+                type: 'kanji',
+                level: 'N1',
+                rate: 'Native',
+                title: 'Kanji Reading',
+                bg_color: 'bg-red-400',
+                description: 'Practice kanji reading',
+                buttons: [
+                  {
+                    id: 1,
+                    title: 'Kanji reading sets',
+                    link: '/kanji/reading',
+
+                  },
+                  {
+                    id: 2,
+                    title: 'Kanji writing sets',
+                    link: '/kanji/writing',
+
+                  },
+                ],
+                active: true,
+              },
+
               // {
               //   id: 10,
               //   type: 'quiz',
               //   title: 'Gym (Random)',
               //   description: 'Practice kanji at your JLPT level',
-              //   link: '/quiz',
               //   active: true,
               // },
 
             ]?.map((list, index) => {
+              //   link: '/quiz',
+
               return (
-                <Link
-                  key={index}
-                  href={list.link}
-                >
-                  <div>
-                    <Card
+                <div key={index}>
+                  <div className="rounded-xl bg-slate-100 px-4 py-8 ">
+                    <div className={`rounded-md ${list.bg_color} m-auto w-max p-2  text-2xl font-bold text-white`}>
+                      {list.level}
+                    </div>
+
+                    <div className="mt-2">
+                      {list.rate}
+                    </div>
+                    {/* <div className="mt-6">{props.buttons}</div> */}
+                    <div className="mt-4 grid gap-2">
+
+                      {
+                        list.buttons.map(buttonList => (
+                          <div key={buttonList.id}>
+                            <Link key={list.id} href={`${buttonList.link}`}>
+                              <div className="cursor-pointer underline hover:text-purple-600">{buttonList.title}</div>
+                            </Link>
+                          </div>
+                        ))
+                      }
+                    </div>
+                  </div>
+
+                  {/* <Card
                       title={`${list.title}`}
                       description={`${list.description}`}
 
                     >
                       <div className="mx-auto mt-4 flex flex-col  ">
-                        {/* <EnterIcon className=" " width="24px" height="24px" /> */}
                         <div className="grid grid-cols-3 gap-4 text-left md:grid-cols-4 lg:grid-cols-5">
                           <div className="rounded-md bg-yellow-100 p-2">N5</div>
                           <div className="rounded-md bg-red-100 p-2">N4</div>
@@ -142,10 +265,9 @@ export const Hero = () => {
                         </div>
                       </div>
 
-                    </Card>
+                    </Card> */}
 
-                  </div>
-                </Link>
+                </div>
 
               );
             })}
