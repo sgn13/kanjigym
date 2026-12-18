@@ -99,7 +99,7 @@ const IndexPage = async (props: Props) => {
                               return (
                                 <div
                                   key={idx}
-                                  className="cursor-pointer transition hover:text-purple-600"
+                                  className={`cursor-pointer transition hover:text-purple-600 ${set === String(testSet.id) && buttonList.section === 'writing' ? 'text-purple-600' : ''}`}
                                 >
                                   <Link href={`/quiz/kanji/${foundLevelObj.level}/${buttonList.section}/${testSet.id}`}>
                                     <div className=" justify-between gap-2 underline">
