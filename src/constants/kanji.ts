@@ -87,3 +87,136 @@ export const testSets = [
     active: false,
   },
 ];
+
+export const kanjiLevels = [
+  {
+    id: 1,
+    type: 'kanji',
+    level: 'n5',
+    rate: 'Beginner',
+    title: 'Kanji Reading',
+    bg_color: 'bg-green-400',
+    description: 'Practice kanji reading',
+    buttons: [
+      {
+        id: 1,
+        title: 'Kanji reading sets',
+        link: '/kanji/reading',
+        section: 'reading',
+
+      },
+      {
+        id: 2,
+        title: 'Kanji writing sets',
+        link: '/kanji/writing',
+        section: 'writing',
+
+      },
+    ],
+    active: true,
+  },
+  {
+    id: 2,
+    type: 'kanji',
+    level: 'n4',
+    rate: 'Elementary',
+    title: 'Kanji Writing',
+    bg_color: 'bg-blue-400',
+    description: 'Practice kanji writing',
+    buttons: [
+      {
+        id: 1,
+        title: 'Kanji reading sets',
+        link: '/kanji/reading',
+        section: 'reading',
+
+      },
+      {
+        id: 2,
+        title: 'Kanji writing sets',
+        link: '/kanji/writing',
+        section: 'writing',
+
+      },
+    ],
+    active: true,
+  },
+  {
+    id: 3,
+    type: 'kanji',
+    level: 'n3',
+    rate: 'Intermediate',
+    title: 'Kanji Reading',
+    bg_color: 'bg-orange-400',
+    description: 'Practice kanji reading',
+    buttons: [
+      {
+        id: 1,
+        title: 'Kanji reading sets',
+        link: '/kanji/reading',
+        section: 'reading',
+
+      },
+      {
+        id: 2,
+        title: 'Kanji writing sets',
+        link: '/kanji/writing',
+        section: 'writing',
+
+      },
+    ],
+    active: true,
+  },
+  {
+    id: 4,
+    type: 'kanji',
+    level: 'n2',
+    rate: 'Advanced',
+    title: 'Kanji Writing',
+    bg_color: 'bg-purple-400',
+    description: 'Practice kanji writing',
+    buttons: [
+      {
+        id: 1,
+        title: 'Kanji reading sets',
+        link: '/kanji/reading',
+        section: 'reading',
+
+      },
+      {
+        id: 2,
+        title: 'Kanji writing sets',
+        link: '/kanji/writing',
+        section: 'writing',
+
+      },
+    ],
+    active: true,
+  },
+  {
+    id: 5,
+    type: 'kanji',
+    level: 'n1',
+    rate: 'Native',
+    title: 'Kanji Reading',
+    bg_color: 'bg-red-400',
+    description: 'Practice kanji reading',
+    buttons: [
+      {
+        id: 1,
+        title: 'Kanji reading sets',
+        link: '/kanji/reading',
+        section: 'reading',
+
+      },
+      {
+        id: 2,
+        title: 'Kanji writing sets',
+        link: '/kanji/writing',
+        section: 'writing',
+
+      },
+    ],
+    active: true,
+  },
+];
