@@ -17,37 +17,9 @@ import { Logo } from './Logo';
 export const Navbar = () => {
   const t = useTranslations('Navbar');
   const pathname = usePathname();
-  // const [userData, setUserData] = useState<User | null>(null);
-
-  // useEffect(() => {
-  //   async function getUser() {
-  //     const {
-  //       data: { user },
-  //     } = await supabase.auth.getUser();
-  //     setUserData(user);
-  //   }
-  //   getUser();
-  // }, []);
-
-  // const [highScore, setHighScore] = useState('0');
-
-  // useEffect(() => {
-  //   setHighScore(localStorage.getItem('highscore') || '0');
-  // }, []);
-
-  // const handleLogout = async () => {
-  //   const { error } = await supabase.auth.signOut();
-
-  //   if (error) {
-  //     console.error('Logout failed:', error.message);
-  //     return;
-  //   }
-
-  //   window.location.href = '/login';
-  // };
 
   return (
-    <Section className="px-3 py-6">
+    <Section className="sticky top-0 z-50 bg-white px-3 py-6">
       <CenteredMenu
         logo={<Logo />}
         rightMenu={(
@@ -100,48 +72,7 @@ export const Navbar = () => {
             Gym
           </Link>
         </li>
-        {/* {
-          userData
-            ? (
-                <li>
-                  <button
-                    type="button"
-                    onClick={handleLogout}
-                    className="w-full text-left"
-                  >
 
-                    <EnterIcon width="20px" height="20px" />
-
-                  </button>
-                </li>
-              )
-            : (
-                <li>
-                  <Link
-                    href="/login"
-                    className={`${['/login', 'register']?.includes(pathname) ? `font-bold text-[#ca15d7]` : ''}`}
-                  >
-                    Login/Register
-                  </Link>
-                </li>
-              )
-        } */}
-
-        {/* <li>
-          <Link href="/phrases" className={`${pathname=='/phrases'? `text-[#ca15d7] font-bold`:''}`}>Phrases</Link>
-        </li>
-
-        <li>
-          <Link href="/vocabulary" className={`${pathname=='/vocabulary'? `text-[#ca15d7] font-bold`:''}`}>Vocabulary</Link>
-        </li>
-
-        <li>
-          <Link href="/grammar" className={`${pathname=='/grammar'? `text-[#ca15d7] font-bold`:''}`}>Grammar</Link>
-        </li> */}
-        {/* <li>
-          High Score:
-          {highScore || '0'}
-        </li> */}
       </CenteredMenu>
     </Section>
   );

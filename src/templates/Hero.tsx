@@ -59,7 +59,7 @@ export const Hero = () => {
               {
                 id: 1,
                 type: 'kanji',
-                level: 'N5',
+                level: 'n5',
                 rate: 'Beginner',
                 title: 'Kanji Reading',
                 bg_color: 'bg-green-400',
@@ -83,7 +83,7 @@ export const Hero = () => {
               {
                 id: 2,
                 type: 'kanji',
-                level: 'N4',
+                level: 'n4',
                 rate: 'Elementary',
                 title: 'Kanji Writing',
                 bg_color: 'bg-blue-400',
@@ -107,7 +107,7 @@ export const Hero = () => {
               {
                 id: 3,
                 type: 'kanji',
-                level: 'N3',
+                level: 'n3',
                 rate: 'Intermediate',
                 title: 'Kanji Reading',
                 bg_color: 'bg-orange-400',
@@ -131,7 +131,7 @@ export const Hero = () => {
               {
                 id: 4,
                 type: 'kanji',
-                level: 'N2',
+                level: 'n2',
                 rate: 'Advanced',
                 title: 'Kanji Writing',
                 bg_color: 'bg-purple-400',
@@ -155,7 +155,7 @@ export const Hero = () => {
               {
                 id: 5,
                 type: 'kanji',
-                level: 'N1',
+                level: 'n1',
                 rate: 'Native',
                 title: 'Kanji Reading',
                 bg_color: 'bg-red-400',
@@ -191,7 +191,7 @@ export const Hero = () => {
               return (
                 <div key={index}>
                   <div className="rounded-xl bg-slate-100 px-4 py-8 ">
-                    <div className={`rounded-md ${list.bg_color} m-auto w-max p-2  text-2xl font-bold text-white`}>
+                    <div className={`rounded-md ${list.bg_color} m-auto w-max p-2  text-2xl font-bold capitalize text-white`}>
                       {list.level}
                     </div>
 
@@ -204,12 +204,14 @@ export const Hero = () => {
                       {
                         list.buttons.map(buttonList => (
                           <div key={buttonList.id}>
-                            <Link key={list.id} href={`${buttonList.link}`}>
-                              <div className="cursor-pointer underline hover:text-purple-600">{buttonList.title}</div>
-                            </Link>
+                            <div className="">{buttonList.title}</div>
                           </div>
                         ))
                       }
+                      <Link key={list.id} href={`kanji/sets/?level=${list.level}`} className="cursor-pointer underline hover:text-purple-600">
+                        <div>Practice</div>
+                      </Link>
+
                     </div>
                   </div>
 
