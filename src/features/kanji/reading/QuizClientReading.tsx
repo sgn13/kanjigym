@@ -48,7 +48,7 @@ export default function QuizClientReading({ questions }: Props) {
   return (
     <div className="flex flex-col gap-4">
       {questions.map((question, index) => (
-        <div key={question.id} className="mb-2 rounded-lg bg-card p-4">
+        <div key={question.id} className="mb-2 rounded-lg bg-card py-4">
           <div className="mb-3">
             <span className="mr-2 bg-fuchsia-600 px-4  text-white">
 
@@ -60,7 +60,7 @@ export default function QuizClientReading({ questions }: Props) {
               <span key={index} className="text-xl">
                 {part}
                 {index < arr.length - 1 && (
-                  <span className="font-semibold  underline">
+                  <span className="font-semibold  underline underline-offset-4">
                     {question.highlight}
                   </span>
                 )}

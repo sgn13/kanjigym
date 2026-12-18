@@ -43,7 +43,7 @@ const IndexPage = () => {
                                   className="cursor-pointer text-center transition hover:text-purple-600"
                                 >
                                   <Link href={`/quiz/kanji/${list.level}/reading/${testSet.id}`}>
-                                    <div className=" justify-between gap-2 underline">
+                                    <div className=" justify-between gap-2 underline underline-offset-4">
                                       {/* <div className="relative inline-block"></div> */}
 
                                       <div>

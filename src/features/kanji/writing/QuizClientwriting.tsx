@@ -60,7 +60,7 @@ export default function QuizClientWriting({ questions }: Props) {
               <span key={index} className="text-xl">
                 {part}
                 {index < arr.length - 1 && (
-                  <span className="font-semibold  underline">
+                  <span className="font-semibold  underline underline-offset-4">
                     {question.highlight}
                   </span>
                 )}
