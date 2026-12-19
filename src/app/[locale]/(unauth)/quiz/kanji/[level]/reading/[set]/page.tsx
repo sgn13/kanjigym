@@ -38,17 +38,10 @@ const IndexPage = async (props: Props) => {
 
   const levelData = kanjiReadingData[level as keyof typeof kanjiReadingData] || [];
 
-  // const searchParams = useSearchParams();
-
-  // const level = searchParams.get('level') || 'n5';
-
   const foundLevelObj = kanjiLevels?.find(list => list.level === level);
-
-  // const questionCount = Number(props.searchParams.questions) || 5;
 
   return (
     <>
-      {/* <DemoBanner /> */}
       <Navbar />
       <Section>
         {/* <CenteredHero
@@ -108,8 +101,6 @@ const IndexPage = async (props: Props) => {
                                 >
                                   <Link href={`/quiz/kanji/${foundLevelObj.level}/${buttonList.section}/${testSet.id}`}>
                                     <div className=" justify-between gap-2 underline">
-                                      {/* <div className="relative inline-block"></div> */}
-
                                       <div>
                                         <span className="capitalize">
                                           {testSet.label}
