@@ -40,11 +40,8 @@ const IndexPage = async (props: Props) => {
 
   const foundLevelObj = kanjiLevels?.find(list => list.level === level);
 
-  // const questionCount = Number(props.searchParams.questions) || 5;
-
   return (
     <>
-      {/* <DemoBanner /> */}
       <Navbar />
       <Section>
         {/* <CenteredHero
@@ -70,7 +67,6 @@ const IndexPage = async (props: Props) => {
               {set}
             </div>
             <QuizClientReading
-              // questions={levelData?.[Number(set)]?.questions || []}
               questions={levelData?.[set as keyof typeof levelData]?.questions || []}
 
             />
@@ -145,7 +141,6 @@ const IndexPage = async (props: Props) => {
                     <div className="mt-2">
                       {list.rate}
                     </div>
-                    {/* <div className="mt-6">{props.buttons}</div> */}
                     <div className="mt-4 grid gap-2">
 
                       {
