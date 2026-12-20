@@ -1,5 +1,6 @@
 import Link from 'next/link';
 
+import { kanjiLevels } from '@/constants/kanji';
 import { CenteredHero } from '@/features/landing/CenteredHero';
 import JlptCounter from '@/features/landing/JlptCountdown';
 import { Section } from '@/features/landing/Section';
@@ -23,6 +24,7 @@ export const Hero = () => {
 
   return (
     <Section className="py-16">
+
       <CenteredHero
         title={(
           <div className=" mt-8 flex items-end justify-center gap-4 text-[#131D2E]">
@@ -55,137 +57,7 @@ export const Hero = () => {
         </div>
         <div className="mx-auto mt-8">
           <div className="grid grid-cols-1 gap-8 text-center md:grid-cols-2 lg:grid-cols-3">
-            {[
-              {
-                id: 1,
-                type: 'kanji',
-                level: 'n5',
-                rate: 'Beginner',
-                title: 'Kanji Reading',
-                bg_color: 'bg-green-400',
-                description: 'Practice kanji reading',
-                buttons: [
-                  {
-                    id: 1,
-                    title: 'Kanji reading sets',
-                    link: '/kanji/reading',
-
-                  },
-                  {
-                    id: 2,
-                    title: 'Kanji writing sets',
-                    link: '/kanji/writing',
-
-                  },
-                ],
-                active: true,
-              },
-              {
-                id: 2,
-                type: 'kanji',
-                level: 'n4',
-                rate: 'Elementary',
-                title: 'Kanji Writing',
-                bg_color: 'bg-blue-400',
-                description: 'Practice kanji writing',
-                buttons: [
-                  {
-                    id: 1,
-                    title: 'Kanji reading sets',
-                    link: '/kanji/reading',
-
-                  },
-                  {
-                    id: 2,
-                    title: 'Kanji writing sets',
-                    link: '/kanji/writing',
-
-                  },
-                ],
-                active: true,
-              },
-              {
-                id: 3,
-                type: 'kanji',
-                level: 'n3',
-                rate: 'Intermediate',
-                title: 'Kanji Reading',
-                bg_color: 'bg-orange-400',
-                description: 'Practice kanji reading',
-                buttons: [
-                  {
-                    id: 1,
-                    title: 'Kanji reading sets',
-                    link: '/kanji/reading',
-
-                  },
-                  {
-                    id: 2,
-                    title: 'Kanji writing sets',
-                    link: '/kanji/writing',
-
-                  },
-                ],
-                active: true,
-              },
-              {
-                id: 4,
-                type: 'kanji',
-                level: 'n2',
-                rate: 'Advanced',
-                title: 'Kanji Writing',
-                bg_color: 'bg-purple-400',
-                description: 'Practice kanji writing',
-                buttons: [
-                  {
-                    id: 1,
-                    title: 'Kanji reading sets',
-                    link: '/kanji/reading',
-
-                  },
-                  {
-                    id: 2,
-                    title: 'Kanji writing sets',
-                    link: '/kanji/writing',
-
-                  },
-                ],
-                active: true,
-              },
-              {
-                id: 5,
-                type: 'kanji',
-                level: 'n1',
-                rate: 'Native',
-                title: 'Kanji Reading',
-                bg_color: 'bg-red-400',
-                description: 'Practice kanji reading',
-                buttons: [
-                  {
-                    id: 1,
-                    title: 'Kanji reading sets',
-                    link: '/kanji/reading',
-
-                  },
-                  {
-                    id: 2,
-                    title: 'Kanji writing sets',
-                    link: '/kanji/writing',
-
-                  },
-                ],
-                active: true,
-              },
-
-              // {
-              //   id: 10,
-              //   type: 'quiz',
-              //   title: 'Gym (Random)',
-              //   description: 'Practice kanji at your JLPT level',
-              //   active: true,
-              // },
-
-            ]?.map((list, index) => {
+            {kanjiLevels?.map((list, index) => {
               //   link: '/quiz',
 
               return (
