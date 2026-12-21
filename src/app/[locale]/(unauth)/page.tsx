@@ -3,6 +3,7 @@ import { getTranslations, unstable_setRequestLocale } from 'next-intl/server';
 
 import { Footer } from '@/templates/Footer';
 import { Hero } from '@/templates/Hero';
+import { DailyKanji } from '@/templates/home/DailyKanji';
 import { FinalAction } from '@/templates/home/FinalAction';
 import { Mechanism } from '@/templates/home/Mechanism';
 import { KanjiTabHome } from '@/templates/KanjiTabHome';
@@ -28,6 +29,7 @@ const IndexPage = (props: { params: { locale: string } }) => {
       <Navbar />
       <Hero />
       <KanjiTabHome />
+      <DailyKanji />
       <Mechanism />
       <FinalAction />
       <Footer />
