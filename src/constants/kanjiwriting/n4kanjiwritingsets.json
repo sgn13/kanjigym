@@ -26,7 +26,7 @@
           { "value": "A", "label": "住者" },
           { "value": "B", "label": "住書" },
           { "value": "C", "label": "住所" },
-          { "value": "D", "label": "住所" }
+          { "value": "D", "label": "所者" }
         ],
         "answer": "C"
       },
