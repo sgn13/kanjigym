@@ -51,11 +51,13 @@ export const KanjiTabHome = () => {
                         )
                       : (
                           <div className="pt-4 text-lg text-muted-foreground">
-                            <div className="grid grid-cols-4  gap-8 py-8 text-left md:grid-cols-6 lg:grid-cols-8">
-                              {levelData?.slice(0, 16)?.map((levelList) => {
+                            <div className="grid grid-cols-4  gap-8 py-8 text-left md:grid-cols-6 lg:grid-cols-6">
+                              {levelData?.slice(0, 18)?.map((levelList) => {
                                 return (
                                   <Link key={levelList.id} href={`/jlpt/${list.level}/kanji/${levelList.kanji}`}>
-                                    <FeatureCard title="" icon={levelList.kanji} />
+                                    <FeatureCard title="" icon={levelList.kanji}>
+                                      <div className="text-center text-xs capitalize">{levelList.meaning.split(/[,;]/)?.[0]}</div>
+                                    </FeatureCard>
                                   </Link>
                                 );
                               })}
