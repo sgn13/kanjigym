@@ -70,13 +70,18 @@ export const Hero = () => {
                     <div className="mt-2">
                       {list.rate}
                     </div>
+                    <div>
+                      <span className="rounded-full bg-purple-200 p-1 text-sm">{list.set_label}</span>
+
+                    </div>
                     {/* <div className="mt-6">{props.buttons}</div> */}
                     <div className="mt-4 grid gap-2">
 
                       {
                         list.buttons.map(buttonList => (
                           <div key={buttonList.id}>
-                            <div className="">{buttonList.title}</div>
+                            <div className="inline">{buttonList.title}</div>
+                            {' '}
                           </div>
                         ))
                       }

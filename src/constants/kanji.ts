@@ -97,6 +97,7 @@ export const kanjiLevels = [
     title: 'Kanji Reading',
     bg_color: 'bg-green-400',
     description: 'Practice kanji reading',
+    set_label: '5 sets',
     buttons: [
       {
         id: 1,
@@ -123,6 +124,7 @@ export const kanjiLevels = [
     title: 'Kanji Writing',
     bg_color: 'bg-blue-400',
     description: 'Practice kanji writing',
+    set_label: '5 sets',
     buttons: [
       {
         id: 1,
@@ -149,6 +151,7 @@ export const kanjiLevels = [
     title: 'Kanji Reading',
     bg_color: 'bg-orange-400',
     description: 'Practice kanji reading',
+    set_label: '5 sets',
     buttons: [
       {
         id: 1,
@@ -175,6 +178,7 @@ export const kanjiLevels = [
     title: 'Kanji Writing',
     bg_color: 'bg-purple-400',
     description: 'Practice kanji writing',
+    set_label: '5 sets',
     buttons: [
       {
         id: 1,
@@ -201,6 +205,7 @@ export const kanjiLevels = [
     title: 'Kanji Reading',
     bg_color: 'bg-red-400',
     description: 'Practice kanji reading',
+    set_label: '5 sets',
     buttons: [
       {
         id: 1,
