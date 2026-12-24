@@ -51,7 +51,7 @@ const IndexPage = async (props: { params: { locale: string; level: string } }) =
                     >
                       <Tabs.Trigger
                         value={list.level}
-                        className="rounded-md px-5 py-2 text-sm font-medium capitalize text-gray-600 transition hover:bg-white data-[state=active]:bg-purple-500 data-[state=active]:text-white data-[state=active]:shadow"
+                        className="rounded-md px-5 py-2 text-sm font-medium capitalize text-gray-600 transition hover:bg-white data-[state=active]:bg-[#ca15d7] data-[state=active]:text-white data-[state=active]:shadow"
                       >
                         {list.level}
                       </Tabs.Trigger>
@@ -96,21 +96,21 @@ const IndexPage = async (props: { params: { locale: string; level: string } }) =
                 <Tabs.Trigger
 
                   value="normal"
-                  className="rounded-md px-5 py-2 text-sm font-medium capitalize text-gray-600 transition hover:bg-white data-[state=active]:bg-purple-500 data-[state=active]:text-white data-[state=active]:shadow"
+                  className="rounded-md px-5 py-2 text-sm font-medium capitalize text-gray-600 transition hover:bg-white data-[state=active]:bg-[#ca15d7] data-[state=active]:text-white data-[state=active]:shadow"
                 >
                   Normal
                 </Tabs.Trigger>
                 <Tabs.Trigger
 
                   value="detail"
-                  className="rounded-md px-5 py-2 text-sm font-medium capitalize text-gray-600 transition hover:bg-white data-[state=active]:bg-purple-500 data-[state=active]:text-white data-[state=active]:shadow"
+                  className="rounded-md px-5 py-2 text-sm font-medium capitalize text-gray-600 transition hover:bg-white data-[state=active]:bg-[#ca15d7] data-[state=active]:text-white data-[state=active]:shadow"
                 >
                   Detail
                 </Tabs.Trigger>
                 <Tabs.Trigger
 
                   value="meaning"
-                  className="rounded-md px-5 py-2 text-sm font-medium capitalize text-gray-600 transition hover:bg-white data-[state=active]:bg-purple-500 data-[state=active]:text-white data-[state=active]:shadow"
+                  className="rounded-md px-5 py-2 text-sm font-medium capitalize text-gray-600 transition hover:bg-white data-[state=active]:bg-[#ca15d7] data-[state=active]:text-white data-[state=active]:shadow"
                 >
                   Meaning
                 </Tabs.Trigger>
@@ -139,7 +139,7 @@ const IndexPage = async (props: { params: { locale: string; level: string } }) =
                         return (
                           <Link key={list.id} href={`/jlpt/${level}/kanji/${list.kanji}`}>
                             <div className="rounded-xl border border-border bg-card p-4 text-[16px]">
-                              <div className="text-[24px] font-bold text-[#363636]">
+                              <div className="text-[24px] font-bold text-[#363636] ">
                                 {list.kanji}
                               </div>
 

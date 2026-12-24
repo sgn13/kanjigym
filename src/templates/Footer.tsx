@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { FaFacebook, FaTiktok } from 'react-icons/fa6';
 
 import { Section } from '@/features/landing/Section';
 
@@ -10,7 +11,7 @@ export const Footer = () => {
       <footer className="">
         <div className="mx-auto max-w-7xl px-6 py-10">
 
-          <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
+          <div className="grid grid-cols-1 gap-8 md:grid-cols-4">
 
             {/* Brand */}
             <div>
@@ -108,6 +109,42 @@ export const Footer = () => {
                     Contact
                   </Link>
                 </li>
+              </ul>
+            </div>
+            <div>
+              <h3 className="mb-4 font-semibold">
+                Follow us on
+              </h3>
+
+              <ul className="space-y-2 text-sm ">
+                <li>
+                  <div className="flex items-center gap-4">
+                    <a
+                      href="https://www.facebook.com/profile.php?id=61597605077619"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="Facebook"
+                    >
+                      <FaFacebook
+                        size={26}
+                        className="text-[#0866FF] hover:opacity-75"
+                      />
+                    </a>
+
+                    <a
+                      href="https://www.tiktok.com/@kanjigym"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="TikTok"
+                    >
+                      <FaTiktok
+                        size={24}
+                        className="text-black hover:opacity-75"
+                      />
+                    </a>
+                  </div>
+                </li>
+
               </ul>
             </div>
 

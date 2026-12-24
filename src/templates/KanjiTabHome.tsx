@@ -15,7 +15,7 @@ export const KanjiTabHome = () => {
           defaultValue="n5"
           className="w-full "
         >
-          <div className="pb-8 text-center text-5xl font-bold tracking-tight ">
+          <div className="pb-8 text-center text-4xl font-semibold tracking-tight ">
             Kanji
           </div>
           <Tabs.List className="flex justify-center gap-2 rounded-lg  p-1">
@@ -25,7 +25,7 @@ export const KanjiTabHome = () => {
                   <Tabs.Trigger
                     key={list.id}
                     value={list.level}
-                    className="rounded-md px-5 py-2 text-sm font-medium capitalize text-gray-600 transition hover:bg-white data-[state=active]:bg-purple-500 data-[state=active]:text-white data-[state=active]:shadow"
+                    className="rounded-md px-5 py-2 text-sm font-medium capitalize text-gray-600 transition hover:bg-white data-[state=active]:bg-[#ca15d7] data-[state=active]:text-white data-[state=active]:shadow"
                   >
                     {list.level}
                   </Tabs.Trigger>

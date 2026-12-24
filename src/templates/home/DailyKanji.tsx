@@ -6,17 +6,17 @@ export const DailyKanji = () => {
   return (
 
     <Section className="py-16">
-      <div className="pb-16 text-center text-5xl font-bold tracking-tight ">
+      <div className="pb-16 text-center text-4xl font-semibold tracking-tight ">
         Daily Kanji
       </div>
       <div className="grid  gap-8  md:grid-cols-2 lg:grid-cols-12">
 
-        <div className="col-span-5 rounded-xl bg-[#CA16D7] px-4 py-8 text-center text-white">
+        <div className="col-span-5 rounded-xl bg-slate-100 px-4 py-8 text-center ">
           <div className="m-auto  w-max rounded-md p-2  text-9xl  capitalize ">
             {daily_kanji?.kanji?.kanji}
           </div>
 
-          <div className="mt-4 text-xl font-semibold">
+          <div className="m-auto mt-4 w-max rounded-lg bg-[#CA16D7] px-2 py-1 text-xl font-semibold capitalize text-white">
             {daily_kanji?.kanji?.meaning}
 
             {' '}
@@ -26,10 +26,8 @@ export const DailyKanji = () => {
 
         <div className="col-span-7 rounded-xl bg-slate-100 px-4 py-8">
 
-          <div className="">
-            <div className="font-semibold">
-              Readings
-            </div>
+          <div className=" text-sm">
+
             <div>
               Onyomi:
               {' '}
@@ -49,11 +47,11 @@ export const DailyKanji = () => {
 
             <div>
               <div className="font-semibold">
-                Example word
+                Example
               </div>
               {daily_kanji?.kanji?.examples?.map((exampleList, index) => {
                 return (
-                  <div key={index} className="flex gap-4 text-[18px]">
+                  <div key={index} className="flex gap-2 text-sm">
                     <span>
                       <b>
                         {exampleList?.word}

@@ -4,7 +4,7 @@ export const Mechanism = () => {
   return (
 
     <Section className="py-16">
-      <div className="pb-16 text-center text-5xl font-bold tracking-tight ">
+      <div className="pb-16 text-center text-4xl font-semibold tracking-tight ">
         How it works ?
       </div>
       <div className="grid  gap-8 text-center md:grid-cols-2 lg:grid-cols-3">
@@ -37,7 +37,7 @@ export const Mechanism = () => {
 
           return (
             <div key={index}>
-              <div className={`rounded-xl bg-slate-100 px-4 py-8 ${list.id === 2 ? 'mt-16' : list.id === 3 ? 'mt-32' : ''}`}>
+              <div className="rounded-xl bg-slate-100 px-4 py-8">
                 <div className={`rounded-md ${list.bg_color} m-auto w-max p-2  text-2xl font-bold capitalize text-white`}>
                   {list.step}
                 </div>
@@ -46,7 +46,7 @@ export const Mechanism = () => {
                   {list.title}
                 </div>
                 {/* <div className="mt-6">{props.buttons}</div> */}
-                <div className="mt-2 grid gap-2">
+                <div className="mt-2 grid gap-2 ">
 
                   <div>{list.description}</div>
 
