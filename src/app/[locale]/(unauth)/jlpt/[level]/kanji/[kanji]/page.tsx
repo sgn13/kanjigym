@@ -77,9 +77,9 @@ const IndexPage = async (props: { params: { locale: string; level: string;kanji:
               {selectedKanji?.meaning || '-'}
             </div>
 
-            <div className="flex flex-col gap-2">
+            <div className="flex flex-col gap-2 text-sm">
               <div className="flex items-center">
-                <div className="bg-blue-200 p-1">
+                <div className="">
 
                   Onyomi  :
                 </div>
@@ -87,7 +87,7 @@ const IndexPage = async (props: { params: { locale: string; level: string;kanji:
                 {selectedKanji?.onyomi?.join(', ') || '-'}
               </div>
               <div className="flex items-center">
-                <div className="bg-orange-200 p-1">
+                <div className="">
 
                   Kunyomi  :
                 </div>
@@ -95,7 +95,7 @@ const IndexPage = async (props: { params: { locale: string; level: string;kanji:
                 {selectedKanji?.kunyomi?.join(', ') || '-'}
               </div>
             </div>
-            <div className="py-4">
+            <div className="py-4 text-sm">
 
               <div>
                 Examples:
@@ -104,7 +104,7 @@ const IndexPage = async (props: { params: { locale: string; level: string;kanji:
 
                 {selectedKanji?.examples?.map((exampleList, index) => {
                   return (
-                    <div key={index} className="flex gap-4 text-[18px]">
+                    <div key={index} className="mb-2 flex gap-4">
                       <span>
                         <b>
                           {exampleList?.word}

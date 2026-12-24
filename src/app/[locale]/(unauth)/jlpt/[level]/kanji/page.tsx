@@ -107,6 +107,13 @@ const IndexPage = async (props: { params: { locale: string; level: string } }) =
                 >
                   Detail
                 </Tabs.Trigger>
+                <Tabs.Trigger
+
+                  value="meaning"
+                  className="rounded-md px-5 py-2 text-sm font-medium capitalize text-gray-600 transition hover:bg-white data-[state=active]:bg-purple-500 data-[state=active]:text-white data-[state=active]:shadow"
+                >
+                  Meaning
+                </Tabs.Trigger>
               </Tabs.List>
 
               <div className="mt-6 text-center">
@@ -132,29 +139,25 @@ const IndexPage = async (props: { params: { locale: string; level: string } }) =
                         return (
                           <Link key={list.id} href={`/jlpt/${level}/kanji/${list.kanji}`}>
                             <div className="rounded-xl border border-border bg-card p-4 text-[16px]">
-                              <div className="text-[36px] font-bold text-[#ca15d7]">
+                              <div className="text-[24px] font-bold text-[#363636]">
                                 {list.kanji}
                               </div>
 
-                              <div className="py-4">
-                                Meaning  :
-                                {' '}
+                              <div className="py-2">
                                 {list?.meaning || '-'}
                               </div>
 
-                              <div className="flex flex-col gap-2">
+                              <div className="flex flex-col gap-2 text-sm">
                                 <div className="flex items-center">
-                                  <div className="rounded-sm bg-blue-200 p-1">
-
-                                    Onyomi  :
+                                  <div className="font-semibold">
+                                    On  :
                                   </div>
                                   {' '}
                                   {list?.onyomi?.join(', ') || '-'}
                                 </div>
                                 <div className="flex items-center">
-                                  <div className="rounded-sm bg-orange-200 p-1">
-
-                                    Kunyomi  :
+                                  <div className="font-semibold">
+                                    Kun:
                                   </div>
                                   {' '}
                                   {list?.kunyomi?.join(', ') || '-'}
@@ -169,6 +172,22 @@ const IndexPage = async (props: { params: { locale: string; level: string } }) =
                         );
                       })}
 
+                    </div>
+                  </div>
+                </Tabs.Content>
+
+                <Tabs.Content value="meaning">
+                  <div className="pt-4 text-lg text-muted-foreground">
+                    <div className="grid grid-cols-3  gap-8 text-left md:grid-cols-6 lg:grid-cols-6">
+                      {levelData?.map((levelList) => {
+                        return (
+                          <Link key={levelList.id} href={`/jlpt/${level}/kanji/${levelList.kanji}`}>
+                            <FeatureCard title="" icon={levelList.kanji}>
+                              <div className=" text-center text-xs capitalize">{levelList.meaning.split(/[,;]/)?.[0]}</div>
+                            </FeatureCard>
+                          </Link>
+                        );
+                      })}
                     </div>
                   </div>
                 </Tabs.Content>
