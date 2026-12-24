@@ -2,7 +2,7 @@ import * as Tabs from '@radix-ui/react-tabs';
 import Link from 'next/link';
 import { getTranslations, unstable_setRequestLocale } from 'next-intl/server';
 
-import { kanjiData } from '@/constants/kanji';
+import { jlptLevel, kanjiData } from '@/constants/kanji';
 import { FeatureCard } from '@/features/landing/FeatureCard';
 import { Footer } from '@/templates/Footer';
 import { Navbar } from '@/templates/Navbar';
@@ -30,21 +30,50 @@ const IndexPage = async (props: { params: { locale: string; level: string } }) =
       {/* <DemoBanner /> */}
       <Navbar />
 
-      <div className="px-3 py-16">
+      <div className="py-8">
 
         <div className="mx-auto grid max-w-screen-lg gap-8 sm:w-4/5 md:w-2/3">
-          <div className="mt-1  text-4xl ">
-            <span className="font-bold text-[#131D2E]">
+
+          <Tabs.Root
+            defaultValue={level || 'n5'}
+            className="w-full "
+          >
+            {/* <div className="pb-8 text-5xl font-bold tracking-tight ">
+              Kanji
+            </div> */}
+            <Tabs.List className="flex  gap-2 rounded-lg  p-1">
+              {
+                jlptLevel?.map((list) => {
+                  return (
+                    <Link
+                      href={`/jlpt/${list.level}/kanji`}
+                      key={list.id}
+                    >
+                      <Tabs.Trigger
+                        value={list.level}
+                        className="rounded-md px-5 py-2 text-sm font-medium capitalize text-gray-600 transition hover:bg-white data-[state=active]:bg-purple-500 data-[state=active]:text-white data-[state=active]:shadow"
+                      >
+                        {list.level}
+                      </Tabs.Trigger>
+                    </Link>
+                  );
+                },
+                )
+              }
+            </Tabs.List>
+
+          </Tabs.Root>
+          <div className="mt-1  text-2xl ">
+            <div className="pb-0 font-semibold text-[#131D2E]">
               {' '}
               JLPT
               {' '}
               <span className="capitalize">{level}</span>
               {' '}
-              Kanji List | Learn Japanese Kanji | KanjiGym
-            </span>
+              Kanji List – Meanings & Readings | KanjiGym
+            </div>
             {' '}
-            <br />
-            <div className="pt-4 text-lg text-muted-foreground">
+            <div className="pt-4 text-sm text-muted-foreground">
               Learn all JLPT
               {' '}
               <span className="capitalize">{level}</span>

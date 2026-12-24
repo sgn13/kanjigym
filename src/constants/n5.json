@@ -91,54 +91,90 @@
   },
   {
     "id": 4,
-    "kanji": "万",
-    "answer": "マン",
-    "meaning": "ten thousand, 10,000",
+    "kanji": "四",
+    "answer": "よん",
+    "meaning": "four",
     "onyomi": [
-      "マン"
+      "シ"
     ],
-    "kunyomi": [],
+    "kunyomi": [
+      "よん",
+      "よっつ",
+      "よつ"
+    ],
     "jlpt": "N5",
     "category": "Numbers",
     "examples": [
       {
-        "word": "十万",
-        "answer": "じゅうまん",
-        "meaning": "100,000"
+        "word": "四つ",
+        "answer": "よっつ",
+        "meaning": "four (general counter)"
+      },
+      {
+        "word": "四日",
+        "answer": "よっか",
+        "meaning": "the fourth day of the month"
       }
     ]
   },
-
   {
     "id": 5,
-    "kanji": "九",
-    "answer": "ここの",
-    "meaning": "nine",
+    "kanji": "五",
+    "answer": "いつ",
+    "meaning": "five",
     "onyomi": [
-      "キュウ",
-      "ク"
+      "ゴ"
     ],
     "kunyomi": [
-      "ここの",
-      "ここのつ"
+      "いつ",
+      "いつつ"
     ],
     "jlpt": "N5",
     "category": "Numbers",
     "examples": [
       {
-        "word": "九つ",
-        "answer": "ここのつ",
-        "meaning": "nine (general counter)"
+        "word": "五つ",
+        "answer": "いつつ",
+        "meaning": "five (general counter)"
       },
       {
-        "word": "九日",
-        "answer": "ここのか",
-        "meaning": "the ninth day of the month"
+        "word": "五日",
+        "answer": "いつか",
+        "meaning": "the fifth day of the month"
       }
     ]
   },
   {
     "id": 6,
+    "kanji": "六",
+    "answer": "む",
+    "meaning": "six",
+    "onyomi": [
+      "ロク"
+    ],
+    "kunyomi": [
+      "む",
+      "むい",
+      "むつ",
+      "むっつ"
+    ],
+    "jlpt": "N5",
+    "category": "Numbers",
+    "examples": [
+      {
+        "word": "六つ",
+        "answer": "むっつ",
+        "meaning": "six (general counter)"
+      },
+      {
+        "word": "六日",
+        "answer": "むいか",
+        "meaning": "the sixth day of the month"
+      }
+    ]
+  },
+  {
+    "id": 7,
     "kanji": "七",
     "answer": "シチ",
     "meaning": "seven",
@@ -162,33 +198,6 @@
         "word": "七日",
         "answer": "なのか",
         "meaning": "the seventh day of the month"
-      }
-    ]
-  },
-  {
-    "id": 7,
-    "kanji": "五",
-    "answer": "いつ",
-    "meaning": "five",
-    "onyomi": [
-      "ゴ"
-    ],
-    "kunyomi": [
-      "いつ",
-      "いつつ"
-    ],
-    "jlpt": "N5",
-    "category": "Numbers",
-    "examples": [
-      {
-        "word": "五つ",
-        "answer": "いつつ",
-        "meaning": "five (general counter)"
-      },
-      {
-        "word": "五日",
-        "answer": "いつか",
-        "meaning": "the fifth day of the month"
       }
     ]
   },
@@ -227,30 +236,29 @@
   },
   {
     "id": 9,
-    "kanji": "六",
-    "answer": "む",
-    "meaning": "six",
+    "kanji": "九",
+    "answer": "ここの",
+    "meaning": "nine",
     "onyomi": [
-      "ロク"
+      "キュウ",
+      "ク"
     ],
     "kunyomi": [
-      "む",
-      "むい",
-      "むつ",
-      "むっつ"
+      "ここの",
+      "ここのつ"
     ],
     "jlpt": "N5",
     "category": "Numbers",
     "examples": [
       {
-        "word": "六つ",
-        "answer": "むっつ",
-        "meaning": "six (general counter)"
+        "word": "九つ",
+        "answer": "ここのつ",
+        "meaning": "nine (general counter)"
       },
       {
-        "word": "六日",
-        "answer": "むいか",
-        "meaning": "the sixth day of the month"
+        "word": "九日",
+        "answer": "ここのか",
+        "meaning": "the ninth day of the month"
       }
     ]
   },
@@ -283,53 +291,6 @@
   },
   {
     "id": 11,
-    "kanji": "千",
-    "answer": "セン",
-    "meaning": "thousand",
-    "onyomi": [
-      "セン"
-    ],
-    "kunyomi": [],
-    "jlpt": "N5",
-    "category": "Numbers",
-    "examples": [
-      {
-        "word": "千",
-        "answer": "せん",
-        "meaning": "thousand"
-      }
-    ]
-  },
-  {
-    "id": 12,
-    "kanji": "四",
-    "answer": "よん",
-    "meaning": "four",
-    "onyomi": [
-      "シ"
-    ],
-    "kunyomi": [
-      "よん",
-      "よっつ",
-      "よつ"
-    ],
-    "jlpt": "N5",
-    "category": "Numbers",
-    "examples": [
-      {
-        "word": "四つ",
-        "answer": "よっつ",
-        "meaning": "four (general counter)"
-      },
-      {
-        "word": "四日",
-        "answer": "よっか",
-        "meaning": "the fourth day of the month"
-      }
-    ]
-  },
-  {
-    "id": 13,
     "kanji": "百",
     "answer": "ヒャク",
     "meaning": "hundred",
@@ -348,6 +309,66 @@
       }
     ]
   },
+  {
+    "id": 12,
+    "kanji": "千",
+    "answer": "セン",
+    "meaning": "thousand",
+    "onyomi": [
+      "セン"
+    ],
+    "kunyomi": [],
+    "jlpt": "N5",
+    "category": "Numbers",
+    "examples": [
+      {
+        "word": "千",
+        "answer": "せん",
+        "meaning": "thousand"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "kanji": "万",
+    "answer": "マン",
+    "meaning": "ten thousand, 10,000",
+    "onyomi": [
+      "マン"
+    ],
+    "kunyomi": [],
+    "jlpt": "N5",
+    "category": "Numbers",
+    "examples": [
+      {
+        "word": "十万",
+        "answer": "じゅうまん",
+        "meaning": "100,000"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "kanji": "円",
+    "answer": "えん",
+    "meaning": "yen, circle, round,",
+    "onyomi": [
+      "エン"
+    ],
+    "kunyomi": [
+      "まるい"
+    ],
+    "jlpt": "N5",
+    "category": "Money",
+    "examples": [
+      {
+        "word": "十円",
+        "answer": "じゅうえん",
+        "meaning": "10 yen"
+      }
+    ]
+  },
+
   {
     "id": 14,
     "kanji": "今",
@@ -414,7 +435,7 @@
     "id": 16,
     "kanji": "分",
     "answer": "わかる",
-    "meaning": "degree, know, understand, minute of time, part",
+    "meaning": "minute, degree, know, understand, part",
     "onyomi": [
       "フン",
       "ブン"
@@ -458,7 +479,7 @@
     "id": 17,
     "kanji": "午",
     "answer": "ゴ",
-    "meaning": "11AM-1PM, noon, seventh sign of Chinese zodiac, sign of the horse",
+    "meaning": "noon",
     "onyomi": [
       "ゴ"
     ],
@@ -500,7 +521,7 @@
     ]
   },
   {
-    "id": 19,
+    "id": 93,
     "kanji": "年",
     "answer": "とし",
     "meaning": "year",
@@ -2499,27 +2520,7 @@
       }
     ]
   },
-  {
-    "id": 93,
-    "kanji": "円",
-    "answer": "えん",
-    "meaning": "circle, round, yen",
-    "onyomi": [
-      "エン"
-    ],
-    "kunyomi": [
-      "まるい"
-    ],
-    "jlpt": "N5",
-    "category": "Money",
-    "examples": [
-      {
-        "word": "十円",
-        "answer": "じゅうえん",
-        "meaning": "10 yen"
-      }
-    ]
-  },
+
   {
     "id": 94,
     "kanji": "金",
